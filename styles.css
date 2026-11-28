@@ -376,6 +376,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   color: var(--olive);
 }
 .entradilla { margin: 0 0 1.5rem; max-width: 38rem; }
+.hero-copy .entradilla { max-width: none; width: 100%; }
 .hero-actions {
   display: flex;
   flex-direction: column;
