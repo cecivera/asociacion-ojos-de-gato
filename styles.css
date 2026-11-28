@@ -737,6 +737,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 }
 .nota-propia .btn {
   margin-top: 1rem;
+  margin-left: 0;
 }
 .compras {
   width: min(var(--measure), 100%);

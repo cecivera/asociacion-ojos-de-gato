@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cuenta — Asociación Ojos de Gato</title>
-<meta name="description" content="Tu cuenta en Asociación Ojos de Gato. Inicia sesión o regístrate.">
+<meta name="description" content="Tu cuenta en Asociación Ojos de Gato. Date de alta con Gmail.">
 <link rel="stylesheet" href="styles.css?v=41">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
@@ -42,34 +42,9 @@
       <button class="btn btn-line" type="button" data-logout>Cerrar sesión</button>
     </div>
     <div data-cuenta-forms>
-      <p class="entradilla">Inicia sesión o regístrate.</p>
-      <h2 id="entrar">Inicia sesión</h2>
-      <form class="consulta-form" data-auth="login">
-        <label>Correo
-          <input type="email" name="correo" autocomplete="email" required maxlength="120">
-        </label>
-        <label>Contraseña
-          <input type="password" name="clave" autocomplete="current-password" required minlength="8" maxlength="80">
-        </label>
-        <p class="form-note" data-auth-msg hidden></p>
-        <button class="btn btn-solid" type="submit">Inicia sesión</button>
-      </form>
-      <h2 id="registro">Regístrate</h2>
-      <button class="btn btn-line" type="button" data-auth-google>Regístrate con Gmail</button>
+      <p class="entradilla">Date de alta con Gmail.</p>
+      <button class="btn btn-solid" type="button" data-auth-google>Date de alta con Gmail</button>
       <p class="form-note">Prueba. No abre Gmail.</p>
-      <form class="consulta-form" data-auth="register">
-        <label>Nombre
-          <input type="text" name="nombre" autocomplete="name" required maxlength="80">
-        </label>
-        <label>Correo
-          <input type="email" name="correo" autocomplete="email" required maxlength="120">
-        </label>
-        <label>Contraseña
-          <input type="password" name="clave" autocomplete="new-password" required minlength="8" maxlength="80">
-        </label>
-        <p class="form-note" data-auth-msg hidden></p>
-        <button class="btn btn-solid" type="submit">Regístrate</button>
-      </form>
     </div>
   </section>
 </main>
@@ -101,6 +76,6 @@
 </footer>
 <script src="auth-config.js?v=1"></script>
 <script src="shop.js?v=23"></script>
-<script src="auth.js?v=3"></script>
+<script src="auth.js?v=4"></script>
 </body>
 </html>
