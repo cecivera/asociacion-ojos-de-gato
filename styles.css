@@ -2146,9 +2146,25 @@ form[data-otra-cantidad],
 .pack-catalog .casa.pack .btn {
   margin-top: auto !important;
   white-space: nowrap !important;
-  height: 2.75rem !important;
-  min-height: 2.75rem !important;
-  max-height: 2.75rem !important;
+}
+.btn.btn-sm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  width: auto !important;
+  height: 2rem !important;
+  min-height: 2rem !important;
+  max-height: 2rem !important;
+  margin-top: auto !important;
+  padding: 0 0.75rem !important;
+  font-size: 0.75rem !important;
+  font-weight: 600;
+  line-height: 1 !important;
+  letter-spacing: 0;
+  white-space: nowrap !important;
 }
 @media (min-width: 720px) {
   .tienda-cat .catalog,

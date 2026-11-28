@@ -231,13 +231,13 @@
         '<p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p>" +
         '<p class="casa-story">' + p.funds + "</p>" +
         '<label class="qty-pick"><span class="visually-hidden">Cantidad</span><select data-lote>' + options + "</select></label>" +
-        '<button class="btn btn-solid" type="button" data-add-lote>Comprar</button>' +
+        '<button class="btn btn-solid btn-sm" type="button" data-add-lote>Comprar</button>' +
         "</div></article>"
       );
     }
     var sold = p.soldOut
       ? '<p class="casa-sold-note">Ya no hay</p><button class="btn btn-line" type="button" disabled>Ya no hay</button>'
-      : '<button class="btn btn-solid" type="button" data-add="' + p.id + '">Comprar</button>';
+      : '<button class="btn btn-solid btn-sm" type="button" data-add="' + p.id + '">Comprar</button>';
     return (
       '<article class="casa product' + (p.soldOut ? " is-sold" : "") + '" id="' + p.id + '">' +
       productImage(p) +

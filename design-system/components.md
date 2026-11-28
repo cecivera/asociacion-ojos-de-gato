@@ -16,8 +16,11 @@ En la cabecera de la web el lockup es HTML (no el SVG): `Asociación` en 0.6rem 
 | --- | --- | --- |
 | `.btn.btn-solid` | Acción principal (Hazte Teaming) | Fondo tinta `#2a2218`; hover oliva `#867f4a` |
 | `.btn.btn-line` | Acción secundaria (PayPal, anclas) | Contorno tinta; hover `#efe8de` |
+| `.btn.btn-sm` | Acción fija y pequeña (Comprar en una ficha) | Alto 32px, tipo 12px / 600. No se estira. Se combina con `btn-solid` o `btn-line`. |
 
-Altura mínima 44px. En ≥560px se alinean en fila.
+El botón normal tiene altura mínima 44px y tipo 0.95rem. En ≥560px se alinea en fila.
+
+El pequeño es fijo: `height: 2rem`, `padding: 0 0.75rem`, `font-size: 0.75rem`, `width: auto`. En la tienda el rótulo es solo «Comprar».
 
 ## Cuenta
 
