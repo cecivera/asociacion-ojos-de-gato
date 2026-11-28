@@ -177,7 +177,18 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .steps span { display: block; margin-bottom: 0.4rem; font-weight: 650; }
 .steps p { color: var(--muted); }
 
-.donar p { margin: 0; max-width: 36rem; }
+.donar > p { margin: 0; max-width: 38rem; }
+.vias {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+.vias li { border-top: 2px solid var(--ink); padding-top: 0.85rem; }
+.vias span { display: block; margin-bottom: 0.4rem; font-weight: 650; }
+.vias p { margin: 0; color: var(--muted); }
 
 footer {
   border-top: 1px solid var(--line);
@@ -205,6 +216,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
     object-position: 48% 42%;
   }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+  .vias { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
 }
 
 @media (min-width: 1100px) {
