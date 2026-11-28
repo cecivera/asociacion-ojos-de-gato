@@ -41,6 +41,29 @@ Sin `STRIPE_SECRET_KEY` el pago es **demo** (no cobra). Con la clave, crea una s
 npm test
 ```
 
+### OpenArt (imágenes y vídeo)
+
+El botón **New MCP** de Cursor a veces no abre el formulario. No hace falta: el repo ya trae `.cursor/mcp.json` con OpenArt.
+
+1. Abre el proyecto en Cursor (escritorio).
+2. Ajustes → **Tools & MCP**. Debe aparecer **OpenArt**.
+3. **Connect** / **Sign In** y entra con tu cuenta de OpenArt.
+4. Si no aparece, crea o edita `~/.cursor/mcp.json` y pega:
+
+```json
+{
+  "mcpServers": {
+    "OpenArt": {
+      "url": "https://mcp.openart.ai/mcp"
+    }
+  }
+}
+```
+
+Guarda, reinicia Cursor, y pulsa **Connect**. No hay API key.
+
+También: [openart.ai/mcp/cursor](https://openart.ai/mcp/cursor/) → **Connect Your Cursor**.
+
 ---
 
 ## English
@@ -83,3 +106,26 @@ Without `STRIPE_SECRET_KEY` checkout is **demo** (no charge). With the key, Stri
 ```bash
 npm test
 ```
+
+### OpenArt (images and video)
+
+Cursor’s **New MCP** button sometimes does nothing. This repo already includes `.cursor/mcp.json` for OpenArt.
+
+1. Open the project in the Cursor desktop app.
+2. Settings → **Tools & MCP**. **OpenArt** should appear.
+3. Click **Connect** and sign in with your OpenArt account.
+4. If it does not appear, edit `~/.cursor/mcp.json` and paste:
+
+```json
+{
+  "mcpServers": {
+    "OpenArt": {
+      "url": "https://mcp.openart.ai/mcp"
+    }
+  }
+}
+```
+
+Save, restart Cursor, then **Connect**. No API key.
+
+Or use [openart.ai/mcp/cursor](https://openart.ai/mcp/cursor/) → **Connect Your Cursor**.
