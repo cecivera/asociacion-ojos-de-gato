@@ -2,7 +2,6 @@
   var STORAGE_KEY = "odg-cart-v1";
   var CONTACT_MAIL = "ceciliapvera@gmail.com";
   var TEAMING = "https://www.teaming.net/asociacion-ojosdegato-";
-  var hasCasitasJpg = false;
   var demoMode = true;
   var payBusy = false;
 
@@ -46,7 +45,7 @@
       kicker: "Para empresas",
       name: "100 casitas para calles y parques",
       price: 10000,
-      image: "assets/casita-colonia.svg",
+      image: "assets/casitas.jpg",
       funds: "Cien casitas de Carlos para aceras, solares y parques. El logo de quien compra va en cada una. El dinero entra en las colonias.",
       cta: "Añadir lote de 100"
     },
@@ -55,7 +54,7 @@
       kicker: "Para empresas",
       name: "200 casitas para calles y parques",
       price: 20000,
-      image: "assets/casita-colonia.svg",
+      image: "assets/casitas.jpg",
       funds: "Doscientas casitas, con vuestro logo, para calles y parques. Carlos las construye; el lote se paga con tarjeta en euros.",
       cta: "Añadir lote de 200"
     },
@@ -64,7 +63,7 @@
       kicker: "Para empresas",
       name: "500 casitas para calles y parques",
       price: 50000,
-      image: "assets/casita-colonia.svg",
+      image: "assets/casitas.jpg",
       funds: "Quinientas casitas para un barrio o un parque entero. El logo del comprador va en cada casa. El dinero cubre pienso, traslados y veterinario.",
       cta: "Añadir lote de 500"
     },
@@ -187,8 +186,7 @@
 
   function productImage(p) {
     if (!p.image) return "";
-    var src = hasCasitasJpg && p.id.indexOf("casita") !== -1 ? "assets/casitas.jpg" : p.image;
-    return '<figure class="casa-photo"><img src="' + src + '" width="480" height="360" alt=""></figure>';
+    return '<figure class="casa-photo"><img src="' + p.image + '" width="480" height="360" alt=""></figure>';
   }
 
   function renderCounts() {
@@ -362,16 +360,6 @@
     renderAll();
     paintPayMode();
     loadPayStatus();
-
-    var probe = new Image();
-    probe.onload = function () {
-      hasCasitasJpg = true;
-      renderCatalog();
-      document.querySelectorAll("[data-casita-img]").forEach(function (img) {
-        img.src = "assets/casitas.jpg";
-      });
-    };
-    probe.src = "assets/casitas.jpg";
 
     document.addEventListener("click", function (event) {
       var add = event.target.closest("[data-add]");
