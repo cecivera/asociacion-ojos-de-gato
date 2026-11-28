@@ -2,6 +2,9 @@
   var STORAGE_KEY = "odg-cart-v1";
   var CONTACT_MAIL = "ceciliapvera@gmail.com";
   var TEAMING = "https://www.teaming.net/asociacion-ojosdegato-";
+  var hasCasitasJpg = false;
+  var demoMode = true;
+  var payBusy = false;
 
   var PRODUCTS = [
     {
@@ -35,7 +38,7 @@
       name: "Casita Colonia",
       price: 120,
       image: "assets/casita-colonia.svg",
-      funds: "Dos estancias, para dormir y para el plato. Carlos confirma el plazo; el pago se concierta después.",
+      funds: "Dos estancias, para dormir y para el plato. Carlos confirma el plazo; el pago se hace con tarjeta en euros.",
       cta: "Pedir casita"
     },
     {
@@ -126,6 +129,12 @@
     }, 0);
   }
 
+  function cartItems(cart) {
+    return Object.keys(cart).map(function (id) {
+      return { id: id, quantity: cart[id] };
+    });
+  }
+
   function addItem(id) {
     var product = byId[id];
     if (!product || product.soldOut) return;
@@ -149,6 +158,12 @@
     writeCart(cart);
   }
 
+  function productImage(p) {
+    if (!p.image) return "";
+    var src = hasCasitasJpg && p.id.indexOf("casita") === 0 ? "assets/casitas.jpg" : p.image;
+    return '<figure class="casa-photo"><img src="' + src + '" width="480" height="360" alt=""></figure>';
+  }
+
   function renderCounts() {
     var n = countItems(readCart());
     document.querySelectorAll("[data-cart-count]").forEach(function (el) {
@@ -166,15 +181,12 @@
     var root = document.getElementById("catalogo");
     if (!root) return;
     root.innerHTML = PRODUCTS.map(function (p) {
-      var photo = p.image
-        ? '<figure class="casa-photo"><img src="' + p.image + '" width="480" height="360" alt=""></figure>'
-        : "";
       var sold = p.soldOut
         ? '<p class="casa-sold-note">Agotado</p><button class="btn btn-line" type="button" disabled>Agotado</button>'
         : '<button class="btn btn-solid" type="button" data-add="' + p.id + '">' + p.cta + "</button>";
       return (
         '<article class="casa product' + (p.soldOut ? " is-sold" : "") + '" id="' + p.id + '">' +
-        photo +
+        productImage(p) +
         '<p class="casa-status">' + (p.soldOut ? "Agotado" : p.kicker) + "</p>" +
         "<h3>" + p.name + "</h3>" +
         '<p class="casa-price">' + money(p.price) + "</p>" +
@@ -238,8 +250,78 @@
       lines.push("- " + cart[id] + " × " + p.name + " — " + money(p.price * cart[id]));
     });
     lines.push("", "Total: " + money(cartTotal(cart)));
-    lines.push("", "Pago a concertar por Bizum, transferencia o Teaming.");
+    lines.push("", "Pago con tarjeta en euros (Stripe). Bizum no está aún.");
     return lines.join("\n");
+  }
+
+  function setPayError(message) {
+    var err = document.querySelector("[data-pay-error]");
+    if (!err) return;
+    if (message) {
+      err.hidden = false;
+      err.textContent = message;
+    } else {
+      err.hidden = true;
+      err.textContent = "";
+    }
+  }
+
+  function paintPayMode() {
+    document.querySelectorAll("[data-cart-pay], [data-pay-one]").forEach(function (btn) {
+      if (btn.hasAttribute("data-pay-one")) {
+        btn.textContent = demoMode ? "Patrocinar casita (demo, 1.000 €)" : "Patrocinar casita (1.000 €)";
+      } else {
+        btn.textContent = demoMode ? "Pagar (demo, no se cobra)" : "Pagar con tarjeta";
+      }
+    });
+    document.querySelectorAll("[data-pay-demo]").forEach(function (el) {
+      el.hidden = !demoMode;
+    });
+  }
+
+  function loadPayStatus() {
+    return fetch("/api/checkout")
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        demoMode = Boolean(data.demo);
+        paintPayMode();
+      })
+      .catch(function () {
+        demoMode = true;
+        paintPayMode();
+      });
+  }
+
+  function startCheckout(items, button) {
+    if (payBusy) return;
+    if (!items.length) {
+      setPayError("La cesta está vacía.");
+      return;
+    }
+    setPayError("");
+    payBusy = true;
+    if (button) button.disabled = true;
+    fetch("/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ items: items })
+    })
+      .then(function (res) {
+        return res.json().then(function (data) {
+          return { ok: res.ok, data: data };
+        });
+      })
+      .then(function (result) {
+        if (!result.ok || !result.data.url) {
+          throw new Error(result.data.error || "No se pudo abrir el pago.");
+        }
+        window.location.href = result.data.url;
+      })
+      .catch(function (err) {
+        payBusy = false;
+        if (button) button.disabled = false;
+        setPayError(err.message || "No se pudo abrir el pago.");
+      });
   }
 
   function renderAll() {
@@ -250,6 +332,18 @@
   function onReady() {
     renderCatalog();
     renderAll();
+    paintPayMode();
+    loadPayStatus();
+
+    var probe = new Image();
+    probe.onload = function () {
+      hasCasitasJpg = true;
+      renderCatalog();
+      document.querySelectorAll("[data-casita-img]").forEach(function (img) {
+        img.src = "assets/casitas.jpg";
+      });
+    };
+    probe.src = "assets/casitas.jpg";
 
     document.addEventListener("click", function (event) {
       var add = event.target.closest("[data-add]");
@@ -275,7 +369,19 @@
         return;
       }
       var remove = event.target.closest("[data-remove]");
-      if (remove) removeItem(remove.getAttribute("data-remove"));
+      if (remove) {
+        removeItem(remove.getAttribute("data-remove"));
+        return;
+      }
+      var pay = event.target.closest("[data-cart-pay]");
+      if (pay) {
+        startCheckout(cartItems(readCart()), pay);
+        return;
+      }
+      var one = event.target.closest("[data-pay-one]");
+      if (one) {
+        startCheckout([{ id: one.getAttribute("data-pay-one"), quantity: 1 }], one);
+      }
     });
 
     var form = document.getElementById("pedido-form");

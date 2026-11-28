@@ -95,11 +95,11 @@
   <section class="casas" id="casas" aria-labelledby="casas-title">
     <p class="kicker">Con Carlos</p>
     <h2 id="casas-title">Casas hechas con Carlos.</h2>
-    <p>No vendemos pisos. Carlos construye casitas de madera para gatos de colonia — o para un patio que ya da de comer. El dinero de cada casa entra en la asociación: pienso, traslados y veterinario. Cuando termina una, la ponemos aquí. El pedido se hace en la <a href="tienda.html">tienda</a>; el pago se concierta por Bizum, transferencia o Teaming.</p>
+    <p>No vendemos pisos. Carlos construye casitas de madera para gatos de colonia — o para un patio que ya da de comer. El dinero de cada casa entra en la asociación: pienso, traslados y veterinario. Cuando termina una, la ponemos aquí. El pedido se hace en la <a href="tienda.html">tienda</a>; el pago es con tarjeta en euros (Visa, Mastercard, Apple Pay, Google Pay). Bizum no está aún.</p>
     <div class="catalog">
       <article class="casa" id="casita-oreja">
         <figure class="casa-photo">
-          <img src="assets/casita-oreja.svg" width="480" height="360" alt="">
+          <img src="assets/casita-oreja.svg" width="480" height="360" alt="" data-casita-img>
         </figure>
         <p class="casa-status">Disponible</p>
         <h3>Casita Oreja</h3>
@@ -110,7 +110,7 @@
       </article>
       <article class="casa" id="casita-colonia">
         <figure class="casa-photo">
-          <img src="assets/casita-colonia.svg" width="480" height="360" alt="">
+          <img src="assets/casita-colonia.svg" width="480" height="360" alt="" data-casita-img>
         </figure>
         <p class="casa-status">Disponible</p>
         <h3>Casita Colonia</h3>
@@ -121,7 +121,7 @@
       </article>
       <article class="casa is-sold" id="casita-invierno">
         <figure class="casa-photo">
-          <img src="assets/casita-invierno.svg" width="480" height="360" alt="">
+          <img src="assets/casita-invierno.svg" width="480" height="360" alt="" data-casita-img>
         </figure>
         <p class="casa-status">Entregada</p>
         <h3>Casita Invierno</h3>
@@ -170,11 +170,16 @@
   <section class="empresas" id="empresas" aria-labelledby="empresas-title">
     <p class="kicker">Para empresas</p>
     <h2 id="empresas-title">Una empresa puede pagar una casita.</h2>
-    <p>Por ejemplo <strong>1.000 €</strong> por casita — el importe aún no está cerrado. El logo de la empresa sale en la casita y en esta franja. El dinero entra en pienso, traslados y veterinario de las colonias.</p>
+    <p>Por ejemplo <strong>1.000 €</strong> por casita — el importe aún no está cerrado. El logo de la empresa sale en la casita y en esta franja. El dinero entra en pienso, traslados y veterinario de las colonias. Podéis pagar 1.000 € con tarjeta o consultar si preferís factura y plazo de Carlos.</p>
     <article class="sponsor-card">
       <p class="sponsor-logo-wrap">Logo de la empresa</p>
       <p><strong>Patrocinio de ejemplo</strong> · 1.000 € · aquí irá vuestro logo.</p>
-      <p><a href="#contacto">Quiero poner el logo de mi empresa</a></p>
+      <p class="cart-demo" data-pay-demo hidden>Modo demostración: no hay clave de Stripe, no se cobra nada.</p>
+      <p class="cart-error" data-pay-error hidden></p>
+      <div class="hero-actions">
+        <button class="btn btn-solid" type="button" data-pay-one="casita-patrocinio">Patrocinar casita (1.000 €)</button>
+        <a class="btn btn-line" href="#contacto">Consultar</a>
+      </div>
     </article>
   </section>
 
@@ -211,8 +216,8 @@
 
   <section class="contacto" id="contacto" aria-labelledby="contacto-title">
     <p class="kicker">Contacto</p>
-    <h2 id="contacto-title">Escríbenos. No hay pago en la web.</h2>
-    <p>Para una casita de Carlos o un saco de pienso, el pedido sale de la <a href="tienda.html">tienda</a>. Para voluntariado, di la zona. Respondemos con plazos y cómo aportar a la asociación (Bizum, transferencia o Teaming). El correo se pondrá aquí cuando esté listo; de momento usa este apartado o el enlace de contacto del pie.</p>
+    <h2 id="contacto-title">Escríbenos.</h2>
+    <p>La <a href="tienda.html">tienda</a> cobra con tarjeta en euros (Stripe: Visa, Mastercard, Apple Pay, Google Pay). Bizum no está aún. Para voluntariado, di la zona. Teaming sigue siendo el 1 € al mes, aparte de la tienda. El correo se pondrá aquí cuando esté listo; de momento usa este apartado o el enlace de contacto del pie.</p>
   </section>
 </main>
 

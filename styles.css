@@ -521,7 +521,22 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   font-size: 1.05rem;
 }
 .pedido { margin-top: 1.5rem; }
+.pedido .btn-solid { width: 100%; }
 .pedido-alt { margin: 1rem 0 0; }
+.pedido-mail { margin-top: 1.1rem; color: var(--muted); font-size: 0.92rem; }
+.pedido-mail summary { cursor: pointer; }
+.cart-error {
+  margin: 0 0 0.75rem;
+  color: var(--brick);
+  font-size: 0.92rem;
+}
+.cart-demo {
+  margin: 0 0 0.75rem;
+  color: var(--olive);
+  font-size: 0.92rem;
+}
+.btn:disabled { opacity: 0.6; cursor: wait; }
+.page-pay { padding-top: clamp(2rem, 6vw, 4rem); }
 .pedido-copy {
   display: grid;
   gap: 0.35rem;
