@@ -162,7 +162,7 @@ a { color: inherit; }
   height: auto;
   max-height: calc(100svh - 6.5rem);
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center top;
 }
 
 .hero-copy,
@@ -300,7 +300,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   .hero-photo img {
     max-height: calc(100svh - 3.5rem);
   }
-  .hero-photo img { object-position: center 18%; }
+  .hero-photo img { object-position: center top; }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .vias { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 }
