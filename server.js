@@ -92,7 +92,16 @@ createServer(async (req, res) => {
     }
     if (path === "/api/checkout" || path === "/api/checkout/") {
       const chunks = [];
-      for await (const chunk of req) chunks.push(chunk);
+      let size = 0;
+      for await (const chunk of req) {
+        size += chunk.length;
+        if (size > 32_768) {
+          res.writeHead(413, { "content-type": "application/json; charset=utf-8" });
+          res.end(JSON.stringify({ error: "El pedido es demasiado grande." }));
+          return;
+        }
+        chunks.push(chunk);
+      }
       const body = Buffer.concat(chunks);
       await writeWeb(await handleCheckout(toWebRequest(req, body)));
       return;

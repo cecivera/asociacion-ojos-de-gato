@@ -1,7 +1,10 @@
 import { PRODUCTS, SOLD_OUT } from "../products.js";
+import { getIdentity } from "../cursor/identity.js";
 
 const MAX_QTY = 20;
 const MAX_LINES = 20;
+const LOCAL_ORIGIN = "http://127.0.0.1:47231";
+const PUBLISHED_ORIGIN = "https://asociacion-ojos-de-gato.apps.grok.bot";
 
 function secretKey() {
   return String(process.env.STRIPE_SECRET_KEY || "").trim();
@@ -21,14 +24,42 @@ function json(data, status = 200) {
   });
 }
 
-function originFrom(request) {
-  const env = String(process.env.PUBLIC_URL || process.env.APP_URL || "").replace(/\/$/, "");
-  if (env) return env;
+function originFromEnv(name) {
+  const raw = String(process.env[name] || "").trim().replace(/\/$/, "");
+  if (!raw) return "";
   try {
-    return new URL(request.url).origin;
+    const url = new URL(raw);
+    if (url.protocol !== "https:" && url.protocol !== "http:") return "";
+    return url.origin;
   } catch {
-    return "http://127.0.0.1:47231";
+    return "";
   }
+}
+
+function isAllowedOrigin(origin) {
+  try {
+    const url = new URL(origin);
+    const host = url.hostname.toLowerCase();
+    if (host === "127.0.0.1" || host === "localhost") return true;
+    if (host === "asociacion-ojos-de-gato.apps.grok.bot") return true;
+    return false;
+  } catch {
+    return false;
+  }
+}
+
+/** Never build Stripe redirect URLs from an untrusted Host header. */
+export function originFrom(request) {
+  const fromEnv = originFromEnv("PUBLIC_URL") || originFromEnv("APP_URL");
+  if (fromEnv && isAllowedOrigin(fromEnv)) return fromEnv;
+  if (fromEnv && fromEnv.startsWith("https://")) return fromEnv;
+  try {
+    const fromRequest = new URL(request.url).origin;
+    if (isAllowedOrigin(fromRequest)) return fromRequest;
+  } catch {
+    /* ignore malformed request URLs */
+  }
+  return isDemo() ? LOCAL_ORIGIN : PUBLISHED_ORIGIN;
 }
 
 function parseItems(body) {
@@ -39,16 +70,24 @@ function parseItems(body) {
   if (raw.length > MAX_LINES) {
     return { error: "Demasiados artículos en el pedido." };
   }
-  const items = [];
+  const merged = new Map();
   for (const row of raw) {
     const id = typeof row?.id === "string" ? row.id : "";
     const quantity = Number.parseInt(row?.quantity, 10);
     if (!PRODUCTS[id] || SOLD_OUT.has(id)) {
       return { error: "Hay un artículo que ya no se puede comprar." };
     }
-    if (!Number.isFinite(quantity) || quantity < 1 || quantity > MAX_QTY) {
+    if (!Number.isFinite(quantity) || quantity < 1) {
       return { error: "La cantidad no es válida." };
     }
+    const next = (merged.get(id) || 0) + quantity;
+    if (next > MAX_QTY) {
+      return { error: "La cantidad no es válida." };
+    }
+    merged.set(id, next);
+  }
+  const items = [];
+  for (const [id, quantity] of merged) {
     items.push({ id, quantity, product: PRODUCTS[id] });
   }
   return { items };
@@ -72,6 +111,13 @@ export async function GET() {
 }
 
 export async function POST(request) {
+  if (!isDemo()) {
+    const identity = await getIdentity(request);
+    if (!identity.verified || identity.kind === "key") {
+      return json({ error: "Inicia sesión para pagar." }, 401);
+    }
+  }
+
   const parsed = parseItems(await readJson(request));
   if (parsed.error) return json({ error: parsed.error }, 400);
 
@@ -118,7 +164,7 @@ export async function POST(request) {
     const message =
       typeof session.error?.message === "string"
         ? session.error.message
-        : "Stripe no pudo abrir el pago. Revisa STRIPE_SECRET_KEY.";
+        : "Stripe no pudo abrir el pago.";
     return json({ error: message }, 502);
   }
   return json({ url: session.url, demo: false });

@@ -83,6 +83,57 @@ test("los tres lotes de casitas tienen nombre y precio", () => {
   assert.equal(PRODUCTS["casitas-500"].price, 50000);
 });
 
+test("POST no redirige a un Host ajeno", async () => {
+  delete process.env.STRIPE_SECRET_KEY;
+  delete process.env.PUBLIC_URL;
+  delete process.env.APP_URL;
+  const res = await POST(
+    new Request("http://evil.example/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ items: [{ id: "pienso", quantity: 1 }] })
+    })
+  );
+  const data = await res.json();
+  assert.equal(res.status, 200);
+  assert.equal(data.demo, true);
+  assert.equal(data.url.includes("evil.example"), false);
+  assert.match(data.url, /127\.0\.0\.1:47231\/exito\.html/);
+});
+
+test("POST fusiona cantidades del mismo producto y respeta el tope", async () => {
+  delete process.env.STRIPE_SECRET_KEY;
+  const tooMany = await POST(
+    new Request("http://127.0.0.1:47231/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        items: [
+          { id: "pienso", quantity: 20 },
+          { id: "pienso", quantity: 1 }
+        ]
+      })
+    })
+  );
+  assert.equal(tooMany.status, 400);
+
+  const ok = await POST(
+    new Request("http://127.0.0.1:47231/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        items: [
+          { id: "pienso", quantity: 10 },
+          { id: "pienso", quantity: 10 }
+        ]
+      })
+    })
+  );
+  const data = await ok.json();
+  assert.equal(ok.status, 200);
+  assert.equal(data.demo, true);
+});
+
 test("POST lotes de 100, 200 y 500 casitas en demo", async () => {
   delete process.env.STRIPE_SECRET_KEY;
   for (const id of ["casitas-100", "casitas-200", "casitas-500"]) {

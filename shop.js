@@ -488,7 +488,7 @@
     function setOpen(open) {
       bar.classList.toggle("is-open", open);
       btn.setAttribute("aria-expanded", open ? "true" : "false");
-      btn.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+      btn.setAttribute("aria-label", open ? "Cerrar las secciones" : "Abrir las secciones");
     }
 
     btn.addEventListener("click", function (e) {
