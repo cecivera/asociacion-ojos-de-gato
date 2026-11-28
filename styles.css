@@ -44,7 +44,7 @@
 html {
   scroll-behavior: auto;
   background: #ffffff;
-  scroll-padding-top: 5.5rem;
+  scroll-padding-top: 6.25rem;
 }
 body {
   margin: 0;
@@ -80,7 +80,7 @@ a { color: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 0.3rem 0.75rem;
-  padding: 0.4rem var(--pad);
+  padding: 0.72rem var(--pad);
   border-bottom: 1px solid var(--line);
   background: #ffffff;
 }
@@ -93,8 +93,8 @@ a { color: inherit; }
   color: var(--ink);
 }
 .mark, .wordmark img {
-  width: 2.05rem;
-  height: 2.05rem;
+  width: 2.28rem;
+  height: 2.28rem;
   flex-shrink: 0;
 }
 .lockup {
@@ -128,7 +128,7 @@ a { color: inherit; }
 .lockup .place,
 .place {
   margin: 0;
-  padding: 0.12rem 0 0;
+  padding: 0.34rem 0 0;
   font-family: var(--sans);
   font-size: 0.65rem;
   font-weight: 700;
@@ -148,7 +148,7 @@ a { color: inherit; }
   align-items: stretch;
   justify-content: flex-start;
   gap: 0.1rem;
-  padding: 4.85rem 1.35rem 2rem;
+  padding: 5.45rem 1.35rem 2rem;
   background: #ffffff;
   overflow-y: auto;
   border: 0;
@@ -701,7 +701,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 }
 
 @media (min-width: 800px) {
-  .bar { padding: 0.45rem var(--pad); }
+  .bar { padding: 0.82rem var(--pad); }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .vias { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .catalog { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
@@ -855,7 +855,7 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   }
   .cesta-panel {
     position: sticky;
-    top: 4.75rem;
+    top: 5.75rem;
     margin-top: 0;
     padding: 1.25rem 0 0;
     border-top: 2px solid var(--ink);
