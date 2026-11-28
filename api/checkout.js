@@ -100,6 +100,9 @@ function parseItems(body) {
       donation = amount;
       continue;
     }
+    if (row != null && Object.prototype.hasOwnProperty.call(row, "amount")) {
+      return { error: "El importe no se puede cambiar." };
+    }
     const next = (merged.get(id) || 0) + quantity;
     if (next > MAX_QTY) {
       return { error: "La cantidad no es válida." };

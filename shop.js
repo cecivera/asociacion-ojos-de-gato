@@ -111,8 +111,9 @@
       var out = {};
       Object.keys(raw).forEach(function (id) {
         if (id === "donacion") {
-          var euros = parseInt(raw[id], 10);
-          if (euros >= 1 && euros <= 500) out[id] = euros;
+          var euros = raw[id];
+          if (typeof euros === "string" && /^\d+$/.test(euros)) euros = parseInt(euros, 10);
+          if (typeof euros === "number" && Number.isInteger(euros) && euros >= 1 && euros <= 500) out[id] = euros;
           return;
         }
         var n = parseInt(raw[id], 10);
