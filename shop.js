@@ -24,7 +24,7 @@
     },
     {
       id: "casita-oreja",
-      kicker: "mikelli",
+      kicker: "mikeli",
       name: "Casita Oreja",
       price: 25,
       funds: "Una plaza, dos puertas, techo a un agua.",
@@ -32,11 +32,11 @@
     },
     {
       id: "casita-colonia",
-      kicker: "mikelli",
+      kicker: "mikeli",
       name: "Casita Colonia",
       price: 120,
       image: "assets/casita-colonia.svg",
-      funds: "Dos estancias, pa dormir y pa el plato. Carlos confirma el plazo; el pago va con tarjeta en euros.",
+      funds: "Dos estancias, pa dormir y pa el plato. Confirmamos el plazo; el pago va con tarjeta en euros.",
       cta: "Pedir casita"
     },
     {
@@ -45,7 +45,7 @@
       name: "100 casitas para calles y parques",
       price: 10000,
       image: "assets/casitas.jpg",
-      funds: "Cien kelis de Carlos pa aceras, solares y parques. El logo de quien compra va en cada una. La pasta entra en las colonias.",
+      funds: "Cien casas mikeli pa aceras, solares y parques. El logo de quien compra va en cada una. La pasta entra en las colonias.",
       cta: "Meter lote de 100"
     },
     {
@@ -54,7 +54,7 @@
       name: "200 casitas para calles y parques",
       price: 20000,
       image: "assets/casitas.jpg",
-      funds: "Doscientas casas, con vuestro logo, pa calles y parques. Carlos las arma; el lote se paga con tarjeta en euros.",
+      funds: "Doscientas casas mikeli, con vuestro logo, pa calles y parques. Las hacemos con Carlos; el lote se paga con tarjeta en euros.",
       cta: "Meter lote de 200"
     },
     {
@@ -103,11 +103,11 @@
     },
     {
       id: "casita-invierno",
-      kicker: "Carlos",
+      kicker: "mikeli",
       name: "Casita Invierno",
       price: 90,
       image: "assets/casita-invierno.svg",
-      funds: "Esta ya está en Valdezarza. Si quieres una igual, escríbenos y Carlos te dice plazo el año que viene.",
+      funds: "Esta ya está en Valdezarza. Si quieres una igual, escríbenos y te decimos plazo el año que viene.",
       cta: "Ya no hay",
       soldOut: true
     }

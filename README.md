@@ -2,7 +2,7 @@
 
 ## Español
 
-Web de la asociación **Ojos de Gato**: colonias de gatos callejeros en Madrid. **mikelli** es la marca de las casitas, no el nombre de la asociación.
+Web de la asociación **Ojos de Gato**: colonias de gatos callejeros en Madrid. **mikeli** es la marca de las casitas, no el nombre de la asociación.
 
 La página pública habla en **cheli madrileño** (tronco, keli, pasta, nasti, pavo). Los hechos del CER y los nombres de producto se quedan claros.
 
@@ -10,7 +10,7 @@ La página explica el **CER** (Captura, Esterilización, Retorno) y el corte rec
 
 También incluye:
 
-- **Tienda** (`tienda.html`): pienso, transporte, casitas de Carlos, camisetas y sudaderas. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra.
+- **Tienda** (`tienda.html`): pienso, transporte, casas **mikeli** (hechas con Carlos), camisetas y sudaderas. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra.
 - **Para empresas**: patrocinio de casitas (por ejemplo 1.000 €; el importe se puede cambiar) y lotes con logo.
 - **Donaciones**: Teaming (1 € al mes), comida, traslados y veterinario (~3.000 € al mes entre cinco colonias).
 - **Voluntariado**: si vives cerca (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), tienes tiempo y constancia.
@@ -19,7 +19,7 @@ El pago de la tienda es **Stripe Checkout en euros** (Visa, Mastercard, Apple Pa
 
 ### Marca
 
-La asociación es **Ojos de Gato**. **mikelli** (minúsculas) es solo la marca de las casitas. Oliva `#867f4a`, fondo blanco, Plus Jakarta Sans. Isotipo de gato con oreja cortada, ojos almendrados e inclinación a la izquierda.
+La asociación es **Ojos de Gato**. **mikeli** (minúsculas) es solo la marca de las casitas. Oliva `#867f4a`, fondo blanco, Plus Jakarta Sans. Isotipo de gato con oreja cortada, ojos almendrados e inclinación a la izquierda.
 
 | Qué | Dónde |
 | --- | --- |
@@ -70,7 +70,7 @@ También: [openart.ai/mcp/cursor](https://openart.ai/mcp/cursor/) → **Connect 
 
 ## English
 
-Website for **Ojos de Gato**, a Madrid non-profit caring for street-cat colonies. **mikelli** is the house brand, not the association name.
+Website for **Ojos de Gato**, a Madrid non-profit caring for street-cat colonies. **mikeli** is the house brand, not the association name.
 
 Public copy is **Madrid street Spanish (cheli)**. CER/TNR facts and product names stay plain.
 
@@ -78,7 +78,7 @@ The page explains **TNR** (Trap, Neuter, Return) and the straight ear-tip cut as
 
 It also includes:
 
-- **Shop** (`tienda.html`): kibble, transport, Carlos’s cat houses, t-shirts and hoodies. Packs of **100, 200 and 500 houses** for streets and parks, with the buyer’s logo.
+- **Shop** (`tienda.html`): kibble, transport, **mikeli** houses (made with Carlos), t-shirts and hoodies. Packs of **100, 200 and 500 houses** for streets and parks, with the buyer’s logo.
 - **For companies**: house sponsorship (about €1,000; the amount can change) and logo packs.
 - **Donations**: Teaming (€1/month), food, transport and vet bills (~€3,000/month across five colonies).
 - **Volunteers**: if you live nearby (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), have time and can be consistent.
@@ -87,7 +87,7 @@ Shop checkout is **Stripe Checkout in euros** (Visa, Mastercard, Apple Pay, Goog
 
 ### Brand
 
-The association is **Ojos de Gato**. **mikelli** (lowercase) is only the cat-house brand. Olive `#867f4a`, white page, Plus Jakarta Sans. Cat mark with a clipped ear, almond eyes, slight tilt to the left.
+The association is **Ojos de Gato**. **mikeli** (lowercase) is only the cat-house brand. Olive `#867f4a`, white page, Plus Jakarta Sans. Cat mark with a clipped ear, almond eyes, slight tilt to the left.
 
 | What | Where |
 | --- | --- |
