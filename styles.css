@@ -1351,9 +1351,20 @@ form[data-otra-cantidad] {
   margin: 0;
 }
 .compras .hero-actions > form[data-otra-cantidad] {
-  flex: 0 1 16rem;
-  align-self: center;
-  min-width: min-content;
+  flex: 0 0 auto;
+  align-self: flex-end;
+  flex-wrap: nowrap;
+  align-items: flex-end !important;
+  justify-content: flex-start;
+  width: max-content !important;
+  max-width: none;
+  min-width: 0;
+  gap: 0.45rem;
+}
+.compras .hero-actions > form[data-otra-cantidad] > label {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  margin: 0;
 }
 .cantidad-linea {
   display: inline-flex !important;
@@ -1390,4 +1401,32 @@ form[data-otra-cantidad] label {
   width: auto;
   margin: 0;
   flex: 0 1 auto;
+}
+@media (min-width: 1100px) {
+  .compras .hero-actions {
+    flex-wrap: nowrap;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: 0.45rem;
+  }
+  .compras .hero-actions > .btn,
+  .compras .hero-actions .cantidad-linea .btn {
+    margin-left: 0;
+    margin-right: 0;
+    align-self: flex-end;
+    padding: 0.55rem 0.7rem;
+    font-size: 0.84rem;
+  }
+  .compras .hero-actions .cantidad-linea input,
+  .compras .hero-actions > form[data-otra-cantidad] input {
+    width: 4.15rem !important;
+    min-width: 4.15rem;
+    max-width: 4.15rem !important;
+    flex-basis: 4.15rem;
+    padding-left: 0.4rem;
+    padding-right: 0.3rem;
+  }
+  .compras .hero-actions > form[data-otra-cantidad] > label {
+    font-size: 0.84rem;
+  }
 }
