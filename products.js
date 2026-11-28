@@ -33,6 +33,10 @@ export const PRODUCTS = {
     price: 12500,
     kind: "Para empresas"
   },
+  "camiseta-ojos": { name: "Camiseta Ojos de Gato", price: 18, kind: "Ropa" },
+  "camiseta-oreja": { name: "Camiseta Oreja cortada", price: 18, kind: "Ropa" },
+  "sudadera-colonia": { name: "Sudadera Colonia", price: 35, kind: "Ropa" },
+  calcetines: { name: "Calcetines", price: 8, kind: "Ropa" },
   "casita-patrocinio": {
     name: "Patrocinio de casita (empresa)",
     price: 25,

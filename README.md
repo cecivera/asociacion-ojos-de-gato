@@ -10,7 +10,7 @@ La página explica el **CER** (Captura, Esterilización, Retorno) y el corte rec
 
 También incluye:
 
-- **Tienda** (`tienda.html`): pienso, veterinario, tests y casas **mikeli**. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra. La ropa no está, todavía no hay.
+- **Tienda** (`tienda.html`): pienso, veterinario, tests y casas **mikeli**. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra. Ropa: camiseta Ojos de Gato y camiseta Oreja cortada (18 €), sudadera Colonia (35 €) y calcetines (8 €).
 - **Para empresas**: lotes de casitas a 25 € la unidad (100, 200 o 500) y el logo de quien las financia.
 - **Donaciones**: Teaming (1 € al mes), comida, traslados y veterinario (~3.000 € al mes entre cinco colonias).
 - **Voluntariado**: si vives cerca (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), tienes tiempo y constancia.

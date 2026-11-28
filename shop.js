@@ -71,6 +71,46 @@
         { id: "casitas-200", label: "200", price: 5000 },
         { id: "casitas-500", label: "500", price: 12500 }
       ]
+    },
+    {
+      id: "camiseta-ojos",
+      group: "ropa",
+      kicker: "Ropa",
+      name: "Camiseta Ojos de Gato",
+      price: 18,
+      image: "assets/camiseta-ojos.svg",
+      funds: "Camiseta con los ojos del gato. El importe entra en las colonias.",
+      cta: "Comprar"
+    },
+    {
+      id: "camiseta-oreja",
+      group: "ropa",
+      kicker: "Ropa",
+      name: "Camiseta Oreja cortada",
+      price: 18,
+      image: "assets/camiseta-oreja.svg",
+      funds: "Camiseta con el corte de la oreja. El importe entra en las colonias.",
+      cta: "Comprar"
+    },
+    {
+      id: "sudadera-colonia",
+      group: "ropa",
+      kicker: "Ropa",
+      name: "Sudadera Colonia",
+      price: 35,
+      image: "assets/sudadera-colonia.svg",
+      funds: "Sudadera de la colonia. El importe entra en pienso y veterinario.",
+      cta: "Comprar"
+    },
+    {
+      id: "calcetines",
+      group: "ropa",
+      kicker: "Ropa",
+      name: "Calcetines",
+      price: 8,
+      image: "assets/calcetines.svg",
+      funds: "Un par. El importe entra en las colonias.",
+      cta: "Comprar"
     }
   ];
 
