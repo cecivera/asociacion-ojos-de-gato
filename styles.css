@@ -162,11 +162,11 @@ a { color: inherit; }
   overflow: hidden;
   background: #ffffff;
   max-height: calc(100svh - 6.5rem);
+  display: grid;
 }
 .hero-photo img {
   width: 100%;
-  height: auto;
-  max-height: calc(100svh - 6.5rem);
+  height: 100%;
   object-fit: cover;
   object-position: center top;
 }
@@ -302,8 +302,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   .bar { flex-wrap: nowrap; padding: 0.45rem var(--pad); }
   .datos { flex-wrap: nowrap; }
   .bar nav { gap: 0.15rem 0.25rem; flex-wrap: nowrap; }
-  .hero-photo,
-  .hero-photo img {
+  .hero-photo {
     max-height: calc(100svh - 3.5rem);
   }
   .hero-photo img { object-position: center top; }
