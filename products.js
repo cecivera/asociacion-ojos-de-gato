@@ -36,4 +36,4 @@ export const PRODUCTS = {
   }
 };
 
-export const SOLD_OUT = new Set(["casita-invierno"]);
+export const SOLD_OUT = new Set();

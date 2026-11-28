@@ -105,16 +105,6 @@
       image: "assets/casitas.jpg",
       funds: "Quinientas casas para un barrio o un parque entero. El logo de quien compra va en cada casa. Cubre pienso, traslados y veterinario.",
       cta: "Pedir lote de 500"
-    },
-    {
-      id: "casita-invierno",
-      kicker: "mikeli",
-      name: "Casita Invierno",
-      price: 25,
-      image: "assets/casita-invierno.svg",
-      funds: "Esta ya está en Valdezarza. Si quieres una igual, escríbenos y te decimos plazo el año que viene.",
-      cta: "Ya no hay",
-      soldOut: true
     }
   ];
 
