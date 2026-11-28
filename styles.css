@@ -33,6 +33,7 @@
   --muted: #574c3a;
   --line: #ddd4c4;
   --olive: #867f4a;
+  --olive-50: #f4f3ea;
   --olive-ink: #ffffff;
   --brick: #6a322c;
   --pad: clamp(1rem, 4vw, 1.75rem);
@@ -339,7 +340,14 @@ footer {
 .hero-copy,
 .colonias,
 .casas,
-.empresas { width: min(var(--measure), 100%); }
+.empresas,
+.cuenta,
+.senal {
+  width: min(var(--measure), 100%);
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
 
 h1, h2, h3 {
   font-family: var(--sans);
@@ -653,8 +661,11 @@ footer {
   font-size: 0.9rem;
 }
 footer.site-footer {
-  width: min(var(--measure), 100%);
-  margin-top: auto;
+  width: 100%;
+  max-width: none;
+  margin: auto 0 0;
+  padding: clamp(2rem, 5vw, 3.25rem) 0 clamp(1.75rem, 4vw, 2.5rem);
+  background: var(--olive-50);
 }
 footer p { margin: 0; overflow-wrap: anywhere; }
 .cifras {
@@ -725,9 +736,18 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 .atajo h2 { font-size: clamp(1.2rem, 3vw, 1.5rem); margin-bottom: 0.4rem; }
 .atajo p { margin: 0; color: var(--muted); }
 .site-footer {
-  width: min(var(--measure), 100%);
+  width: 100%;
   display: grid;
   gap: 1rem;
+  background: var(--olive-50);
+}
+.sponsor-strip,
+.footer-bar {
+  width: min(var(--measure), 100%);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--pad);
+  padding-right: var(--pad);
 }
 .sponsor-strip {
   margin-top: 0.4rem;
