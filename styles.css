@@ -1041,6 +1041,34 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   color: var(--olive);
   border-color: var(--olive);
 }
+.sponsor-list a.sponsor-mikeli,
+.sponsor-list a.sponsor-mikeli:hover,
+.sponsor-list a.sponsor-mikeli:focus,
+.sponsor-list a.sponsor-mikeli:focus-visible,
+.sponsor-list a.sponsor-mikeli[aria-current="page"] {
+  border-style: none;
+  border-width: 0;
+  border-color: transparent;
+  outline-style: none;
+  outline-width: 0;
+  outline-color: transparent;
+  outline-offset: 0;
+  box-shadow: none;
+  background-color: #fff;
+}
+.sponsor-list a.sponsor-mikeli svg,
+.sponsor-list a.sponsor-mikeli svg rect,
+.sponsor-list a.sponsor-mikeli img {
+  border-style: none;
+  border-width: 0;
+  outline-style: none;
+  outline-width: 0;
+  box-shadow: none;
+}
+.sponsor-list a.sponsor-mikeli svg rect {
+  stroke: none;
+  stroke-width: 0;
+}
 .sponsor-slots {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
