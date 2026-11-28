@@ -243,7 +243,21 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .steps span { display: block; margin-bottom: 0.4rem; font-weight: 600; }
 .steps p { color: var(--muted); }
 
-.donar > p { margin: 0 0 1.25rem; max-width: 38rem; }
+.donar p { margin: 0 0 1.25rem; max-width: 38rem; }
+.donar h3 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.05rem, 2.4vw, 1.2rem);
+}
+.donar .beat { margin-top: 1.35rem; }
+.donar .beat + .beat {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.donar a:not(.btn) {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 footer a { text-decoration: underline; text-underline-offset: 0.15em; }
 .vias {
   list-style: none;
