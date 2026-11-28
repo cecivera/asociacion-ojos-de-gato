@@ -435,12 +435,32 @@
   function wireNav() {
     var bar = document.querySelector("header.bar");
     var btn = document.querySelector(".nav-toggle");
+    var nav = document.getElementById("menu");
     if (!bar || !btn) return;
-    btn.addEventListener("click", function () {
-      var open = bar.classList.toggle("is-open");
+
+    function setOpen(open) {
+      bar.classList.toggle("is-open", open);
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       btn.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    }
+
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setOpen(!bar.classList.contains("is-open"));
     });
+    document.addEventListener("click", function (e) {
+      if (!bar.classList.contains("is-open")) return;
+      if (bar.contains(e.target)) return;
+      setOpen(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") setOpen(false);
+    });
+    if (nav) {
+      nav.addEventListener("click", function (e) {
+        if (e.target.closest("a")) setOpen(false);
+      });
+    }
   }
 
   if (document.readyState === "loading") {

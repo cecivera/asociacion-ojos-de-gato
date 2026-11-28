@@ -119,10 +119,11 @@ a { color: inherit; }
 }
 .datos {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   gap: 0.1rem 0.25rem;
   min-width: 0;
+  margin-left: auto;
 }
 .place {
   margin: 0;
@@ -135,10 +136,18 @@ a { color: inherit; }
   padding: 0 0.4rem;
 }
 .bar nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.05rem 0.1rem;
-  min-width: 0;
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 21;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding: 0.4rem var(--pad) 0.7rem;
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
 }
 .bar nav a,
 .nav-toggle {
@@ -162,9 +171,29 @@ a { color: inherit; }
 .bar nav a:hover,
 .nav-toggle:hover { color: var(--ink); }
 .nav-toggle {
-  display: none;
+  display: inline-flex;
+  align-items: center;
   cursor: pointer;
 }
+.burger {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 1.05rem;
+  height: 0.72rem;
+  margin-right: 0.45rem;
+}
+.burger span,
+.burger::before,
+.burger::after {
+  content: "";
+  display: block;
+  height: 1.5px;
+  background: currentColor;
+  border-radius: 1px;
+}
+.bar.is-open nav { display: flex; }
+.bar nav a { width: 100%; }
 .nav-toggle:focus-visible {
   outline: 2px solid var(--olive);
   outline-offset: 3px;
@@ -569,21 +598,11 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 }
 
 @media (max-width: 799px) {
-  .datos { width: 100%; justify-content: space-between; }
-  .nav-toggle { display: inline-flex; align-items: center; margin-left: auto; }
-  .bar nav {
-    display: none;
-    flex-direction: column;
-    width: 100%;
-    padding: 0.35rem 0 0.6rem;
-  }
-  .bar.is-open nav { display: flex; }
+  .datos { justify-content: flex-end; }
 }
 
 @media (min-width: 800px) {
-  .bar { flex-wrap: nowrap; padding: 0.45rem var(--pad); }
-  .datos { flex-wrap: nowrap; }
-  .bar nav { gap: 0.15rem 0.25rem; flex-wrap: nowrap; }
+  .bar { padding: 0.45rem var(--pad); }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .vias { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .catalog { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
