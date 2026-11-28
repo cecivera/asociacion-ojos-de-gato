@@ -158,8 +158,9 @@ a { color: inherit; }
   width: 100%;
   height: max(28rem, 62vw, calc(100svh - 5.25rem));
   min-height: max(28rem, 62vw, calc(100svh - 5.25rem));
-  background: #5c3a32;
+  background: #ffffff;
   line-height: 0;
+  display: grid;
 }
 .hero-photo img {
   display: block;
