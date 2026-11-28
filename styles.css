@@ -158,14 +158,17 @@ a { color: inherit; }
   overflow: hidden;
   background: #ffffff;
   line-height: 0;
-  display: grid;
+  max-height: calc(100svh - 6.5rem);
 }
 .hero-photo img {
   display: block;
-  width: 100%;
-  height: 100%;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(100svh - 6.5rem);
+  margin-inline: auto;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 28%;
 }
 
 .hero-copy,
@@ -299,6 +302,11 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   .bar { flex-wrap: nowrap; padding: 0.45rem var(--pad); }
   .datos { flex-wrap: nowrap; }
   .bar nav { gap: 0.15rem 0.25rem; flex-wrap: nowrap; }
+  .hero-photo,
+  .hero-photo img {
+    max-height: calc(100svh - 3.5rem);
+  }
+  .hero-photo img { object-position: center 28%; }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .vias { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 }
