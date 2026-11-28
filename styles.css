@@ -1886,3 +1886,19 @@ form[data-otra-cantidad],
     flex-wrap: wrap !important;
   }
 }
+
+.compras > .hero-actions {
+  align-items: flex-end !important;
+}
+.compras > .hero-actions > a.btn,
+.compras > .hero-actions > form#donacion[data-otra-cantidad] {
+  align-self: flex-end !important;
+}
+.compras > .hero-actions > a.btn,
+.compras > .hero-actions .cantidad-row input,
+.compras > .hero-actions .cantidad-row .btn {
+  box-sizing: border-box !important;
+  height: 2.75rem !important;
+  min-height: 2.75rem !important;
+  max-height: 2.75rem !important;
+}
