@@ -434,10 +434,15 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   max-width: 40rem;
   text-align: left;
 }
+.colonias > p.madrid-salud span {
+  flex: 1 1 0;
+  min-width: 0;
+}
 .colonias > p.madrid-salud img {
   display: block;
   height: 3rem;
   width: auto;
+  max-width: 5rem;
   max-height: none;
   flex: 0 0 auto;
   background: #ffffff;
