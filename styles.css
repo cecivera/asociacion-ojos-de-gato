@@ -157,14 +157,15 @@ a { color: inherit; }
   margin: 0;
   overflow: hidden;
   background: #ffffff;
+  
+  width: 100%;
 }
 .hero-photo img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: center 28%;
+  object-position: center center;
 }
 
 .hero-copy,
