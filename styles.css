@@ -48,12 +48,33 @@ a { color: inherit; }
 .wordmark {
   display: inline-flex;
   align-items: center;
+  gap: 0.7rem;
   text-decoration: none;
   min-width: 0;
+  color: var(--ink);
 }
-.wordmark img {
-  width: min(11.5rem, 72vw);
-  height: auto;
+.mark, .wordmark img {
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
+}
+.lockup {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.05;
+}
+.org {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--olive);
+}
+.name {
+  font-family: Georgia, "Iowan Old Style", Times, serif;
+  font-size: clamp(1.05rem, 3.4vw, 1.25rem);
+  letter-spacing: -0.03em;
 }
 .bar nav {
   display: flex;

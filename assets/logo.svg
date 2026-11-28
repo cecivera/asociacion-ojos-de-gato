@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 48" role="img" aria-labelledby="logo-title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-labelledby="logo-title">
   <title id="logo-title">Asociación Ojos de Gato</title>
-  <rect width="48" height="48" fill="#6a7340"/>
-  <rect x="10" y="14.5" width="28" height="6" rx="1" fill="#f6f1ea"/>
-  <rect x="10" y="27.5" width="28" height="6" rx="1" fill="#f6f1ea"/>
-  <text x="60" y="20" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#6a7340">ASOCIACIÓN</text>
-  <text x="60" y="40" font-family="Georgia, 'Iowan Old Style', Times, serif" font-size="20" fill="#2a221c">Ojos de Gato</text>
+  <path fill="#6a7340" d="M22 35 L16 10 L40 30 L46 15 H64 L60 35.5 C70 40 71 58 40 66 C9 58 10 40 22 35 Z"/>
+  <ellipse cx="29" cy="47" rx="5.6" ry="6.6" fill="#f6f1ea"/>
+  <ellipse cx="46" cy="47" rx="5.6" ry="6.6" fill="#f6f1ea"/>
+  <text x="84" y="30" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#6a7340">ASOCIACIÓN</text>
+  <text x="84" y="56" font-family="Georgia, 'Iowan Old Style', Times, serif" font-size="26" fill="#2a221c">Ojos de Gato</text>
 </svg>
