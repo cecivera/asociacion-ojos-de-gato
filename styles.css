@@ -177,7 +177,8 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .steps span { display: block; margin-bottom: 0.4rem; font-weight: 650; }
 .steps p { color: var(--muted); }
 
-.donar > p { margin: 0; max-width: 38rem; }
+.donar > p { margin: 0 0 1.25rem; max-width: 38rem; }
+footer a { text-decoration: underline; text-underline-offset: 0.15em; }
 .vias {
   list-style: none;
   margin: 1.5rem 0 0;
