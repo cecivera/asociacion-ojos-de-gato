@@ -470,6 +470,13 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+.footer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem 1.5rem;
+}
 .footer-links {
   display: flex;
   flex-wrap: wrap;
@@ -481,6 +488,11 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   font-weight: 500;
 }
 .footer-links a:hover { color: var(--olive); }
+.footer-copy {
+  margin: 0 0 0 auto;
+  text-align: right;
+  font-size: 0.82rem;
+}
 .vias {
   list-style: none;
   margin: 1.5rem 0 0;
