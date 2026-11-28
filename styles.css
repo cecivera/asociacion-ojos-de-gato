@@ -138,17 +138,21 @@ a { color: inherit; }
 }
 .bar nav {
   display: none;
-  position: absolute;
-  top: 100%;
+  position: fixed;
+  top: 0;
   left: 0;
-  right: 0;
-  z-index: 21;
+  bottom: 0;
+  width: min(20.5rem, 88vw);
+  z-index: 19;
   flex-direction: column;
   align-items: stretch;
-  gap: 0;
-  padding: 0.4rem var(--pad) 0.7rem;
+  justify-content: flex-start;
+  gap: 0.1rem;
+  padding: 4.85rem 1.35rem 2rem;
   background: #ffffff;
-  border-bottom: 1px solid var(--line);
+  overflow-y: auto;
+  border: 0;
+  box-shadow: 10px 0 28px rgba(42, 34, 24, 0.12);
 }
 .bar nav a,
 .nav-toggle,
@@ -195,9 +199,8 @@ a { color: inherit; }
   margin: 0;
 }
 .burger {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  position: relative;
+  display: block;
   width: 1.15rem;
   height: 0.78rem;
   margin: 0;
@@ -206,13 +209,45 @@ a { color: inherit; }
 .burger::before,
 .burger::after {
   content: "";
-  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
   height: 1.5px;
   background: currentColor;
   border-radius: 1px;
 }
+.burger::before { top: 0; }
+.burger span { top: 50%; transform: translateY(-50%); }
+.burger::after { bottom: 0; }
+.bar.is-open .burger span { opacity: 0; }
+.bar.is-open .burger::before {
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+}
+.bar.is-open .burger::after {
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-50%) rotate(-45deg);
+}
 .bar.is-open nav { display: flex; }
-.bar nav a { width: 100%; }
+.bar nav a {
+  width: 100%;
+  min-height: 2.7rem;
+  padding: 0.4rem 0.1rem;
+  font-size: 1.02rem;
+  font-weight: 400;
+  color: var(--ink);
+  justify-content: space-between;
+}
+.bar nav a:hover { color: var(--olive); }
+body.nav-open { overflow: hidden; }
+body.nav-open::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(42, 34, 24, 0.28);
+  z-index: 18;
+}
 .nav-toggle:focus-visible,
 .nav-shop:focus-visible,
 .nav-icon:focus-visible,
@@ -672,7 +707,15 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   .catalog { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 }
 
-.bar nav a[aria-current="page"] { color: var(--ink); }
+.bar nav a[aria-current="page"] {
+  color: var(--olive);
+  font-weight: 500;
+}
+.bar nav a[aria-current="page"]::after {
+  content: "→";
+  margin-left: auto;
+  font-size: 1.05rem;
+}
 .cart-count {
   display: inline-flex;
   align-items: center;
