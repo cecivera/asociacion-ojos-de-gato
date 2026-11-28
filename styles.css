@@ -526,8 +526,9 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   max-width: 40rem;
 }
 .folleto-wide img {
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background: #fff;
 }
 .casa-photo {
   margin: 0 0 0.85rem;
