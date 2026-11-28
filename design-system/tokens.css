@@ -1,0 +1,43 @@
+/* Tokens extraídos de styles.css de la web */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/plus-jakarta-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/plus-jakarta-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/plus-jakarta-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/plus-jakarta-700.woff2") format("woff2");
+}
+
+:root {
+  --paper: #ffffff;
+  --paper-warm: #f5f1eb;
+  --ink: #2a2218;
+  --muted: #574c3a;
+  --line: #ddd4c4;
+  --olive: #867f4a;
+  --olive-ink: #ffffff;
+  --brick: #6a322c;
+  --pad: clamp(1rem, 4vw, 1.75rem);
+  --measure: 70rem;
+  --sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}

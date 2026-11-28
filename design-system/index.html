@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema de diseño — Ojos de Gato</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.5; }
+main { width: min(56rem, 100%); margin: 0 auto; padding: var(--pad); }
+h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); letter-spacing: -0.03em; }
+h2 { font-size: 1.25rem; margin: 2rem 0 0.8rem; }
+.kicker { margin: 0 0 0.5rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--olive); }
+.swatches { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.swatch { width: 7rem; }
+.chip { height: 4.5rem; border: 1px solid var(--line); }
+.swatch p { margin: 0.35rem 0 0; font-size: 0.75rem; }
+.icons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.icon { width: 6.5rem; text-align: center; padding: 0.8rem 0.4rem; border: 1px solid #f5f1eb; }
+.icon img { width: 24px; height: 24px; }
+.icon p { margin: 0.4rem 0 0; font-size: 0.7rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.7rem 1.05rem; text-decoration: none; font-weight: 600; border: 1px solid var(--ink); margin: 0 0.4rem 0.4rem 0; }
+.btn-solid { background: var(--ink); color: var(--paper); }
+.btn-line { background: var(--paper); color: var(--ink); }
+.mark { width: 4rem; height: 4rem; }
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Asociación Ojos de Gato</p>
+  <h1>Sistema de diseño</h1>
+  <p>Oliva <code>#867f4a</code> sobre papel blanco. Plus Jakarta Sans.</p>
+  <h2>Color</h2>
+  <div class="swatches">
+    <div class="swatch"><div class="chip" style="background:#867f4a"></div><p><b>oliva</b><br>#867f4a</p></div>
+    <div class="swatch"><div class="chip" style="background:#ffffff"></div><p><b>papel</b><br>#ffffff</p></div>
+    <div class="swatch"><div class="chip" style="background:#f5f1eb"></div><p><b>papel cálido</b><br>#f5f1eb</p></div>
+    <div class="swatch"><div class="chip" style="background:#2a2218"></div><p><b>tinta</b><br>#2a2218</p></div>
+    <div class="swatch"><div class="chip" style="background:#574c3a"></div><p><b>apagado</b><br>#574c3a</p></div>
+    <div class="swatch"><div class="chip" style="background:#ddd4c4"></div><p><b>línea</b><br>#ddd4c4</p></div>
+    <div class="swatch"><div class="chip" style="background:#6a322c"></div><p><b>muro</b><br>#6a322c</p></div>
+  </div>
+  <h2>Marca</h2>
+  <img class="mark" src="marca/mark.svg" alt="Isotipo Ojos de Gato">
+  <h2>Botones</h2>
+  <a class="btn btn-solid" href="#">Hazte Teaming</a>
+  <a class="btn btn-line" href="#">Dona por PayPal</a>
+  <h2>Iconos</h2>
+  <div class="icons">
+    <div class="icon"><img src="icons/cat.svg" alt=""><p>cat</p></div>
+    <div class="icon"><img src="icons/check.svg" alt=""><p>check</p></div>
+    <div class="icon"><img src="icons/circle-alert.svg" alt=""><p>circle-alert</p></div>
+    <div class="icon"><img src="icons/ear.svg" alt=""><p>ear</p></div>
+    <div class="icon"><img src="icons/euro.svg" alt=""><p>euro</p></div>
+    <div class="icon"><img src="icons/external-link.svg" alt=""><p>external-link</p></div>
+    <div class="icon"><img src="icons/hand-heart.svg" alt=""><p>hand-heart</p></div>
+    <div class="icon"><img src="icons/heart-handshake.svg" alt=""><p>heart-handshake</p></div>
+    <div class="icon"><img src="icons/heart.svg" alt=""><p>heart</p></div>
+    <div class="icon"><img src="icons/house.svg" alt=""><p>house</p></div>
+    <div class="icon"><img src="icons/mail.svg" alt=""><p>mail</p></div>
+    <div class="icon"><img src="icons/map-pin.svg" alt=""><p>map-pin</p></div>
+    <div class="icon"><img src="icons/paw-print.svg" alt=""><p>paw-print</p></div>
+    <div class="icon"><img src="icons/scissors.svg" alt=""><p>scissors</p></div>
+    <div class="icon"><img src="icons/shopping-bag.svg" alt=""><p>shopping-bag</p></div>
+    <div class="icon"><img src="icons/stethoscope.svg" alt=""><p>stethoscope</p></div>
+  </div>
+</main>
+</body>
+</html>

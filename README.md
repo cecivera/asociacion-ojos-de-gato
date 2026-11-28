@@ -1,14 +1,33 @@
-# ojos de gato
+# Asociación Ojos de Gato
 
-Landing de la asociación **Ojos de Gato**: colonias de gatos callejeros en Madrid. La página explica el corte recto de una oreja como señal de esterilización (izquierda en hembras, derecha en machos, en estas colonias) y recoge avisos. La tienda está en `tienda.html`: pienso, transporte, casitas de Carlos, camisetas y sudaderas.
+## Español
 
-El pago de la tienda es **Stripe Checkout en euros**. En España funciona con Visa, Mastercard, Apple Pay y Google Pay. Bizum no está aún. Teaming (1 € al mes) es una donación aparte. No hay PayPal en la cabecera ni formulario de tarjeta en la página: el botón **Pagar** redirige a Stripe.
+Web de la asociación **Ojos de Gato**: colonias de gatos callejeros en Madrid.
 
-La dirección visual toma de [WADA / Cossette, 2022](https://www.rebrand.gallery/rebrand/wada) el cuadrado, las dos barras, las minúsculas y una paleta de “campo de juego” (césped, tierra, asfalto). No copia el logo.
+La página explica el **CER** (Captura, Esterilización, Retorno) y el corte recto de una oreja como señal de que el gato ya está esterilizado: en estas colonias, izquierda en hembras y derecha en machos. Un mordisco o un desgarro no cuentan.
 
-## Local
+También incluye:
 
-El servidor estático y el endpoint `POST /api/checkout` salen del mismo proceso, en el puerto **47231**:
+- **Tienda** (`tienda.html`): pienso, transporte, casitas de Carlos, camisetas y sudaderas. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra.
+- **Para empresas**: patrocinio de casitas (por ejemplo 1.000 €; el importe se puede cambiar) y lotes con logo.
+- **Donaciones**: Teaming (1 € al mes), comida, traslados y veterinario (~3.000 € al mes entre cinco colonias).
+- **Voluntariado**: si vives cerca (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), tienes tiempo y constancia.
+
+El pago de la tienda es **Stripe Checkout en euros** (Visa, Mastercard, Apple Pay, Google Pay). Bizum no está aún. No hay PayPal en la cabecera ni formulario de tarjeta en la página: **Pagar** abre Stripe.
+
+### Marca
+
+Oliva `#867f4a`, fondo blanco, Plus Jakarta Sans. Isotipo de gato con oreja cortada, ojos almendrados e inclinación a la izquierda.
+
+| Qué | Dónde |
+| --- | --- |
+| Página | `index.html`, `styles.css` |
+| Tienda | `tienda.html`, `shop.js`, `products.js` |
+| Marca y foto | `assets/mark.svg`, `assets/logo.svg`, `assets/gato.jpg` |
+| Fuentes | `assets/fonts/` |
+| Sistema de diseño | `design-system/` (iconos, tokens, componentes) |
+
+### Local
 
 ```bash
 node server.js
@@ -16,13 +35,50 @@ node server.js
 
 Abre `http://127.0.0.1:47231/`.
 
-Sin `STRIPE_SECRET_KEY` el botón sigue diciendo Pagar, etiquetado como **demo / no se cobra**, y redirige a `exito.html?demo=1`. Con la clave, crea una Checkout Session real.
+Sin `STRIPE_SECRET_KEY` el pago es **demo** (no cobra). Con la clave, crea una sesión real de Stripe. No subas secretos al git.
 
 ```bash
-STRIPE_SECRET_KEY=sk_test_… node server.js
+npm test
 ```
 
-Variable de entorno: **`STRIPE_SECRET_KEY`**. No la subas al git. La clave publicable no hace falta: el cobro es en Stripe Checkout hospedado.
+---
+
+## English
+
+Website for **Ojos de Gato**, a Madrid non-profit caring for street-cat colonies.
+
+The page explains **TNR** (Trap, Neuter, Return) and the straight ear-tip cut as the mark that a cat is already sterilised: in these colonies, left ear for females, right ear for males. Bites or tears do not count.
+
+It also includes:
+
+- **Shop** (`tienda.html`): kibble, transport, Carlos’s cat houses, t-shirts and hoodies. Packs of **100, 200 and 500 houses** for streets and parks, with the buyer’s logo.
+- **For companies**: house sponsorship (about €1,000; the amount can change) and logo packs.
+- **Donations**: Teaming (€1/month), food, transport and vet bills (~€3,000/month across five colonies).
+- **Volunteers**: if you live nearby (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), have time and can be consistent.
+
+Shop checkout is **Stripe Checkout in euros** (Visa, Mastercard, Apple Pay, Google Pay). Bizum is not available yet. There is no PayPal in the header and no card form on the page: **Pay** opens Stripe.
+
+### Brand
+
+Olive `#867f4a`, white page, Plus Jakarta Sans. Cat mark with a clipped ear, almond eyes, slight tilt to the left.
+
+| What | Where |
+| --- | --- |
+| Site | `index.html`, `styles.css` |
+| Shop | `tienda.html`, `shop.js`, `products.js` |
+| Mark and photo | `assets/mark.svg`, `assets/logo.svg`, `assets/gato.jpg` |
+| Fonts | `assets/fonts/` |
+| Design system | `design-system/` (icons, tokens, components) |
+
+### Local
+
+```bash
+node server.js
+```
+
+Open `http://127.0.0.1:47231/`.
+
+Without `STRIPE_SECRET_KEY` checkout is **demo** (no charge). With the key, Stripe creates a real session. Do not commit secrets.
 
 ```bash
 npm test

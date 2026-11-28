@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Asociación Ojos de Gato</title>
+  <g transform="rotate(-17 40 38)">
+    <path fill="#867f4a" d="M22 35 L16 10 L40 30 L46 15 H64 L60 35.5 C70 40 71 58 40 66 C9 58 10 40 22 35 Z"/>
+    <path fill="#f5f1eb" d="M25.2 47.2 C26.2 45 27.8 44 29.6 44 C31.4 44 33 45 34 47.2 C33 49.4 31.4 50.4 29.6 50.4 C27.8 50.4 26.2 49.4 25.2 47.2 Z"/>
+    <path fill="#f5f1eb" d="M42 47.2 C43 45 44.6 44 46.4 44 C48.2 44 49.8 45 50.8 47.2 C49.8 49.4 48.2 50.4 46.4 50.4 C44.6 50.4 43 49.4 42 47.2 Z"/>
+  </g>
+  <text x="84" y="30" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#867f4a">ASOCIACIÓN</text>
+  <text x="84" y="56" font-family="Georgia, 'Iowan Old Style', Times, serif" font-size="26" fill="#2a2218">Ojos de Gato</text>
+</svg>
