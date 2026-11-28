@@ -1,17 +1,17 @@
 :root {
-  --paper: #f5f1eb;
+  --paper: #ffffff;
   --ink: #2a2218;
   --muted: #574c3a;
   --line: #ddd4c4;
   --olive: #867f4a;
-  --olive-ink: #f5f1eb;
+  --olive-ink: #ffffff;
   --brick: #6a322c;
   --pad: clamp(1rem, 4vw, 1.75rem);
   --measure: 70rem;
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: auto; }
+html { scroll-behavior: auto; background: #ffffff; }
 body {
   margin: 0;
   background: var(--paper);
@@ -43,7 +43,7 @@ a { color: inherit; }
   gap: 0.7rem 1.25rem;
   padding: 0.75rem var(--pad);
   border-bottom: 1px solid var(--line);
-  background: var(--paper);
+  background: #ffffff;
 }
 .wordmark {
   display: inline-flex;
