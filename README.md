@@ -23,8 +23,8 @@ La asociación es **Ojos de Gato**. **mikelli** (minúsculas) es solo la marca d
 
 | Qué | Dónde |
 | --- | --- |
-| Página | `index.html`, `styles.css` |
-| Tienda | `tienda.html`, `shop.js`, `products.js` |
+| Página | `index.html`, `senal.html`, `colonias.html`, `empresas.html`, `donar.html`, `styles.css` |
+| Tienda | `tienda.html`, `shop.js`, `products.js` (las casitas se piden aquí, no en el menú) |
 | Marca y foto | `assets/mark.svg`, `assets/logo.svg`, `assets/gato-hero.jpg` (orejas enteras) |
 | Fuentes | `assets/fonts/` |
 | Sistema de diseño | `design-system/` (iconos, tokens, componentes) |
