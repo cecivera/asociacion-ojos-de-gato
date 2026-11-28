@@ -1,7 +1,12 @@
 /** Server-side catalog. Prices in euros; Checkout converts to cents. Never trust the browser. */
 export const PRODUCTS = {
   pienso: { name: "Saco de pienso 15 kg", price: 28, kind: "Comida" },
-  transporte: { name: "Traslado", price: 40, kind: "Traslado" },
+  clinica: { name: "Tests, antibióticos y vacunas", price: 70, kind: "Veterinario" },
+  donacion: {
+    name: "Quiero colaborar con otra cantidad",
+    kind: "Colaboración",
+    openAmount: true
+  },
   "casita-oreja": { name: "Casita Oreja", price: 25, kind: "Casita" },
   "casita-colonia": { name: "Casita Colonia", price: 25, kind: "Casita" },
   veterinario: { name: "Cura veterinaria", price: 55, kind: "Veterinario" },

@@ -10,7 +10,7 @@ La página explica el **CER** (Captura, Esterilización, Retorno) y el corte rec
 
 También incluye:
 
-- **Tienda** (`tienda.html`): pienso, transporte, veterinario y casas **mikeli**. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra. La ropa no está, todavía no hay.
+- **Tienda** (`tienda.html`): pienso, veterinario, tests y casas **mikeli**. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra. La ropa no está, todavía no hay.
 - **Para empresas**: lotes de casitas a 25 € la unidad (100, 200 o 500) y el logo de quien las financia.
 - **Donaciones**: Teaming (1 € al mes), comida, traslados y veterinario (~3.000 € al mes entre cinco colonias).
 - **Voluntariado**: si vives cerca (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), tienes tiempo y constancia.
@@ -78,7 +78,7 @@ The page explains **TNR** (Trap, Neuter, Return) and the straight ear-tip cut as
 
 It also includes:
 
-- **Shop** (`tienda.html`): kibble, transport, **mikeli** houses, t-shirts and hoodies. Packs of **100, 200 and 500 houses** for streets and parks, with the buyer’s logo.
+- **Shop** (`tienda.html`): kibble, vet care and **mikeli** houses, t-shirts and hoodies. Packs of **100, 200 and 500 houses** for streets and parks, with the buyer’s logo.
 - **For companies**: house sponsorship (about €1,000; the amount can change) and logo packs.
 - **Donations**: Teaming (€1/month), food, transport and vet bills (~€3,000/month across five colonies).
 - **Volunteers**: if you live nearby (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), have time and can be consistent.

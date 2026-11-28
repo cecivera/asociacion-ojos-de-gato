@@ -23,12 +23,12 @@
       cta: "Comprar cura veterinaria"
     },
     {
-      id: "transporte",
-      kicker: "Traslado",
-      name: "Traslado",
-      price: 40,
-      funds: "Jaula, gasolina y el viaje. El traslado de los gatos de las colonias, en general.",
-      cta: "Comprar traslado"
+      id: "clinica",
+      kicker: "Veterinario",
+      name: "Tests, antibióticos y vacunas",
+      price: 70,
+      funds: "Tests, antibióticos y vacunas para un gato de las colonias.",
+      cta: "Comprar tests, antibióticos y vacunas"
     },
     {
       id: "casita-oreja",
@@ -86,7 +86,14 @@
     }
   ];
 
-  var byId = {};
+  var byId = {
+    donacion: {
+      id: "donacion",
+      kicker: "Colaboración",
+      name: "Quiero colaborar con otra cantidad",
+      openAmount: true
+    }
+  };
   PRODUCTS.forEach(function (p) { byId[p.id] = p; });
 
   function money(n) {
@@ -103,6 +110,11 @@
       if (!raw || typeof raw !== "object") return {};
       var out = {};
       Object.keys(raw).forEach(function (id) {
+        if (id === "donacion") {
+          var euros = parseInt(raw[id], 10);
+          if (euros >= 1 && euros <= 500) out[id] = euros;
+          return;
+        }
         var n = parseInt(raw[id], 10);
         if (byId[id] && !byId[id].soldOut && byId[id].price && n > 0) out[id] = n;
       });
@@ -118,33 +130,38 @@
   }
 
   function countItems(cart) {
-    return Object.keys(cart).reduce(function (sum, id) { return sum + cart[id]; }, 0);
+    return Object.keys(cart).reduce(function (sum, id) {
+      return sum + (id === "donacion" ? 1 : cart[id]);
+    }, 0);
   }
 
   function cartTotal(cart) {
     return Object.keys(cart).reduce(function (sum, id) {
+      if (id === "donacion") return sum + cart[id];
       return sum + byId[id].price * cart[id];
     }, 0);
   }
 
   function cartItems(cart) {
     return Object.keys(cart).map(function (id) {
+      if (id === "donacion") return { id: id, quantity: 1, amount: cart[id] };
       return { id: id, quantity: cart[id] };
     });
   }
 
   function addItem(id) {
     var product = byId[id];
-    if (!product || product.soldOut || !product.price) return;
+    if (!product || product.soldOut || product.openAmount || !product.price) return;
     var cart = readCart();
     cart[id] = (cart[id] || 0) + 1;
     writeCart(cart);
   }
 
   function setQty(id, qty) {
+    if (id === "donacion") return;
     var cart = readCart();
     var n = parseInt(qty, 10);
-    if (!byId[id] || byId[id].soldOut || !byId[id].price) return;
+    if (!byId[id] || byId[id].soldOut || byId[id].openAmount || !byId[id].price) return;
     if (!n || n < 1) delete cart[id];
     else cart[id] = n;
     writeCart(cart);
@@ -220,16 +237,24 @@
       var qty = cart[id];
       var li = document.createElement("li");
       li.className = "cesta-linea";
-      li.innerHTML =
-        '<div class="cesta-info"><strong>' + p.name + "</strong><span>" +
-        money(p.price) + " · " + p.kicker + "</span></div>" +
-        '<div class="qty">' +
-        '<button type="button" data-dec="' + id + '" aria-label="Quitar uno de ' + p.name + '">−</button>' +
-        '<span aria-live="polite">' + qty + "</span>" +
-        '<button type="button" data-inc="' + id + '" aria-label="Añadir uno de ' + p.name + '">+</button>' +
-        "</div>" +
-        '<p class="cesta-linea-total">' + money(p.price * qty) + "</p>" +
-        '<button class="cesta-quitar" type="button" data-remove="' + id + '">Quitar</button>';
+      if (id === "donacion") {
+        li.innerHTML =
+          '<div class="cesta-info"><strong>' + p.name + "</strong><span>" +
+          money(qty) + "</span></div>" +
+          '<p class="cesta-linea-total">' + money(qty) + "</p>" +
+          '<button class="cesta-quitar" type="button" data-remove="' + id + '">Quitar</button>';
+      } else {
+        li.innerHTML =
+          '<div class="cesta-info"><strong>' + p.name + "</strong><span>" +
+          money(p.price) + " · " + p.kicker + "</span></div>" +
+          '<div class="qty">' +
+          '<button type="button" data-dec="' + id + '" aria-label="Quitar uno de ' + p.name + '">−</button>' +
+          '<span aria-live="polite">' + qty + "</span>" +
+          '<button type="button" data-inc="' + id + '" aria-label="Añadir uno de ' + p.name + '">+</button>' +
+          "</div>" +
+          '<p class="cesta-linea-total">' + money(p.price * qty) + "</p>" +
+          '<button class="cesta-quitar" type="button" data-remove="' + id + '">Quitar</button>';
+      }
       list.appendChild(li);
     });
 
@@ -434,6 +459,36 @@
 
     var teaming = document.getElementById("pedido-teaming");
     if (teaming) teaming.href = TEAMING;
+
+    document.querySelectorAll("form[data-otra-cantidad]").forEach(function (form) {
+      var input = form.elements.namedItem("euros");
+      if (input) {
+        input.addEventListener("input", function () { input.setCustomValidity(""); });
+      }
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var raw = String((input && input.value) || "").trim();
+        var n = /^\d+$/.test(raw) ? parseInt(raw, 10) : NaN;
+        if (!n || n < 1 || n > 500) {
+          if (input) {
+            input.setCustomValidity("Escribe un importe entero entre 1 y 500 €.");
+            input.reportValidity();
+          }
+          return;
+        }
+        if (input) input.setCustomValidity("");
+        var cart = readCart();
+        cart.donacion = n;
+        writeCart(cart);
+        var button = form.querySelector("button");
+        if (!button) return;
+        var original = button.textContent;
+        button.textContent = "Ya está";
+        window.setTimeout(function () {
+          if (button.isConnected) button.textContent = original;
+        }, 1400);
+      });
+    });
   }
 
   function wireNav() {

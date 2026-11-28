@@ -62,6 +62,14 @@ export function originFrom(request) {
   return isDemo() ? LOCAL_ORIGIN : PUBLISHED_ORIGIN;
 }
 
+function eurosEnteros(value) {
+  if (typeof value === "number" && Number.isInteger(value)) return value;
+  if (typeof value === "string" && /^-?\d+$/.test(value.trim())) {
+    return Number.parseInt(value, 10);
+  }
+  return null;
+}
+
 function parseItems(body) {
   const raw = Array.isArray(body?.items) ? body.items : [];
   if (!raw.length) {
@@ -71,6 +79,7 @@ function parseItems(body) {
     return { error: "Demasiados artículos en el pedido." };
   }
   const merged = new Map();
+  let donation = null;
   for (const row of raw) {
     const id = typeof row?.id === "string" ? row.id : "";
     const quantity = Number.parseInt(row?.quantity, 10);
@@ -79,6 +88,17 @@ function parseItems(body) {
     }
     if (!Number.isFinite(quantity) || quantity < 1) {
       return { error: "La cantidad no es válida." };
+    }
+    if (PRODUCTS[id].openAmount) {
+      if (quantity !== 1 || donation != null) {
+        return { error: "La cantidad no es válida." };
+      }
+      const amount = eurosEnteros(row?.amount);
+      if (amount == null || amount < 1 || amount > 500) {
+        return { error: "El importe tiene que ser un número entero entre 1 y 500 €." };
+      }
+      donation = amount;
+      continue;
     }
     const next = (merged.get(id) || 0) + quantity;
     if (next > MAX_QTY) {
@@ -89,6 +109,14 @@ function parseItems(body) {
   const items = [];
   for (const [id, quantity] of merged) {
     items.push({ id, quantity, product: PRODUCTS[id] });
+  }
+  if (donation != null) {
+    items.push({
+      id: "donacion",
+      quantity: 1,
+      amount: donation,
+      product: { ...PRODUCTS.donacion, price: donation }
+    });
   }
   return { items };
 }

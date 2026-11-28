@@ -135,6 +135,50 @@ test("POST fusiona cantidades del mismo producto y respeta el tope", async () =>
   assert.equal(data.demo, true);
 });
 
+test("la clínica sustituye al traslado y cuesta 70 euros", () => {
+  assert.equal(PRODUCTS.transporte, undefined);
+  assert.equal(PRODUCTS.clinica.name, "Tests, antibióticos y vacunas");
+  assert.equal(PRODUCTS.clinica.price, 70);
+  assert.equal(PRODUCTS.clinica.kind, "Veterinario");
+});
+
+test("POST donación de 5 € en demo redirige a éxito", async () => {
+  delete process.env.STRIPE_SECRET_KEY;
+  const res = await POST(
+    new Request("http://127.0.0.1:47231/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ items: [{ id: "donacion", quantity: 1, amount: 5 }] })
+    })
+  );
+  const data = await res.json();
+  assert.equal(res.status, 200);
+  assert.equal(data.demo, true);
+  assert.match(data.url, /exito\.html\?demo=1/);
+});
+
+test("POST donación de 0 o 5000 €, o sin importe, se rechaza", async () => {
+  delete process.env.STRIPE_SECRET_KEY;
+  for (const amount of [0, 5000]) {
+    const res = await POST(
+      new Request("http://127.0.0.1:47231/api/checkout", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ items: [{ id: "donacion", quantity: 1, amount }] })
+      })
+    );
+    assert.equal(res.status, 400);
+  }
+  const missing = await POST(
+    new Request("http://127.0.0.1:47231/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ items: [{ id: "donacion", quantity: 1 }] })
+    })
+  );
+  assert.equal(missing.status, 400);
+});
+
 test("POST lotes de 100, 200 y 500 casitas en demo", async () => {
   delete process.env.STRIPE_SECRET_KEY;
   for (const id of ["casitas-100", "casitas-200", "casitas-500"]) {
