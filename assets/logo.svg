@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 48" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Asociación Ojos de Gato</title>
+  <rect width="48" height="48" fill="#6a7340"/>
+  <rect x="10" y="14.5" width="28" height="6" rx="1" fill="#f6f1ea"/>
+  <rect x="10" y="27.5" width="28" height="6" rx="1" fill="#f6f1ea"/>
+  <text x="60" y="20" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="11" font-weight="700" letter-spacing="2.2" fill="#6a7340">ASOCIACIÓN</text>
+  <text x="60" y="40" font-family="Georgia, 'Iowan Old Style', Times, serif" font-size="20" fill="#2a221c">Ojos de Gato</text>
+</svg>

@@ -44,12 +44,13 @@ a { color: inherit; }
 .wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
   text-decoration: none;
-  font-weight: 650;
-  letter-spacing: -0.02em;
+  flex-shrink: 0;
 }
-.mark { width: 1.6rem; height: 1.6rem; }
+.mark, .wordmark img {
+  width: 11.5rem;
+  height: auto;
+}
 .bar nav { display: flex; gap: 1.4rem; }
 .bar nav a {
   text-decoration: none;
@@ -195,6 +196,7 @@ footer p { margin: 0; }
 @media (max-width: 800px) {
   .bar { flex-wrap: wrap; }
   .bar nav { width: 100%; }
+  .wordmark img { width: 10rem; }
   .hero-photo img { height: 22rem; object-position: 48% 40%; }
   .steps, .ayudar { grid-template-columns: 1fr; }
 }
