@@ -5,9 +5,9 @@ Notas de uso extraídas de `index.html` + `styles.css`. Paleta: oliva `#867f4a` 
 ## Marca
 
 - **Isotipo** (`marca/mark.svg`): gato con la oreja izquierda en corte recto, rotado ~17°. Relleno oliva, ojos en papel cálido `#f5f1eb`. Favicon y wordmark.
-- **Lockup** (`marca/logo.svg`): isotipo + «ASOCIACIÓN» en versales oliva + «Ojos de Gato».
+- **Lockup** (`marca/logo.svg`): isotipo + «mikelli» en minúsculas.
 
-En la cabecera de la web el lockup es HTML (no el SVG): `Asociación` en 0.6rem / 700 / 0.16em, `Ojos de Gato` en ~1rem / 700.
+En la cabecera de la web el lockup es HTML (no el SVG): `mikelli` en ~1.1rem / 700, sin versales de asociación.
 
 ## Botones
 

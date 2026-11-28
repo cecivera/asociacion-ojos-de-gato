@@ -101,7 +101,7 @@ export async function POST(request) {
     params.set(`line_items[${i}][price_data][product_data][name]`, item.product.name);
     params.set(
       `line_items[${i}][price_data][product_data][description]`,
-      item.product.kind + " · Asociación Ojos de Gato"
+      item.product.kind + " · mikelli"
     );
   });
 

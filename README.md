@@ -1,8 +1,8 @@
-# Asociación Ojos de Gato
+# mikelli
 
 ## Español
 
-Web de la asociación **Ojos de Gato**: colonias de gatos callejeros en Madrid.
+Web de **mikelli** (por ahora ese es el nombre de marca): colonias de gatos callejeros en Madrid.
 
 La página pública habla en **cheli madrileño** (tronco, keli, pasta, nasti, pavo). Los hechos del CER y los nombres de producto se quedan claros.
 
@@ -19,7 +19,7 @@ El pago de la tienda es **Stripe Checkout en euros** (Visa, Mastercard, Apple Pa
 
 ### Marca
 
-Oliva `#867f4a`, fondo blanco, Plus Jakarta Sans. Isotipo de gato con oreja cortada, ojos almendrados e inclinación a la izquierda.
+La marca pública, por ahora, es **mikelli** (minúsculas). Oliva `#867f4a`, fondo blanco, Plus Jakarta Sans. Isotipo de gato con oreja cortada, ojos almendrados e inclinación a la izquierda.
 
 | Qué | Dónde |
 | --- | --- |
@@ -70,7 +70,7 @@ También: [openart.ai/mcp/cursor](https://openart.ai/mcp/cursor/) → **Connect 
 
 ## English
 
-Website for **Ojos de Gato**, a Madrid non-profit caring for street-cat colonies.
+Website for **mikelli** (working brand name), a Madrid non-profit caring for street-cat colonies.
 
 Public copy is **Madrid street Spanish (cheli)**. CER/TNR facts and product names stay plain.
 
@@ -87,7 +87,7 @@ Shop checkout is **Stripe Checkout in euros** (Visa, Mastercard, Apple Pay, Goog
 
 ### Brand
 
-Olive `#867f4a`, white page, Plus Jakarta Sans. Cat mark with a clipped ear, almond eyes, slight tilt to the left.
+The public brand, for now, is **mikelli** (lowercase). Olive `#867f4a`, white page, Plus Jakarta Sans. Cat mark with a clipped ear, almond eyes, slight tilt to the left.
 
 | What | Where |
 | --- | --- |

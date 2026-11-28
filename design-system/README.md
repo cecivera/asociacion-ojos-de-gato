@@ -1,4 +1,4 @@
-# Sistema de diseño — Ojos de Gato
+# Sistema de diseño — mikelli
 
 Iconos, marca, fuentes y tokens de color de la asociación. Extraídos de la web (`styles.css`) para no dejar solo un volcado de archivos.
 
