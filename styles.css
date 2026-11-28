@@ -401,7 +401,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   grid-template-columns: 1fr;
   gap: 1.25rem;
 }
-.steps li { border-top: 2px solid var(--ink); padding-top: 0.85rem; }
+.steps li { border-top: 0; padding-top: 0; }
 .steps span { display: block; margin-bottom: 0.4rem; font-weight: 600; }
 .steps p { color: var(--muted); }
 
@@ -605,6 +605,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   align-items: center;
   gap: 0.75rem 1.5rem;
   width: 100%;
+  margin-top: 0.25rem;
 }
 .footer-links {
   display: flex;
@@ -738,25 +739,53 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   display: grid;
   gap: 1rem;
 }
-.sponsor-strip { margin-top: 0.4rem; }
+.sponsor-strip {
+  margin-top: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.sponsor-strip > .btn {
+  align-self: center;
+  margin: 2.5rem 0 0;
+}
+.footer-bar {
+  margin-top: 2.75rem;
+  padding-top: 0.25rem;
+}
 .sponsor-list {
   list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin: 0.75rem 0 1rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 9.5rem));
+  justify-content: center;
+  gap: 0.85rem;
+  width: 100%;
+  margin: 1.25rem 0 0;
   padding: 0;
 }
 .sponsor-list a {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  min-height: 4rem;
-  padding: 0 1.15rem;
+  justify-content: center;
+  min-height: 5.5rem;
+  padding: 0.6rem 0.8rem;
   border: 1px solid var(--ink);
   text-decoration: none;
   font-weight: 700;
   letter-spacing: -0.03em;
   color: var(--ink);
+  text-align: center;
+}
+.sponsor-list a.sponsor-slot {
+  border-style: dashed;
+  border-color: var(--line);
+  color: var(--muted);
+  font-weight: 500;
+  background: transparent;
+}
+@media (min-width: 700px) {
+  .sponsor-list { grid-template-columns: repeat(4, minmax(0, 9.5rem)); }
 }
 .sponsor-list a:hover,
 .sponsor-list a[aria-current="page"] {
