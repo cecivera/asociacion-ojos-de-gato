@@ -156,15 +156,16 @@ a { color: inherit; }
 .hero-photo {
   margin: 0;
   overflow: hidden;
-  background: #5c3a32;
+  background: #ffffff;
   line-height: 0;
+  display: grid;
 }
 .hero-photo img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: cover;
-  object-position: center center;
+  object-position: center top;
 }
 
 .hero-copy,
