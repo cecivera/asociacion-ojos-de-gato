@@ -1296,6 +1296,13 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   flex: 0 0 auto;
 }
 .cuenta-or { margin: 1.15rem 0 0.85rem; text-align: left; }
+.cuenta [data-cuenta-forms] {
+  display: block !important;
+}
+.cuenta .cuenta-modes,
+.cuenta .cuenta-social {
+  display: flex !important;
+}
 .empresas > p { margin: 0 0 0.5rem; max-width: 38rem; }
 .pack-catalog { margin-top: 1.5rem; }
 .pack .btn { align-self: flex-start; }
