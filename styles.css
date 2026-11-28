@@ -1903,3 +1903,25 @@ form[data-otra-cantidad],
   min-height: 2.75rem !important;
   max-height: 2.75rem !important;
 }
+
+.compras > .hero-actions .cantidad-row {
+  align-items: center !important;
+}
+.compras > .hero-actions .cantidad-row input,
+.compras > .hero-actions .cantidad-row .btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: center !important;
+  height: 2.75rem !important;
+  min-height: 2.75rem !important;
+  max-height: 2.75rem !important;
+  margin: 0 !important;
+  padding: 0 0.9rem !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
+}
+.compras > .hero-actions .cantidad-row input {
+  width: 6.5rem !important;
+  padding: 0 0.55rem !important;
+}
