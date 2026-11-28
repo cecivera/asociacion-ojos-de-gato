@@ -2163,13 +2163,14 @@ form[data-otra-cantidad],
   flex: 0 0 auto;
   box-sizing: border-box;
   width: auto !important;
-  height: 2rem !important;
-  min-height: 2rem !important;
-  max-height: 2rem !important;
+  height: 1.75rem !important;
+  min-height: 1.75rem !important;
+  max-height: 1.75rem !important;
   margin-top: auto !important;
-  padding: 0 0.75rem !important;
+  padding: 0 0.625rem !important;
+  border-radius: 0;
   font-size: 0.75rem !important;
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1 !important;
   letter-spacing: 0;
   white-space: nowrap !important;
@@ -2201,13 +2202,14 @@ form[data-otra-cantidad],
 .pack-catalog .casa.pack .btn.btn-sm {
   align-self: flex-start !important;
   width: auto !important;
-  height: 2rem !important;
-  min-height: 2rem !important;
-  max-height: 2rem !important;
+  height: 1.75rem !important;
+  min-height: 1.75rem !important;
+  max-height: 1.75rem !important;
   margin: 0.35rem 0 0 !important;
-  padding: 0 0.75rem !important;
+  padding: 0 0.625rem !important;
+  border-radius: 0 !important;
   font-size: 0.75rem !important;
-  font-weight: 600 !important;
+  font-weight: 500 !important;
   line-height: 1 !important;
   white-space: nowrap !important;
 }
