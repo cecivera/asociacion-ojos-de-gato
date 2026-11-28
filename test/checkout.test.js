@@ -54,7 +54,7 @@ test("POST pienso y casita en demo redirige a éxito", async () => {
   assert.match(data.url, /exito\.html\?demo=1/);
 });
 
-test("POST patrocinio de empresa 1000 € en demo", async () => {
+test("POST patrocinio de una casita a 25 € en demo", async () => {
   delete process.env.STRIPE_SECRET_KEY;
   const res = await POST(
     new Request("http://127.0.0.1:47231/api/checkout", {
@@ -77,9 +77,11 @@ test("los tres lotes de casitas tienen nombre y precio", () => {
   assert.equal(PRODUCTS["casitas-100"].name, "100 casitas para calles y parques");
   assert.equal(PRODUCTS["casitas-200"].name, "200 casitas para calles y parques");
   assert.equal(PRODUCTS["casitas-500"].name, "500 casitas para calles y parques");
-  assert.equal(PRODUCTS["casitas-100"].price, 10000);
-  assert.equal(PRODUCTS["casitas-200"].price, 20000);
-  assert.equal(PRODUCTS["casitas-500"].price, 50000);
+  assert.equal(PRODUCTS["casitas-100"].price, 2500);
+  assert.equal(PRODUCTS["casitas-200"].price, 5000);
+  assert.equal(PRODUCTS["casitas-500"].price, 12500);
+  assert.equal(PRODUCTS["casita-colonia"].price, 25);
+  assert.ok(Object.values(PRODUCTS).filter((p) => p.kind === "Casita").every((p) => p.price <= 25));
 });
 
 test("POST no redirige a un Host ajeno", async () => {

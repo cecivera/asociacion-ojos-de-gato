@@ -1,28 +1,28 @@
 /** Server-side catalog. Prices in euros; Checkout converts to cents. Never trust the browser. */
 export const PRODUCTS = {
   pienso: { name: "Saco de pienso 15 kg", price: 28, kind: "Comida" },
-  transporte: { name: "Pack de transporte", price: 40, kind: "Traslado" },
+  transporte: { name: "Traslado", price: 40, kind: "Traslado" },
   "casita-oreja": { name: "Casita Oreja", price: 25, kind: "Casita" },
-  "casita-colonia": { name: "Casita Colonia", price: 120, kind: "Casita" },
+  "casita-colonia": { name: "Casita Colonia", price: 25, kind: "Casita" },
   veterinario: { name: "Cura veterinaria", price: 55, kind: "Veterinario" },
   "casitas-100": {
     name: "100 casitas para calles y parques",
-    price: 10000,
+    price: 2500,
     kind: "Para empresas"
   },
   "casitas-200": {
     name: "200 casitas para calles y parques",
-    price: 20000,
+    price: 5000,
     kind: "Para empresas"
   },
   "casitas-500": {
     name: "500 casitas para calles y parques",
-    price: 50000,
+    price: 12500,
     kind: "Para empresas"
   },
   "casita-patrocinio": {
     name: "Patrocinio de casita (empresa)",
-    price: 1000,
+    price: 25,
     kind: "Patrocinio"
   }
 };

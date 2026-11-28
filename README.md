@@ -11,7 +11,7 @@ La página explica el **CER** (Captura, Esterilización, Retorno) y el corte rec
 También incluye:
 
 - **Tienda** (`tienda.html`): pienso, transporte, veterinario y casas **mikeli**. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra. La ropa no está, todavía no hay.
-- **Para empresas**: patrocinio de casitas (por ejemplo 1.000 €; el importe se puede cambiar) y lotes con logo.
+- **Para empresas**: lotes de casitas a 25 € la unidad (100, 200 o 500) y el logo de quien las financia.
 - **Donaciones**: Teaming (1 € al mes), comida, traslados y veterinario (~3.000 € al mes entre cinco colonias).
 - **Voluntariado**: si vives cerca (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), tienes tiempo y constancia.
 

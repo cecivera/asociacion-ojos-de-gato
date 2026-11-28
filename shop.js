@@ -25,9 +25,9 @@
     {
       id: "transporte",
       kicker: "Traslado",
-      name: "Pack de transporte",
+      name: "Traslado",
       price: 40,
-      funds: "Gasolina, jaula y el viaje de ida y vuelta al veterinario. Sin esto, un gato herido no sale de la colonia.",
+      funds: "Jaula, gasolina y el viaje. El traslado de los gatos de las colonias, en general.",
       cta: "Comprar traslado"
     },
     {
@@ -42,7 +42,7 @@
       id: "casita-colonia",
       kicker: "mikeli",
       name: "Casita Colonia",
-      price: 120,
+      price: 25,
       image: "assets/casita-colonia.svg",
       funds: "Dos estancias, para dormir y para el comedero. Confirmamos el plazo; el pago va con tarjeta en euros.",
       cta: "Comprar casita"
@@ -51,7 +51,7 @@
       id: "casitas-100",
       kicker: "Para empresas",
       name: "100 casitas para calles y parques",
-      price: 10000,
+      price: 2500,
       image: "assets/casitas.jpg",
       funds: "Cien casas mikeli para aceras, solares y parques. El logo de quien compra va en cada una. El importe se destina a las colonias.",
       cta: "Pedir lote de 100"
@@ -60,7 +60,7 @@
       id: "casitas-200",
       kicker: "Para empresas",
       name: "200 casitas para calles y parques",
-      price: 20000,
+      price: 5000,
       image: "assets/casitas.jpg",
       funds: "Doscientas casas mikeli, con vuestro logo, para calles y parques. El lote se paga con tarjeta en euros.",
       cta: "Pedir lote de 200"
@@ -69,7 +69,7 @@
       id: "casitas-500",
       kicker: "Para empresas",
       name: "500 casitas para calles y parques",
-      price: 50000,
+      price: 12500,
       image: "assets/casitas.jpg",
       funds: "Quinientas casas para un barrio o un parque entero. El logo de quien compra va en cada casa. Cubre pienso, traslados y veterinario.",
       cta: "Pedir lote de 500"
@@ -78,7 +78,7 @@
       id: "casita-invierno",
       kicker: "mikeli",
       name: "Casita Invierno",
-      price: 90,
+      price: 25,
       image: "assets/casita-invierno.svg",
       funds: "Esta ya está en Valdezarza. Si quieres una igual, escríbenos y te decimos plazo el año que viene.",
       cta: "Ya no hay",
@@ -329,28 +329,31 @@
       el.setAttribute("aria-label", verified ? "Cuenta de " + me.name : "Cuenta");
     });
 
-    var greet = document.querySelector("[data-cuenta-greet]");
-    var out = document.querySelector("[data-cuenta-out]");
     var greetName = document.querySelector("[data-cuenta-name]");
-    if (greet && out) {
-      if (verified) {
-        if (greetName) greetName.textContent = me.name;
-        greet.hidden = false;
-        out.hidden = true;
-      } else {
-        greet.hidden = true;
-        out.hidden = false;
-      }
+    if (greetName && verified) greetName.textContent = me.name;
+    var forms = document.querySelector("[data-cuenta-forms]");
+    var signed = document.querySelector("[data-cuenta-in]");
+    if (forms) forms.hidden = verified;
+    if (signed) signed.hidden = !verified;
+  }
+
+  function readSession() {
+    try {
+      var raw = localStorage.getItem("odg-session-v1");
+      if (!raw) return null;
+      var data = JSON.parse(raw);
+      if (!data || typeof data.name !== "string" || !data.name.trim()) return null;
+      if (typeof data.email !== "string" || !data.email.trim()) return null;
+      return data;
+    } catch (e) {
+      return null;
     }
   }
 
   function loadMe() {
-    return fetch("/api/me", { credentials: "same-origin", cache: "no-store" })
-      .then(function (res) { return res.json(); })
-      .then(paintUser)
-      .catch(function () {
-        paintUser({ verified: false });
-      });
+    var session = readSession();
+    paintUser(session ? { verified: true, name: session.name } : { verified: false });
+    return Promise.resolve();
   }
 
   function renderAll() {
@@ -364,6 +367,7 @@
     paintPayMode();
     loadPayStatus();
     loadMe();
+    document.addEventListener("odg-session", loadMe);
 
     document.addEventListener("click", function (event) {
       var add = event.target.closest("[data-add]");
