@@ -754,11 +754,15 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   max-width: 38rem;
   font-weight: 600;
 }
+.nota-propia .btn {
+  margin-top: 1rem;
+  margin-left: 0;
+  margin-right: auto;
+}
 .compras {
   width: min(var(--measure), 100%);
   max-width: var(--measure);
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
   padding-top: clamp(1.75rem, 5vw, 3rem);
   padding-bottom: clamp(1.75rem, 5vw, 3rem);
   padding-left: var(--pad);
@@ -780,7 +784,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: flex-start;
-  align-items: flex-end;
+  align-items: flex-start;
   align-content: flex-start;
   gap: 0.6rem;
   width: 100%;
@@ -817,7 +821,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: flex-start;
   justify-content: flex-start;
   gap: 0.5rem 0.6rem;
   width: auto;
@@ -845,7 +849,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 .compras .hero-actions > .consulta-form .btn {
   margin-left: 0;
   margin-right: 0;
-  align-self: flex-end;
+  align-self: flex-start;
   width: auto;
 }
 .compras p { margin: 0; }
@@ -1014,6 +1018,13 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   .hero-actions {
     flex-direction: row;
     flex-wrap: wrap;
+  }
+  .compras .hero-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
   }
 }
 
@@ -1246,8 +1257,7 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
 .compras {
   width: min(var(--measure), 100%);
   max-width: var(--measure);
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
   padding-left: var(--pad);
   padding-right: var(--pad);
   text-align: left;
@@ -1267,7 +1277,7 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: flex-start;
-  align-items: flex-end;
+  align-items: flex-start;
   align-content: flex-start;
   gap: 0.6rem;
   margin-right: auto;
@@ -1277,7 +1287,7 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: flex-start;
   justify-content: flex-start;
   gap: 0.5rem 0.6rem;
   width: auto;
@@ -1295,5 +1305,5 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
 .compras .hero-actions > .btn,
 .compras .hero-actions > .consulta-form .btn {
   margin-right: 0;
-  align-self: flex-end;
+  align-self: flex-start;
 }
