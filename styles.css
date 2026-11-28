@@ -435,9 +435,12 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   text-align: left;
 }
 .colonias > p.madrid-salud img {
-  height: 2.75rem;
+  display: inline-block;
+  height: 48px;
   width: auto;
+  max-height: none;
   flex: 0 0 auto;
+  vertical-align: middle;
 }
 
 .catalog {
