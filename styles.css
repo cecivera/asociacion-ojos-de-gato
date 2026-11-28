@@ -1330,108 +1330,63 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   align-self: center;
 }
 
-/* cantidad-abajo-tienda */
 .tienda-donacion {
   width: min(var(--measure), 100%);
   margin: 0 auto;
   padding: 0 var(--pad) clamp(2rem, 5vw, 3.5rem);
   text-align: left;
 }
-#donacion.consulta-form {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+.compras .consulta-form,
+.consulta-inline,
+form[data-otra-cantidad] {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  align-items: center !important;
   justify-content: flex-start;
-  width: max-content;
+  gap: 0.5rem;
+  width: auto !important;
   max-width: 100%;
   margin: 0;
-  gap: 0.35rem;
-  text-align: left;
 }
-#donacion.consulta-form > label {
-  display: block;
-  width: auto;
-  margin: 0;
-  text-align: left;
+.compras .hero-actions > form[data-otra-cantidad] {
+  flex: 0 1 16rem;
+  align-self: center;
+  min-width: min-content;
 }
-#donacion .cantidad-linea {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
+.cantidad-linea {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
   align-items: center;
   justify-content: flex-start;
-  width: max-content;
-  max-width: 100%;
-  gap: 0.6rem;
-}
-#donacion .cantidad-linea input {
-  width: 8.5rem;
-  min-width: 8.5rem;
-  max-width: 8.5rem;
-  flex: 0 0 8.5rem;
-}
-#donacion .cantidad-linea .btn {
+  gap: 0.5rem;
   flex: 0 0 auto;
   width: auto;
-  margin: 0;
+}
+.compras .consulta-form input,
+.consulta-inline input,
+form[data-otra-cantidad] input,
+.cantidad-linea input {
+  width: 7rem !important;
+  max-width: 7rem !important;
+  min-width: 7rem;
+  flex: 0 0 7rem;
+}
+.compras .consulta-form .btn,
+.consulta-inline .btn,
+form[data-otra-cantidad] .btn,
+.cantidad-linea .btn {
+  display: inline-flex !important;
+  width: auto !important;
+  max-width: none;
+  flex: 0 0 auto;
+  margin: 0 !important;
   align-self: center;
 }
-
-/* La cantidad libre va en la misma fila que los botones de Comprar. */
-.compras .hero-actions > form[data-otra-cantidad] {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: flex-start;
-  gap: 0.45rem 0.55rem;
-  width: max-content;
-  max-width: 100%;
-  margin: 0;
-  align-self: flex-end;
-  flex: 0 0 auto;
-  text-align: left;
-}
-.compras .hero-actions > form[data-otra-cantidad] > label {
-  display: block;
-  flex: 0 0 auto;
+form[data-otra-cantidad] label {
+  display: inline-flex;
   width: auto;
   margin: 0;
-  text-align: left;
-}
-.compras .hero-actions > form[data-otra-cantidad] > input {
-  width: 4.15rem;
-  flex: 0 0 auto;
-  margin: 0;
-}
-.compras .hero-actions > form[data-otra-cantidad] > .btn {
-  align-self: flex-end;
-  flex: 0 0 auto;
-  width: auto;
-  margin: 0;
-}
-@media (min-width: 1100px) {
-  .compras .hero-actions {
-    flex-wrap: nowrap;
-    align-items: flex-end;
-    justify-content: flex-start;
-    gap: 0.45rem;
-  }
-  .compras .hero-actions > .btn,
-  .compras .hero-actions > form[data-otra-cantidad] > .btn {
-    margin-left: 0;
-    margin-right: 0;
-    align-self: flex-end;
-    padding: 0.55rem 0.7rem;
-    font-size: 0.84rem;
-  }
-  .compras .hero-actions > form[data-otra-cantidad],
-  .compras .hero-actions > form[data-otra-cantidad] > label {
-    flex-wrap: nowrap;
-    white-space: nowrap;
-  }
-  .compras .hero-actions > form[data-otra-cantidad] > label {
-    margin: 0;
-    font-size: 0.84rem;
-  }
+  flex: 0 1 auto;
 }
