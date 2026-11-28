@@ -430,7 +430,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   align-items: center;
   justify-content: flex-start;
   gap: 2rem;
-  margin: 1.25rem 0 0;
+  margin: 3rem 0 0;
   width: fit-content;
   max-width: 100%;
   text-align: left;
