@@ -1809,3 +1809,10 @@ form[data-otra-cantidad] {
 .compras > .hero-actions > form[data-otra-cantidad] .cantidad-row input {
   width: 6.5rem !important;
 }
+
+.compras .hero-actions { display:flex !important; flex-direction:row !important; flex-wrap:nowrap !important; align-items:flex-end !important; gap:0.75rem !important; }
+.compras .hero-actions > a.btn { align-self:flex-end !important; height:2.75rem !important; }
+form[data-otra-cantidad] { align-self:flex-end !important; display:flex !important; flex-direction:column !important; width:auto !important; margin:0 !important; }
+.cantidad-label { font-size:0.8rem; margin:0 0 0.25rem; line-height:1.2; }
+.cantidad-row { display:flex; flex-direction:row; align-items:center; gap:0.5rem; }
+.cantidad-row input, .cantidad-row .btn { height:2.75rem; }
