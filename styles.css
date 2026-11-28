@@ -155,15 +155,18 @@ a { color: inherit; }
 .nav-toggle {
   display: none;
   appearance: none;
-  background: var(--paper);
-  color: var(--ink);
-  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--muted);
+  border: 0;
+  box-shadow: none;
   min-height: 44px;
-  padding: 0 0.85rem;
+  padding: 0 0.4rem;
   font: inherit;
-  font-weight: 600;
+  font-size: 0.86rem;
+  font-weight: 500;
   cursor: pointer;
 }
+.nav-toggle:hover { color: var(--ink); }
 
 /* Las dos orejas van enteras. Nunca height fijo, 100svh ni object-fit: cover. */
 .hero-photo {
