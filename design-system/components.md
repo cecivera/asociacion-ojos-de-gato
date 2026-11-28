@@ -5,9 +5,10 @@ Notas de uso extraídas de `index.html` + `styles.css`. Paleta: oliva `#867f4a` 
 ## Marca
 
 - **Isotipo** (`marca/mark.svg`): gato con la oreja izquierda en corte recto, rotado ~17°. Relleno oliva, ojos en papel cálido `#f5f1eb`. Favicon y wordmark.
-- **Lockup** (`marca/logo.svg`): isotipo + «mikelli» en minúsculas.
+- **Lockup** (`marca/logo.svg`): isotipo + «ASOCIACIÓN» en versales oliva + «Ojos de Gato».
+- **mikelli**: marca de las casitas (kicker en las fichas), no el nombre de la asociación.
 
-En la cabecera de la web el lockup es HTML (no el SVG): `mikelli` en ~1.1rem / 700, sin versales de asociación.
+En la cabecera de la web el lockup es HTML (no el SVG): `Asociación` en 0.6rem / 700 / 0.16em, `Ojos de Gato` en ~1rem / 700.
 
 ## Botones
 
@@ -26,7 +27,7 @@ Cabecera `.bar`: wordmark a la izquierda, `Madrid` + anclas (`La señal`, `Colon
 
 - **Kicker** `.kicker`: 0.75rem, 700, 0.14em, mayúsculas, color oliva.
 - **Títulos** `h1`–`h3`: Plus Jakarta 700, tracking -0.03em.
-- **Lede** `.lede`: máximo 38rem.
+- **Entradilla** `.entradilla`: párrafo de arranque bajo el titular, máximo 38rem.
 
 ## Listas
 
@@ -35,4 +36,4 @@ Cabecera `.bar`: wordmark a la izquierda, `Madrid` + anclas (`La señal`, `Colon
 
 ## Foto hero
 
-`.hero-photo` a pantalla (`100svh` menos la barra). `object-fit: cover`; posición ~46% 22%.
+`.hero-photo` a lo ancho, foto entera (`object-fit: contain`), sin recortar las orejas.

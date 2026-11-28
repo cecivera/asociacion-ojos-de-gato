@@ -32,7 +32,7 @@
     },
     {
       id: "casita-colonia",
-      kicker: "Carlos",
+      kicker: "mikelli",
       name: "Casita Colonia",
       price: 120,
       image: "assets/casita-colonia.svg",
@@ -264,7 +264,7 @@
   }
 
   function orderText(cart, fields) {
-    var lines = ["Pedido tienda mikelli", ""];
+    var lines = ["Pedido tienda Ojos de Gato", ""];
     if (fields.nombre) lines.push("Nombre: " + fields.nombre);
     if (fields.contacto) lines.push("Contacto: " + fields.contacto);
     if (fields.nota) lines.push("Nota: " + fields.nota);
@@ -417,7 +417,7 @@
         var body = orderText(cart, fields);
         var mailto =
           "mailto:" + CONTACT_MAIL +
-          "?subject=" + encodeURIComponent("Pedido tienda mikelli") +
+          "?subject=" + encodeURIComponent("Pedido tienda Ojos de Gato") +
           "&body=" + encodeURIComponent(body);
         var preview = document.getElementById("pedido-preview");
         if (preview) {
