@@ -263,21 +263,6 @@
     if (totalEl) totalEl.textContent = money(cartTotal(cart));
   }
 
-  function orderText(cart, fields) {
-    var lines = ["Pedido tienda Ojos de Gato", ""];
-    if (fields.nombre) lines.push("Nombre: " + fields.nombre);
-    if (fields.contacto) lines.push("Contacto: " + fields.contacto);
-    if (fields.nota) lines.push("Nota: " + fields.nota);
-    lines.push("", "Artículos:");
-    Object.keys(cart).forEach(function (id) {
-      var p = byId[id];
-      lines.push("- " + cart[id] + " × " + p.name + " — " + money(p.price * cart[id]));
-    });
-    lines.push("", "Total: " + money(cartTotal(cart)));
-    lines.push("", "Pago con tarjeta en euros (Stripe). Bizum aún no está disponible.");
-    return lines.join("\n");
-  }
-
   function setPayError(message) {
     var err = document.querySelector("[data-pay-error]");
     if (!err) return;
@@ -445,35 +430,6 @@
         startCheckout([{ id: one.getAttribute("data-pay-one"), quantity: 1 }], one);
       }
     });
-
-    var form = document.getElementById("pedido-form");
-    if (form) {
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        var cart = readCart();
-        if (!countItems(cart)) {
-          var empty = document.getElementById("cesta-vacia");
-          if (empty) empty.focus();
-          return;
-        }
-        var fields = {
-          nombre: (form.elements.namedItem("nombre") || {}).value || "",
-          contacto: (form.elements.namedItem("contacto") || {}).value || "",
-          nota: (form.elements.namedItem("nota") || {}).value || ""
-        };
-        var body = orderText(cart, fields);
-        var mailto =
-          "mailto:" + CONTACT_MAIL +
-          "?subject=" + encodeURIComponent("Pedido tienda Ojos de Gato") +
-          "&body=" + encodeURIComponent(body);
-        var preview = document.getElementById("pedido-preview");
-        if (preview) {
-          preview.hidden = false;
-          preview.value = body;
-        }
-        window.location.href = mailto;
-      });
-    }
 
     var sponsorForm = document.getElementById("sponsor-contact-form");
     if (sponsorForm) {
