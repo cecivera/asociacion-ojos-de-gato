@@ -489,7 +489,7 @@
       bar.classList.toggle("is-open", open);
       document.body.classList.toggle("nav-open", open);
       btn.setAttribute("aria-expanded", open ? "true" : "false");
-      btn.setAttribute("aria-label", open ? "Cerrar las secciones" : "Abrir las secciones");
+      btn.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
     }
 
     btn.addEventListener("click", function (e) {
