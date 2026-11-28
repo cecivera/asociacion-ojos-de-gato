@@ -96,9 +96,9 @@ a { color: inherit; }
 .hero-photo img {
   width: 100%;
   height: auto;
-  max-height: 88vh;
-  object-fit: contain;
-  object-position: center 38%;
+  max-height: 68vh;
+  object-fit: cover;
+  object-position: center 18%;
 }
 
 .hero-copy,
@@ -212,9 +212,9 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   .bar { flex-wrap: nowrap; padding: 0.9rem var(--pad); }
   .bar nav { gap: 0.25rem 0.4rem; }
   .hero-photo img {
-    max-height: 88vh;
-    object-fit: contain;
-    object-position: center 38%;
+    max-height: 64vh;
+    object-fit: cover;
+    object-position: center 18%;
   }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .vias { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
