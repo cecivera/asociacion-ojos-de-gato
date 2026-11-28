@@ -157,8 +157,11 @@
       return;
     }
     if (mode === "register" && data.name.length < 2) {
-      showMsg(form, "Escribe tu nombre.");
-      return;
+      if (form.elements.namedItem("nombre")) {
+        showMsg(form, "Escribe tu nombre.");
+        return;
+      }
+      data.name = data.email.split("@")[0] || data.email;
     }
     var button = form.querySelector("button");
     if (button) button.disabled = true;
@@ -194,19 +197,37 @@
       });
     }
 
-    var google = document.querySelector("[data-auth-google]");
-    if (google) {
-      google.addEventListener("click", function () {
-        var email = "prueba@gmail.com";
-        var name = "Prueba Gmail";
-        var accounts = readAccounts();
-        if (!accounts.some(function (row) { return row.email === email; })) {
-          accounts.push({ email: email, name: name, google: true });
-          localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts));
-        }
-        writeSession({ name: name, email: email });
+    var providers = {
+      google: { name: "Prueba Google", email: "prueba@gmail.com" },
+      facebook: { name: "Prueba Facebook", email: "prueba@facebook.com" },
+      apple: { name: "Prueba Apple", email: "prueba@apple.com" }
+    };
+
+    function showMode(mode) {
+      document.querySelectorAll("[data-auth-mode]").forEach(function (btn) {
+        var on = btn.getAttribute("data-auth-mode") === mode;
+        btn.classList.toggle("btn-solid", on);
+        btn.classList.toggle("btn-line", !on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      document.querySelectorAll("[data-auth-panel]").forEach(function (panel) {
+        panel.hidden = panel.getAttribute("data-auth-panel") !== mode;
       });
     }
+
+    document.querySelectorAll("[data-auth-mode]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        showMode(btn.getAttribute("data-auth-mode"));
+      });
+    });
+
+    document.querySelectorAll("[data-auth-provider]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var provider = providers[button.getAttribute("data-auth-provider")];
+        if (!provider) return;
+        writeSession({ name: provider.name, email: provider.email });
+      });
+    });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", onReady);
