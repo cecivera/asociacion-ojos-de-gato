@@ -436,7 +436,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 }
 .colonias > p.madrid-salud img {
   display: block;
-  height: 2.5rem;
+  height: 3rem;
   width: auto;
   max-height: none;
   flex: 0 0 auto;
