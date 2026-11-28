@@ -1,0 +1,7 @@
+name = "asociacion-ojos-de-gato"
+compatibility_date = "2025-04-01"
+workers_dev = true
+
+[assets]
+directory = "."
+html_handling = "auto-trailing-slash"

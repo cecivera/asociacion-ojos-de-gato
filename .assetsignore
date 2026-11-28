@@ -1,0 +1,16 @@
+.git
+.github
+.cursor
+node_modules
+test
+api
+cursor
+design-system
+server.js
+package.json
+package-lock.json
+README.md
+.env
+.env.*
+wrangler.toml
+.assetsignore
