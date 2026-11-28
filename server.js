@@ -3,6 +3,7 @@ import { readFile, stat } from "node:fs/promises";
 import { extname, join, normalize, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { handleCheckout } from "./api/checkout.js";
+import { handleMe } from "./api/me.js";
 
 const ROOT = fileURLToPath(new URL(".", import.meta.url));
 const PORT = Number(process.env.PORT || 47231);
@@ -75,11 +76,7 @@ function toWebRequest(req, body) {
 createServer(async (req, res) => {
   try {
     const path = decodeURIComponent((req.url || "/").split("?")[0]);
-    if (path === "/api/checkout" || path === "/api/checkout/") {
-      const chunks = [];
-      for await (const chunk of req) chunks.push(chunk);
-      const body = Buffer.concat(chunks);
-      const response = await handleCheckout(toWebRequest(req, body));
+    async function writeWeb(response) {
       const out = Buffer.from(await response.arrayBuffer());
       const headers = {};
       response.headers.forEach((value, key) => {
@@ -87,6 +84,17 @@ createServer(async (req, res) => {
       });
       res.writeHead(response.status, headers);
       res.end(out);
+    }
+
+    if (path === "/api/me" || path === "/api/me/") {
+      await writeWeb(await handleMe(toWebRequest(req)));
+      return;
+    }
+    if (path === "/api/checkout" || path === "/api/checkout/") {
+      const chunks = [];
+      for await (const chunk of req) chunks.push(chunk);
+      const body = Buffer.concat(chunks);
+      await writeWeb(await handleCheckout(toWebRequest(req, body)));
       return;
     }
     await serveStatic(path, res);

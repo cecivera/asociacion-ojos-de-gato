@@ -349,6 +349,52 @@
       });
   }
 
+  function firstName(name) {
+    var trimmed = String(name || "").trim();
+    if (!trimmed) return "";
+    return trimmed.split(/\s+/)[0];
+  }
+
+  function paintUser(me) {
+    var verified = Boolean(me && me.verified && me.name);
+    var shortName = verified ? firstName(me.name) : "";
+    document.querySelectorAll("[data-user-name], [data-user-label]").forEach(function (el) {
+      if (shortName) {
+        el.hidden = false;
+        el.textContent = shortName;
+      } else {
+        el.hidden = true;
+        el.textContent = "";
+      }
+    });
+    document.querySelectorAll(".nav-user, .bar-user").forEach(function (el) {
+      el.setAttribute("aria-label", verified ? "Cuenta de " + me.name : "Cuenta");
+    });
+
+    var greet = document.querySelector("[data-cuenta-greet]");
+    var out = document.querySelector("[data-cuenta-out]");
+    var greetName = document.querySelector("[data-cuenta-name]");
+    if (greet && out) {
+      if (verified) {
+        if (greetName) greetName.textContent = me.name;
+        greet.hidden = false;
+        out.hidden = true;
+      } else {
+        greet.hidden = true;
+        out.hidden = false;
+      }
+    }
+  }
+
+  function loadMe() {
+    return fetch("/api/me", { credentials: "same-origin", cache: "no-store" })
+      .then(function (res) { return res.json(); })
+      .then(paintUser)
+      .catch(function () {
+        paintUser({ verified: false });
+      });
+  }
+
   function renderAll() {
     renderCounts();
     renderCart();
@@ -359,6 +405,7 @@
     renderAll();
     paintPayMode();
     loadPayStatus();
+    loadMe();
 
     document.addEventListener("click", function (event) {
       var add = event.target.closest("[data-add]");

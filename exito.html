@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pago recibido — Asociación Ojos de Gato</title>
 <meta name="description" content="Hecho. El pedido de la tienda de Ojos de Gato entra en las colonias de Madrid.">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=15">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -17,18 +17,20 @@
     <span class="lockup">
       <span class="org">Asociación</span>
       <span class="name">Ojos de Gato</span>
+      <span class="place">Madrid</span>
     </span>
   </a>
   <div class="datos">
-    <p class="place">Madrid</p>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span class="burger" aria-hidden="true"><span></span></span>Menú</button>
     <nav id="menu" aria-label="Secciones">
       <a href="senal.html">La señal</a>
       <a href="colonias.html">Colonias</a>
-      <a href="tienda.html">Tienda</a>
       <a href="empresas.html">Para empresas</a>
       <a href="donar.html">Echar un cable</a>
     </nav>
+    <a class="bar-shop" href="tienda.html">Tienda</a>
+    <a class="bar-bag" href="tienda.html#cesta" aria-label="Bolsa"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M6.2 8.2h11.6l-1 12.1H7.2l-1-12.1z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M9 8.2V6.4a3 3 0 0 1 6 0v1.8"/></svg><span class="cart-count" data-cart-count hidden></span></a>
+    <a class="bar-user" href="cuenta.html" aria-label="Cuenta"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8.2" r="3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5.4 19.2c1.3-3.1 3.5-4.7 6.6-4.7s5.3 1.6 6.6 4.7"/></svg><span class="user-label" data-user-label hidden></span></a>
   </div>
 </header>
 <main id="contenido" class="hero-copy page-pay">
@@ -76,6 +78,6 @@
   try { localStorage.removeItem("odg-cart-v1"); } catch (e) {}
 })();
 </script>
-<script src="shop.js?v=13"></script>
+<script src="shop.js?v=15"></script>
 </body>
 </html>
