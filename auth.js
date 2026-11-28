@@ -197,19 +197,58 @@
       });
     }
 
-    document.querySelectorAll("[data-auth-google]").forEach(function (google) {
-      google.addEventListener("click", function () {
-        var email = "prueba@gmail.com";
-        var name = "Prueba Gmail";
-        var accounts = readAccounts();
-        if (!accounts.some(function (row) { return row.email === email; })) {
-          accounts.push({ email: email, name: name, google: true });
-          localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts));
-        }
-        writeSession({ name: name, email: email });
+    var providers = {
+      google: { name: "Prueba Google", email: "prueba@gmail.com" },
+      facebook: { name: "Prueba Facebook", email: "prueba@facebook.com" },
+      apple: { name: "Prueba Apple", email: "prueba@apple.com" }
+    };
+
+    function selectTab(tab) {
+      var list = tab.closest("[role='tablist']");
+      if (!list) return;
+      list.querySelectorAll("[role='tab']").forEach(function (item) {
+        var on = item === tab;
+        item.classList.toggle("btn-solid", on);
+        item.classList.toggle("btn-line", !on);
+        item.setAttribute("aria-selected", on ? "true" : "false");
+        item.tabIndex = on ? 0 : -1;
+        var panelId = item.getAttribute("aria-controls");
+        var panel = panelId ? document.getElementById(panelId) : null;
+        if (panel) panel.hidden = !on;
+      });
+    }
+
+    document.querySelectorAll("[role='tablist']").forEach(function (list) {
+      list.addEventListener("click", function (event) {
+        var tab = event.target.closest("[role='tab']");
+        if (!tab || !list.contains(tab)) return;
+        selectTab(tab);
+      });
+      list.addEventListener("keydown", function (event) {
+        var tabs = Array.prototype.slice.call(list.querySelectorAll("[role='tab']"));
+        var index = tabs.indexOf(document.activeElement);
+        if (index < 0) return;
+        var next = index;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        selectTab(tabs[next]);
+        tabs[next].focus();
+      });
+    });
+
+    document.querySelectorAll("[data-auth-provider]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var provider = providers[button.getAttribute("data-auth-provider")];
+        if (!provider) return;
+        writeSession({ name: provider.name, email: provider.email });
       });
     });
   }
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", onReady);
   else onReady();
 })();
