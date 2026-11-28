@@ -44,7 +44,7 @@
 html {
   scroll-behavior: auto;
   background: #ffffff;
-  overflow-x: clip;
+  scroll-padding-top: 4.75rem;
 }
 body {
   margin: 0;
@@ -64,18 +64,17 @@ a { color: inherit; }
   background: var(--ink);
   color: var(--paper);
   padding: 0.4rem 0.7rem;
-  z-index: 2;
+  z-index: 30;
 }
 .skip:focus { top: 0.6rem; }
 
 .opening {
-  height: 100svh;
-  display: flex;
-  flex-direction: column;
   background: #ffffff;
 }
 .bar {
-  flex: 0 0 auto;
+  position: sticky;
+  top: 0;
+  z-index: 20;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -157,15 +156,15 @@ a { color: inherit; }
 .hero-photo {
   margin: 0;
   overflow: hidden;
-  background: #5c3a32;
-  line-height: 0;
+  background: #ffffff;
 }
 .hero-photo img {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: center center;
+  object-position: center 28%;
 }
 
 .hero-copy,
