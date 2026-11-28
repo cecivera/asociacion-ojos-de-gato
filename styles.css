@@ -795,8 +795,14 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   background: transparent;
 }
 .sponsor-list a.sponsor-logo {
-  padding: 0.55rem 0.7rem;
-  background: #ffffff;
+  padding: 0.35rem 0.15rem;
+  background: transparent;
+  border: 0;
+}
+.sponsor-list a.sponsor-logo:hover,
+.sponsor-list a.sponsor-logo[aria-current="page"] {
+  border: 0;
+  color: inherit;
 }
 .sponsor-list a.sponsor-logo img {
   display: block;
@@ -831,12 +837,16 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   text-transform: uppercase;
   color: var(--olive);
 }
-.ficha a {
+.ficha a,
+.senal p a {
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
 @media (min-width: 700px) {
-  .sponsor-list { grid-template-columns: repeat(5, minmax(0, 9.5rem)); }
+  .sponsor-list { grid-template-columns: repeat(3, minmax(0, 9.5rem)); }
+}
+@media (min-width: 1100px) {
+  .sponsor-list { grid-template-columns: repeat(6, minmax(0, 9.5rem)); }
 }
 .sponsor-list a:hover,
 .sponsor-list a[aria-current="page"] {
