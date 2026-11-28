@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tienda — Asociación Ojos de Gato</title>
-<meta name="description" content="Compra pienso, transporte, una casita de Carlos, camisetas o sudaderas. Pago con tarjeta en euros (Visa, Mastercard, Apple Pay, Google Pay). Bizum no está aún.">
+<meta name="description" content="Pilla pienso, transporte, una keli de Carlos, camisetas o sudaderas. Pago con tarjeta en euros (Visa, Mastercard, Apple Pay, Google Pay). Bizum, de momento, nasti.">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
@@ -27,7 +27,7 @@
       <a href="index.html#casas">Casas</a>
       <a href="tienda.html" aria-current="page">Tienda <span class="cart-count" data-cart-count hidden></span></a>
       <a href="index.html#empresas">Para empresas</a>
-      <a href="index.html#donar">Ayudar</a>
+      <a href="index.html#donar">Echar un cable</a>
     </nav>
   </div>
 </header>
@@ -35,36 +35,36 @@
 <main id="tienda">
   <section class="tienda-intro" aria-labelledby="tienda-title">
     <p class="kicker">Tienda</p>
-    <h1 id="tienda-title">Comprar es alimentar una colonia.</h1>
-    <p class="lede">Esto no es un catálogo genérico. Cada saco, cada viaje al veterinario y cada casita que construye Carlos se paga con lo que entra aquí. Las cinco colonias de Madrid nos cuestan unos 3.000 € al mes en comida, transporte y veterinario. Una empresa puede comprar un lote de 100, 200 o 500 casitas para calles y parques, con su logo.</p>
+    <h1 id="tienda-title">Lo que pillas aquí se lo come una colonia.</h1>
+    <p class="lede">Esto no es un catálogo de centro comercial, tronco. Cada saco, cada viaje al vet y cada keli que arma Carlos se paga con lo que entra aquí. Las cinco colonias de Madrid nos cuestan unos 3.000 pavos al mes en comida, traslados y vet. Una empresa puede pillar un lote de 100, 200 o 500 casitas pa calles y parques, con su logo.</p>
     <figure class="folleto folleto-wide">
-      <img src="assets/casitas.jpg" width="1200" height="900" alt="Dos casitas de madera con tejado oliva y placa para el logo de quien las compra.">
+      <img src="assets/casitas.jpg" width="1200" height="900" alt="Dos casitas de madera con tejado oliva y placa pa el logo de quien las compra.">
     </figure>
-    <p><a href="#cesta">Ir a la cesta</a> · Pago con tarjeta en euros, a través de Stripe. Funciona en España: Visa, Mastercard, Apple Pay y Google Pay. Bizum no está aún; se puede añadir luego. Teaming (1 € al mes) es una donación aparte.</p>
+    <p><a href="#cesta">Ir a la cesta</a> · Pago con tarjeta en euros, a través de Stripe. Funciona en España: Visa, Mastercard, Apple Pay y Google Pay. Bizum, de momento, nasti; se puede meter luego. Teaming (1 pavo al mes) es otra vía, aparte de la tienda.</p>
   </section>
 
   <div class="tienda-layout">
     <section class="catalogo-wrap" aria-labelledby="catalogo-title">
-      <h2 id="catalogo-title">Qué puedes comprar</h2>
+      <h2 id="catalogo-title">Qué puedes pillar</h2>
       <div id="catalogo" class="catalog catalogo"></div>
       <noscript>
-        <p>Para usar la cesta hace falta JavaScript. Si no, escríbenos desde <a href="index.html#contacto">contacto</a> o entra en Teaming.</p>
+        <p>Pa usar la cesta hace falta JavaScript. Si no, escríbenos desde <a href="index.html#contacto">contacto</a> o entra en Teaming.</p>
       </noscript>
     </section>
 
     <aside class="cesta-panel" id="cesta" aria-labelledby="cesta-title">
       <h2 id="cesta-title">Cesta</h2>
-      <p id="cesta-vacia" class="cesta-vacia" tabindex="-1">La cesta está vacía. Un saco o una casita de Carlos se convierte en comida, un traslado o un techo para las colonias.</p>
+      <p id="cesta-vacia" class="cesta-vacia" tabindex="-1">La cesta está vacía, colega. Un saco o una keli de Carlos se convierte en comida, un traslado o un techo pa las colonias.</p>
       <ul id="cesta-lista" class="cesta-lista"></ul>
       <p class="cesta-total-line">Total <strong id="cesta-total">0 €</strong></p>
 
       <section class="consulta pedido" id="pedido" hidden>
         <h3>Pagar</h3>
-        <p>Te llevamos a Stripe Checkout. No hay formulario de tarjeta en esta página. El cobro es en euros y funciona en España (Visa, Mastercard, Apple Pay, Google Pay). Bizum no está aún.</p>
-        <p class="cart-demo" data-pay-demo hidden>Modo demostración: no hay <code>STRIPE_SECRET_KEY</code>, no se cobra nada.</p>
+        <p>Te llevamos a Stripe Checkout. Aquí no hay formulario de tarjeta. El cobro es en euros y funciona en España (Visa, Mastercard, Apple Pay, Google Pay). Bizum, de momento, nasti.</p>
+        <p class="cart-demo" data-pay-demo hidden>Esto es demo: no hay <code>STRIPE_SECRET_KEY</code>, no se cobra na.</p>
         <p class="cart-error" data-pay-error hidden></p>
         <button class="btn btn-solid" type="button" data-cart-pay>Pagar con tarjeta</button>
-        <p class="pedido-alt">Teaming sigue siendo el 1 € al mes, aparte de la tienda: <a id="pedido-teaming" href="https://www.teaming.net/asociacion-ojosdegato-" target="_blank" rel="noopener noreferrer">Hazte Teaming</a>.</p>
+        <p class="pedido-alt">Teaming sigue siendo el pavo al mes, aparte de la tienda: <a id="pedido-teaming" href="https://www.teaming.net/asociacion-ojosdegato-" target="_blank" rel="noopener noreferrer">Un pavo al mes</a>.</p>
         <details class="pedido-mail">
           <summary>O encargar por correo</summary>
           <form class="consulta-form" id="pedido-form">
@@ -74,11 +74,11 @@
             <label>Teléfono o correo
               <input type="text" name="contacto" autocomplete="email" required maxlength="120">
             </label>
-            <label>Nota (colonia, recogida…)
+            <label>Recado (colonia, recogida…)
               <textarea name="nota" rows="3" maxlength="600"></textarea>
             </label>
             <p class="form-note">El botón abre tu correo con el pedido. Si no se abre, copia el texto y mándalo desde <a href="index.html#contacto">contacto</a>.</p>
-            <button class="btn btn-line" type="submit">Enviar pedido por correo</button>
+            <button class="btn btn-line" type="submit">Mandar el pedido por correo</button>
           </form>
           <label class="pedido-copy">Copia del pedido
             <textarea id="pedido-preview" rows="8" readonly hidden></textarea>

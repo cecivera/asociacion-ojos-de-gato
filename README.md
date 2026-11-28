@@ -4,6 +4,8 @@
 
 Web de la asociación **Ojos de Gato**: colonias de gatos callejeros en Madrid.
 
+La página pública habla en **cheli madrileño** (tronco, keli, pasta, nasti, pavo). Los hechos del CER y los nombres de producto se quedan claros.
+
 La página explica el **CER** (Captura, Esterilización, Retorno) y el corte recto de una oreja como señal de que el gato ya está esterilizado: en estas colonias, izquierda en hembras y derecha en machos. Un mordisco o un desgarro no cuentan.
 
 También incluye:
@@ -69,6 +71,8 @@ También: [openart.ai/mcp/cursor](https://openart.ai/mcp/cursor/) → **Connect 
 ## English
 
 Website for **Ojos de Gato**, a Madrid non-profit caring for street-cat colonies.
+
+Public copy is **Madrid street Spanish (cheli)**. CER/TNR facts and product names stay plain.
 
 The page explains **TNR** (Trap, Neuter, Return) and the straight ear-tip cut as the mark that a cat is already sterilised: in these colonies, left ear for females, right ear for males. Bites or tears do not count.
 
