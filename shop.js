@@ -388,10 +388,8 @@
     });
 
     var greetName = document.querySelector("[data-cuenta-name]");
-    if (greetName && verified) greetName.textContent = me.name;
-    var forms = document.querySelector("[data-cuenta-forms]");
     var signed = document.querySelector("[data-cuenta-in]");
-    if (forms) forms.hidden = verified;
+    if (greetName) greetName.textContent = verified ? me.name : "";
     if (signed) signed.hidden = !verified;
   }
 

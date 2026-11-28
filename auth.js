@@ -6,16 +6,39 @@
     apple: { name: "Prueba Apple", email: "prueba.apple@example.com" }
   };
 
+  function readSession() {
+    try {
+      var raw = localStorage.getItem(SESSION_KEY);
+      if (!raw) return null;
+      var data = JSON.parse(raw);
+      if (!data || typeof data.name !== "string" || !String(data.name).trim()) return null;
+      return data;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function paintGreeting() {
+    var session = readSession();
+    var name = session ? String(session.name).trim() : "";
+    var greetName = document.querySelector("[data-cuenta-name]");
+    var signed = document.querySelector("[data-cuenta-in]");
+    if (greetName) greetName.textContent = name;
+    if (signed) signed.hidden = !name;
+  }
+
   function writeSession(session) {
     localStorage.setItem(SESSION_KEY, JSON.stringify({
       name: session.name,
       email: session.email
     }));
+    paintGreeting();
     document.dispatchEvent(new Event("odg-session"));
   }
 
   function clearSession() {
     localStorage.removeItem(SESSION_KEY);
+    paintGreeting();
     document.dispatchEvent(new Event("odg-session"));
   }
 
@@ -49,6 +72,7 @@
   }
 
   function onReady() {
+    paintGreeting();
     var logout = document.querySelector("[data-logout]");
     if (logout) {
       logout.addEventListener("click", function () {
