@@ -34,40 +34,18 @@
       cta: "Comprar tests, antibióticos y vacunas"
     },
     {
-      id: "socio-5",
+      id: "socio",
       group: "socio",
       kicker: "Socio",
-      name: "Socio, 5 € al mes",
-      price: 5,
-      funds: "Cuota mensual. Entra en el pienso y el veterinario de las cinco colonias.",
-      cta: "Hacerme socio"
-    },
-    {
-      id: "socio-10",
-      group: "socio",
-      kicker: "Socio",
-      name: "Socio, 10 € al mes",
-      price: 10,
-      funds: "Cuota mensual. Entra en el pienso y el veterinario de las cinco colonias.",
-      cta: "Hacerme socio"
-    },
-    {
-      id: "socio-30",
-      group: "socio",
-      kicker: "Socio",
-      name: "Socio, 30 € al mes",
-      price: 30,
-      funds: "Cuota mensual. Entra en el pienso y el veterinario de las cinco colonias.",
-      cta: "Hacerme socio"
-    },
-    {
-      id: "socio-50",
-      group: "socio",
-      kicker: "Socio",
-      name: "Socio, 50 € al mes",
-      price: 50,
-      funds: "Cuota mensual. Entra en el pienso y el veterinario de las cinco colonias.",
-      cta: "Hacerme socio"
+      name: "Cuota mensual",
+      funds: "Entra en el pienso y el veterinario de las cinco colonias.",
+      optionPrefix: "",
+      lots: [
+        { id: "socio-5", label: "5 € al mes", name: "Socio, 5 € al mes", price: 5 },
+        { id: "socio-10", label: "10 € al mes", name: "Socio, 10 € al mes", price: 10 },
+        { id: "socio-30", label: "30 € al mes", name: "Socio, 30 € al mes", price: 30 },
+        { id: "socio-50", label: "50 € al mes", name: "Socio, 50 € al mes", price: 50 }
+      ]
     },
     {
       id: "casita-colonia",
@@ -110,9 +88,9 @@
       p.lots.forEach(function (lot) {
         var item = {
           id: lot.id,
-          name: lot.label + " casitas para calles y parques",
+          name: lot.name || (lot.label + " casitas para calles y parques"),
           price: lot.price,
-          kicker: "Para empresas",
+          kicker: p.kicker,
           funds: p.funds
         };
         byId[lot.id] = item;
@@ -241,7 +219,8 @@
   function cardHtml(p) {
     if (p.lots) {
       var options = p.lots.map(function (lot, i) {
-        return '<option value="' + lot.id + '"' + (i === 0 ? " selected" : "") + ">Cantidad: " + lot.label + "</option>";
+        var prefix = p.optionPrefix != null ? p.optionPrefix : "Cantidad: ";
+        return '<option value="' + lot.id + '"' + (i === 0 ? " selected" : "") + ">" + prefix + lot.label + "</option>";
       }).join("");
       return (
         '<article class="casa product" id="' + p.id + '">' +
