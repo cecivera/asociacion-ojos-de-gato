@@ -1623,8 +1623,7 @@ form[data-otra-cantidad] {
   white-space: nowrap;
 }
 
-/* El rótulo queda centrado en la altura del botón. */
-.btn,
+/* El rótulo queda centrado en la altura del botón. Las fichas no entran: su texto puede ocupar dos líneas. */
 .compras .hero-actions > a.btn,
 .cantidad-row .btn,
 .compras .hero-actions > form#donacion.consulta-form.cantidad-row[data-otra-cantidad] > .btn,
@@ -2022,4 +2021,23 @@ form[data-otra-cantidad],
 .cuenta .cuenta-modes {
   display: flex;
   margin-top: 0;
+}
+.catalog .btn,
+.casa .btn,
+.product .btn,
+.pack .btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: stretch !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 2.75rem !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0.7rem 1rem !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  white-space: normal !important;
+  box-sizing: border-box !important;
 }
