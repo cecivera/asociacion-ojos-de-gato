@@ -1926,3 +1926,39 @@ form[data-otra-cantidad],
   width: 6.5rem !important;
   padding: 0 0.55rem !important;
 }
+
+.cuenta {
+  display: block !important;
+}
+.cuenta [data-cuenta-in] {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  margin: 0 0 1.75rem !important;
+}
+.cuenta [data-cuenta-in] .entradilla {
+  max-width: none;
+  width: 100%;
+  margin: 0 0 0.75rem;
+}
+.cuenta [data-logout] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.75rem;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: 0 1rem;
+  line-height: 1;
+}
+.cuenta [data-cuenta-forms],
+.cuenta .cuenta-modes {
+  display: block;
+  width: 100%;
+  clear: both;
+}
+.cuenta .cuenta-modes {
+  display: flex;
+  margin-top: 0;
+}
