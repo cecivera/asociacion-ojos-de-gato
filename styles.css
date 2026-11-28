@@ -38,6 +38,7 @@
   --pad: clamp(1rem, 4vw, 1.75rem);
   --measure: 70rem;
   --sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --header-h: 4.5rem;
 }
 
 * { box-sizing: border-box; }
@@ -67,11 +68,12 @@ a { color: inherit; }
 
 .bar {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.7rem 1.25rem;
-  padding: 0.75rem var(--pad);
+  gap: 0.45rem 0.9rem;
+  height: var(--header-h);
+  padding: 0 var(--pad);
   border-bottom: 1px solid var(--line);
   background: #ffffff;
 }
@@ -84,8 +86,8 @@ a { color: inherit; }
   color: var(--ink);
 }
 .mark, .wordmark img {
-  width: 2.75rem;
-  height: 2.75rem;
+  width: 2.25rem;
+  height: 2.25rem;
   flex-shrink: 0;
 }
 .lockup {
@@ -110,29 +112,37 @@ a { color: inherit; }
 }
 .bar nav {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.15rem 0.25rem;
+  flex-wrap: nowrap;
+  gap: 0.1rem 0.15rem;
+  min-width: 0;
 }
 .bar nav a {
   text-decoration: none;
   color: var(--muted);
   font-family: var(--sans);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   font-weight: 500;
   min-height: 44px;
   display: inline-flex;
   align-items: center;
-  padding: 0 0.55rem;
+  padding: 0 0.4rem;
+  white-space: nowrap;
 }
 .bar nav a:hover { color: var(--ink); }
 
-.hero-photo { margin: 0; background: #5c3a32; }
+.hero-photo {
+  margin: 0;
+  background: #5c3a32;
+  height: calc(100vh - var(--header-h));
+  max-height: calc(100svh - var(--header-h));
+  overflow: hidden;
+}
 .hero-photo img {
   width: 100%;
-  height: auto;
-  max-height: 68vh;
+  height: 100%;
+  max-height: none;
   object-fit: cover;
-  object-position: center top;
+  object-position: 54% 28%;
 }
 
 .hero-copy,
@@ -245,12 +255,10 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 }
 
 @media (min-width: 800px) {
-  .bar { flex-wrap: nowrap; padding: 0.9rem var(--pad); }
+  .bar { flex-wrap: nowrap; padding: 0 var(--pad); }
   .bar nav { gap: 0.25rem 0.4rem; }
   .hero-photo img {
-    max-height: 64vh;
-    object-fit: cover;
-    object-position: center top;
+    object-position: 54% 26%;
   }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .vias { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
