@@ -1,0 +1,38 @@
+# Componentes
+
+Notas de uso extraídas de `index.html` + `styles.css`. Paleta: oliva `#867f4a` sobre papel blanco `#ffffff`.
+
+## Marca
+
+- **Isotipo** (`marca/mark.svg`): gato con la oreja izquierda en corte recto, rotado ~17°. Relleno oliva, ojos en papel cálido `#f5f1eb`. Favicon y wordmark.
+- **Lockup** (`marca/logo.svg`): isotipo + «mikelli» en minúsculas.
+
+En la cabecera de la web el lockup es HTML (no el SVG): `mikelli` en ~1.1rem / 700, sin versales de asociación.
+
+## Botones
+
+| Clase | Uso | Estado |
+| --- | --- | --- |
+| `.btn.btn-solid` | Acción principal (Hazte Teaming) | Fondo tinta `#2a2218`; hover oliva `#867f4a` |
+| `.btn.btn-line` | Acción secundaria (PayPal, anclas) | Contorno tinta; hover `#efe8de` |
+
+Altura mínima 44px. En ≥560px se alinean en fila.
+
+## Navegación
+
+Cabecera `.bar`: wordmark a la izquierda, `Madrid` + anclas (`La señal`, `Colonias`, `Donar`) a la derecha. Enlace skip al contenido.
+
+## Texto
+
+- **Kicker** `.kicker`: 0.75rem, 700, 0.14em, mayúsculas, color oliva.
+- **Títulos** `h1`–`h3`: Plus Jakarta 700, tracking -0.03em.
+- **Lede** `.lede`: máximo 38rem.
+
+## Listas
+
+- `.notes`: numeración oliva 01–04 (la señal).
+- `.steps` y `.vias`: tres columnas en ≥800px; borde superior tinta 2px.
+
+## Foto hero
+
+`.hero-photo` a pantalla (`100svh` menos la barra). `object-fit: cover`; posición ~46% 22%.

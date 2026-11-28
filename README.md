@@ -1,15 +1,135 @@
-# ojos de gato
+# mikelli
 
-Landing de la asociación **Ojos de Gato**: colonias de gatos callejeros en Madrid. La página explica el corte recto de una oreja como señal de esterilización (izquierda en hembras, derecha en machos, en estas colonias) y recoge avisos. La tienda está en `tienda.html`: pienso, transporte, casitas de Carlos, camisetas y sudaderas; el pago se concierta por Bizum, transferencia o Teaming.
+## Español
 
-La dirección visual toma de [WADA / Cossette, 2022](https://www.rebrand.gallery/rebrand/wada) el cuadrado, las dos barras, las minúsculas y una paleta de “campo de juego” (césped, tierra, asfalto). No copia el logo.
+Web de **mikelli** (por ahora ese es el nombre de marca): colonias de gatos callejeros en Madrid.
 
-## Local
+La página pública habla en **cheli madrileño** (tronco, keli, pasta, nasti, pavo). Los hechos del CER y los nombres de producto se quedan claros.
 
-Sirve la carpeta:
+La página explica el **CER** (Captura, Esterilización, Retorno) y el corte recto de una oreja como señal de que el gato ya está esterilizado: en estas colonias, izquierda en hembras y derecha en machos. Un mordisco o un desgarro no cuentan.
+
+También incluye:
+
+- **Tienda** (`tienda.html`): pienso, transporte, casitas de Carlos, camisetas y sudaderas. Lotes de **100, 200 y 500 casitas** para calles y parques, con el logo de quien las compra.
+- **Para empresas**: patrocinio de casitas (por ejemplo 1.000 €; el importe se puede cambiar) y lotes con logo.
+- **Donaciones**: Teaming (1 € al mes), comida, traslados y veterinario (~3.000 € al mes entre cinco colonias).
+- **Voluntariado**: si vives cerca (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), tienes tiempo y constancia.
+
+El pago de la tienda es **Stripe Checkout en euros** (Visa, Mastercard, Apple Pay, Google Pay). Bizum no está aún. No hay PayPal en la cabecera ni formulario de tarjeta en la página: **Pagar** abre Stripe.
+
+### Marca
+
+La marca pública, por ahora, es **mikelli** (minúsculas). Oliva `#867f4a`, fondo blanco, Plus Jakarta Sans. Isotipo de gato con oreja cortada, ojos almendrados e inclinación a la izquierda.
+
+| Qué | Dónde |
+| --- | --- |
+| Página | `index.html`, `styles.css` |
+| Tienda | `tienda.html`, `shop.js`, `products.js` |
+| Marca y foto | `assets/mark.svg`, `assets/logo.svg`, `assets/gato.jpg` |
+| Fuentes | `assets/fonts/` |
+| Sistema de diseño | `design-system/` (iconos, tokens, componentes) |
+
+### Local
 
 ```bash
-python3 -m http.server 47231
+node server.js
 ```
 
 Abre `http://127.0.0.1:47231/`.
+
+Sin `STRIPE_SECRET_KEY` el pago es **demo** (no cobra). Con la clave, crea una sesión real de Stripe. No subas secretos al git.
+
+```bash
+npm test
+```
+
+### OpenArt (imágenes y vídeo)
+
+El botón **New MCP** de Cursor a veces no abre el formulario. No hace falta: el repo ya trae `.cursor/mcp.json` con OpenArt.
+
+1. Abre el proyecto en Cursor (escritorio).
+2. Ajustes → **Tools & MCP**. Debe aparecer **OpenArt**.
+3. **Connect** / **Sign In** y entra con tu cuenta de OpenArt.
+4. Si no aparece, crea o edita `~/.cursor/mcp.json` y pega:
+
+```json
+{
+  "mcpServers": {
+    "OpenArt": {
+      "url": "https://mcp.openart.ai/mcp"
+    }
+  }
+}
+```
+
+Guarda, reinicia Cursor, y pulsa **Connect**. No hay API key.
+
+También: [openart.ai/mcp/cursor](https://openart.ai/mcp/cursor/) → **Connect Your Cursor**.
+
+---
+
+## English
+
+Website for **mikelli** (working brand name), a Madrid non-profit caring for street-cat colonies.
+
+Public copy is **Madrid street Spanish (cheli)**. CER/TNR facts and product names stay plain.
+
+The page explains **TNR** (Trap, Neuter, Return) and the straight ear-tip cut as the mark that a cat is already sterilised: in these colonies, left ear for females, right ear for males. Bites or tears do not count.
+
+It also includes:
+
+- **Shop** (`tienda.html`): kibble, transport, Carlos’s cat houses, t-shirts and hoodies. Packs of **100, 200 and 500 houses** for streets and parks, with the buyer’s logo.
+- **For companies**: house sponsorship (about €1,000; the amount can change) and logo packs.
+- **Donations**: Teaming (€1/month), food, transport and vet bills (~€3,000/month across five colonies).
+- **Volunteers**: if you live nearby (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), have time and can be consistent.
+
+Shop checkout is **Stripe Checkout in euros** (Visa, Mastercard, Apple Pay, Google Pay). Bizum is not available yet. There is no PayPal in the header and no card form on the page: **Pay** opens Stripe.
+
+### Brand
+
+The public brand, for now, is **mikelli** (lowercase). Olive `#867f4a`, white page, Plus Jakarta Sans. Cat mark with a clipped ear, almond eyes, slight tilt to the left.
+
+| What | Where |
+| --- | --- |
+| Site | `index.html`, `styles.css` |
+| Shop | `tienda.html`, `shop.js`, `products.js` |
+| Mark and photo | `assets/mark.svg`, `assets/logo.svg`, `assets/gato.jpg` |
+| Fonts | `assets/fonts/` |
+| Design system | `design-system/` (icons, tokens, components) |
+
+### Local
+
+```bash
+node server.js
+```
+
+Open `http://127.0.0.1:47231/`.
+
+Without `STRIPE_SECRET_KEY` checkout is **demo** (no charge). With the key, Stripe creates a real session. Do not commit secrets.
+
+```bash
+npm test
+```
+
+### OpenArt (images and video)
+
+Cursor’s **New MCP** button sometimes does nothing. This repo already includes `.cursor/mcp.json` for OpenArt.
+
+1. Open the project in the Cursor desktop app.
+2. Settings → **Tools & MCP**. **OpenArt** should appear.
+3. Click **Connect** and sign in with your OpenArt account.
+4. If it does not appear, edit `~/.cursor/mcp.json` and paste:
+
+```json
+{
+  "mcpServers": {
+    "OpenArt": {
+      "url": "https://mcp.openart.ai/mcp"
+    }
+  }
+}
+```
+
+Save, restart Cursor, then **Connect**. No API key.
+
+Or use [openart.ai/mcp/cursor](https://openart.ai/mcp/cursor/) → **Connect Your Cursor**.

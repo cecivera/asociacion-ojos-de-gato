@@ -113,9 +113,10 @@ a { color: inherit; }
 }
 .name {
   font-family: var(--sans);
-  font-size: clamp(0.95rem, 2.8vw, 1.08rem);
+  font-size: clamp(1.05rem, 3vw, 1.2rem);
   font-weight: 700;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.04em;
+  text-transform: none;
 }
 .datos {
   display: flex;
@@ -156,25 +157,22 @@ a { color: inherit; }
 .hero-photo {
   margin: 0;
   width: 100%;
-  height: max(28rem, 62vw, calc(100svh - 5.25rem));
-  min-height: max(28rem, 62vw, calc(100svh - 5.25rem));
-  background: #ffffff;
+  background: #5c3a32;
   line-height: 0;
-  display: grid;
 }
 .hero-photo img {
   display: block;
   width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  object-position: 50% 0%;
+  height: auto;
+  object-fit: contain;
+  object-position: center top;
 }
 
 .hero-copy,
 .senal,
 .colonias,
 .casas,
+.empresas,
 .donar,
 .contacto,
 footer {
@@ -185,7 +183,8 @@ footer {
 
 .hero-copy,
 .colonias,
-.casas { width: min(var(--measure), 100%); }
+.casas,
+.empresas { width: min(var(--measure), 100%); }
 
 h1, h2, h3 {
   font-family: var(--sans);
@@ -269,11 +268,79 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   border-top: 2px solid var(--ink);
   padding-top: 0.85rem;
 }
+.card-producto,
+.casa.product {
+  border: 1px solid #c9bfa8;
+  border-radius: 0.9rem;
+  padding: 1.2rem 1.25rem 1.3rem;
+  background: #ffffff;
+  box-shadow: none;
+}
+.card-producto .casa-status,
+.casa.product .casa-status {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--olive);
+  margin: 0 0 0.55rem;
+}
+.card-producto h3,
+.casa.product h3 {
+  margin: 0 0 0.55rem;
+  font-size: clamp(1.25rem, 2.8vw, 1.45rem);
+  letter-spacing: -0.03em;
+}
+.card-producto .casa-price,
+.casa.product .casa-price {
+  margin: 0 0 0.85rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.card-producto .casa-story,
+.casa.product .casa-story {
+  margin: 0 0 1.05rem;
+  color: var(--muted);
+  font-size: 0.98rem;
+  max-width: 22rem;
+}
+.folleto {
+  margin: 1.5rem 0 0;
+  max-width: 28rem;
+  background: var(--paper);
+  line-height: 0;
+}
+.folleto img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--line);
+}
+.folleto figcaption {
+  margin: 0.65rem 0 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.folleto figcaption a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.folleto-wide {
+  max-width: 40rem;
+}
+.folleto-wide img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
 .casa-photo {
   margin: 0 0 0.85rem;
   background: #efe8de;
   line-height: 0;
   overflow: hidden;
+}
+.sponsor-photo {
+  margin: 0 0 0.85rem;
 }
 .casa-photo img {
   width: 100%;
@@ -522,7 +589,22 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   font-size: 1.05rem;
 }
 .pedido { margin-top: 1.5rem; }
+.pedido .btn-solid { width: 100%; }
 .pedido-alt { margin: 1rem 0 0; }
+.pedido-mail { margin-top: 1.1rem; color: var(--muted); font-size: 0.92rem; }
+.pedido-mail summary { cursor: pointer; }
+.cart-error {
+  margin: 0 0 0.75rem;
+  color: var(--brick);
+  font-size: 0.92rem;
+}
+.cart-demo {
+  margin: 0 0 0.75rem;
+  color: var(--olive);
+  font-size: 0.92rem;
+}
+.btn:disabled { opacity: 0.6; cursor: wait; }
+.page-pay { padding-top: clamp(2rem, 6vw, 4rem); }
 .pedido-copy {
   display: grid;
   gap: 0.35rem;
@@ -557,12 +639,22 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   .catalogo.catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-.empresas { padding-bottom: 2rem; }
+.empresas > p { margin: 0 0 0.5rem; max-width: 38rem; }
+.pack-catalog { margin-top: 1.5rem; }
+.pack .btn { align-self: flex-start; }
+.pack-shop-note {
+  margin: 1.5rem 0 0;
+  max-width: 38rem;
+}
+.pack-shop-note a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 .sponsor-card {
   border: 1px solid var(--line);
   padding: 1.1rem;
   max-width: 36rem;
-  margin-top: 1rem;
+  margin-top: 1.5rem;
 }
 .sponsor-logo-wrap {
   display: grid;

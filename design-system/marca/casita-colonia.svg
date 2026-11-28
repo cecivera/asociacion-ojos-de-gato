@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="colonia-title">
+  <title id="colonia-title">Casita Colonia, dibujo de un refugio de dos estancias</title>
+  <rect width="480" height="360" fill="#efe8de"/>
+  <rect x="0" y="292" width="480" height="68" fill="#ddd4c4"/>
+  <polygon points="56,188 168,96 280,188" fill="#867f4a"/>
+  <rect x="72" y="188" width="192" height="116" fill="#f5f1eb"/>
+  <rect x="72" y="188" width="192" height="8" fill="#867f4a"/>
+  <rect x="248" y="156" width="168" height="148" fill="#e4d9c8"/>
+  <polygon points="248,156 332,78 416,156" fill="#6f6940"/>
+  <rect x="72" y="296" width="344" height="10" fill="#2a2218"/>
+  <rect x="164" y="188" width="8" height="116" fill="#ddd4c4"/>
+  <circle cx="132" cy="252" r="24" fill="#2a2218"/>
+  <circle cx="132" cy="252" r="18" fill="#efe8de"/>
+  <circle cx="332" cy="248" r="24" fill="#2a2218"/>
+  <circle cx="332" cy="248" r="18" fill="#efe8de"/>
+  <rect x="288" y="176" width="28" height="22" fill="#867f4a"/>
+</svg>

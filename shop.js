@@ -2,6 +2,8 @@
   var STORAGE_KEY = "odg-cart-v1";
   var CONTACT_MAIL = "ceciliapvera@gmail.com";
   var TEAMING = "https://www.teaming.net/asociacion-ojosdegato-";
+  var demoMode = true;
+  var payBusy = false;
 
   var PRODUCTS = [
     {
@@ -9,24 +11,23 @@
       kicker: "Comida",
       name: "Saco de pienso 15 kg",
       price: 28,
-      funds: "Cubre más o menos una semana de comida en una colonia de Valdezarza, Canillas o el Parque Juan Carlos I.",
-      cta: "Añadir saco"
+      funds: "Aguanta más o menos una semana de comida en una colonia de Valdezarza, Canillas o el Parque Juan Carlos I.",
+      cta: "Meter saco"
     },
     {
       id: "transporte",
       kicker: "Traslado",
       name: "Pack de transporte",
       price: 40,
-      funds: "Gasolina, jaula y el viaje de ida y vuelta al veterinario. Sin esto, un gato herido no sale de la colonia.",
-      cta: "Añadir pack"
+      funds: "Gasolina, jaula y el viaje de ida y vuelta al vet. Sin esto, un gato herido no sale de la colonia.",
+      cta: "Meter pack"
     },
     {
       id: "casita-oreja",
-      kicker: "Carlos",
+      kicker: "mikelli",
       name: "Casita Oreja",
-      price: 85,
-      image: "assets/casita-oreja.svg",
-      funds: "La construye Carlos: una plaza, techo a un agua, entrada baja. El dinero entra en pienso, traslados y veterinario.",
+      price: 25,
+      funds: "Una plaza, dos puertas, techo a un agua.",
       cta: "Pedir casita"
     },
     {
@@ -35,16 +36,43 @@
       name: "Casita Colonia",
       price: 120,
       image: "assets/casita-colonia.svg",
-      funds: "Dos estancias, para dormir y para el plato. Carlos confirma el plazo; el pago se concierta después.",
+      funds: "Dos estancias, pa dormir y pa el plato. Carlos confirma el plazo; el pago va con tarjeta en euros.",
       cta: "Pedir casita"
+    },
+    {
+      id: "casitas-100",
+      kicker: "Para empresas",
+      name: "100 casitas para calles y parques",
+      price: 10000,
+      image: "assets/casitas.jpg",
+      funds: "Cien kelis de Carlos pa aceras, solares y parques. El logo de quien compra va en cada una. La pasta entra en las colonias.",
+      cta: "Meter lote de 100"
+    },
+    {
+      id: "casitas-200",
+      kicker: "Para empresas",
+      name: "200 casitas para calles y parques",
+      price: 20000,
+      image: "assets/casitas.jpg",
+      funds: "Doscientas casas, con vuestro logo, pa calles y parques. Carlos las arma; el lote se paga con tarjeta en euros.",
+      cta: "Meter lote de 200"
+    },
+    {
+      id: "casitas-500",
+      kicker: "Para empresas",
+      name: "500 casitas para calles y parques",
+      price: 50000,
+      image: "assets/casitas.jpg",
+      funds: "Quinientas casas pa un barrio o un parque entero. El logo de quien compra va en cada keli. Cubre pienso, traslados y vet.",
+      cta: "Meter lote de 500"
     },
     {
       id: "veterinario",
       kicker: "Veterinario",
       name: "Cura veterinaria",
       price: 55,
-      funds: "Una consulta, vacuna o tratamiento para un gato de las cinco colonias. Los ~3.000 € al mes también cubren esto.",
-      cta: "Añadir cura"
+      funds: "Una consulta, vacuna o cura pa un gato de las cinco colonias. Los ~3.000 pavos al mes también cubren esto.",
+      cta: "Meter cura"
     },
     {
       id: "camiseta-oreja",
@@ -52,8 +80,8 @@
       name: "Camiseta Oreja cortada",
       price: 22,
       image: "assets/camiseta-oreja.svg",
-      funds: "Algodón, tallas S a XL. El corte recto de la oreja, impreso al pecho. Lo que sobra del coste es pienso.",
-      cta: "Añadir camiseta"
+      funds: "Algodón, tallas S a XL. El corte recto de la oreja, impreso al pecho. Lo que sobra del coste es pienso pa la colonia.",
+      cta: "Meter camiseta"
     },
     {
       id: "camiseta-ojos",
@@ -61,8 +89,8 @@
       name: "Camiseta Ojos de Gato",
       price: 22,
       image: "assets/camiseta-ojos.svg",
-      funds: "Algodón oscuro, tallas S a XL. Los dos ojos de la marca. El margen va a las colonias.",
-      cta: "Añadir camiseta"
+      funds: "Algodón oscuro, tallas S a XL. Los dos ojos de la marca. Lo que sobra va a las colonias.",
+      cta: "Meter camiseta"
     },
     {
       id: "sudadera-colonia",
@@ -70,8 +98,8 @@
       name: "Sudadera Colonia",
       price: 42,
       image: "assets/sudadera-colonia.svg",
-      funds: "Felpa con capucha, oliva. Cada sudadera paga varios días de comida en una colonia.",
-      cta: "Añadir sudadera"
+      funds: "Felpa con capucha, oliva. Cada sudadera paga varios días de pienso en una colonia.",
+      cta: "Meter sudadera"
     },
     {
       id: "casita-invierno",
@@ -80,7 +108,7 @@
       price: 90,
       image: "assets/casita-invierno.svg",
       funds: "Esta ya está en Valdezarza. Si quieres una igual, escríbenos y Carlos te dice plazo el año que viene.",
-      cta: "Agotado",
+      cta: "Ya no hay",
       soldOut: true
     }
   ];
@@ -103,7 +131,7 @@
       var out = {};
       Object.keys(raw).forEach(function (id) {
         var n = parseInt(raw[id], 10);
-        if (byId[id] && !byId[id].soldOut && n > 0) out[id] = n;
+        if (byId[id] && !byId[id].soldOut && byId[id].price && n > 0) out[id] = n;
       });
       return out;
     } catch (e) {
@@ -126,9 +154,15 @@
     }, 0);
   }
 
+  function cartItems(cart) {
+    return Object.keys(cart).map(function (id) {
+      return { id: id, quantity: cart[id] };
+    });
+  }
+
   function addItem(id) {
     var product = byId[id];
-    if (!product || product.soldOut) return;
+    if (!product || product.soldOut || !product.price) return;
     var cart = readCart();
     cart[id] = (cart[id] || 0) + 1;
     writeCart(cart);
@@ -137,7 +171,7 @@
   function setQty(id, qty) {
     var cart = readCart();
     var n = parseInt(qty, 10);
-    if (!byId[id] || byId[id].soldOut) return;
+    if (!byId[id] || byId[id].soldOut || !byId[id].price) return;
     if (!n || n < 1) delete cart[id];
     else cart[id] = n;
     writeCart(cart);
@@ -147,6 +181,11 @@
     var cart = readCart();
     delete cart[id];
     writeCart(cart);
+  }
+
+  function productImage(p) {
+    if (!p.image) return "";
+    return '<figure class="casa-photo"><img src="' + p.image + '" width="480" height="360" alt=""></figure>';
   }
 
   function renderCounts() {
@@ -166,16 +205,13 @@
     var root = document.getElementById("catalogo");
     if (!root) return;
     root.innerHTML = PRODUCTS.map(function (p) {
-      var photo = p.image
-        ? '<figure class="casa-photo"><img src="' + p.image + '" width="480" height="360" alt=""></figure>'
-        : "";
       var sold = p.soldOut
-        ? '<p class="casa-sold-note">Agotado</p><button class="btn btn-line" type="button" disabled>Agotado</button>'
+        ? '<p class="casa-sold-note">Ya no hay</p><button class="btn btn-line" type="button" disabled>Ya no hay</button>'
         : '<button class="btn btn-solid" type="button" data-add="' + p.id + '">' + p.cta + "</button>";
       return (
         '<article class="casa product' + (p.soldOut ? " is-sold" : "") + '" id="' + p.id + '">' +
-        photo +
-        '<p class="casa-status">' + (p.soldOut ? "Agotado" : p.kicker) + "</p>" +
+        productImage(p) +
+        '<p class="casa-status">' + (p.soldOut ? "Ya no hay" : p.kicker) + "</p>" +
         "<h3>" + p.name + "</h3>" +
         '<p class="casa-price">' + money(p.price) + "</p>" +
         '<p class="casa-story">' + p.funds + "</p>" +
@@ -220,7 +256,7 @@
         '<button type="button" data-inc="' + id + '" aria-label="Añadir uno de ' + p.name + '">+</button>' +
         "</div>" +
         '<p class="cesta-linea-total">' + money(p.price * qty) + "</p>" +
-        '<button class="cesta-quitar" type="button" data-remove="' + id + '">Quitar</button>';
+        '<button class="cesta-quitar" type="button" data-remove="' + id + '">Fuera</button>';
       list.appendChild(li);
     });
 
@@ -228,7 +264,7 @@
   }
 
   function orderText(cart, fields) {
-    var lines = ["Pedido tienda Ojos de Gato", ""];
+    var lines = ["Pedido tienda mikelli", ""];
     if (fields.nombre) lines.push("Nombre: " + fields.nombre);
     if (fields.contacto) lines.push("Contacto: " + fields.contacto);
     if (fields.nota) lines.push("Nota: " + fields.nota);
@@ -238,8 +274,79 @@
       lines.push("- " + cart[id] + " × " + p.name + " — " + money(p.price * cart[id]));
     });
     lines.push("", "Total: " + money(cartTotal(cart)));
-    lines.push("", "Pago a concertar por Bizum, transferencia o Teaming.");
+    lines.push("", "Pago con tarjeta en euros (Stripe). Bizum, de momento, nasti.");
     return lines.join("\n");
+  }
+
+  function setPayError(message) {
+    var err = document.querySelector("[data-pay-error]");
+    if (!err) return;
+    if (message) {
+      err.hidden = false;
+      err.textContent = message;
+    } else {
+      err.hidden = true;
+      err.textContent = "";
+    }
+  }
+
+  function paintPayMode() {
+    document.querySelectorAll("[data-cart-pay]").forEach(function (btn) {
+      btn.textContent = demoMode ? "Pagar (demo, no se cobra na)" : "Pagar con tarjeta";
+    });
+    document.querySelectorAll("[data-pay-one]").forEach(function (btn) {
+      var live = btn.getAttribute("data-pay-label");
+      var demo = btn.getAttribute("data-pay-label-demo");
+      if (live) btn.textContent = demoMode && demo ? demo : live;
+    });
+    document.querySelectorAll("[data-pay-demo]").forEach(function (el) {
+      el.hidden = !demoMode;
+    });
+  }
+
+  function loadPayStatus() {
+    return fetch("/api/checkout")
+      .then(function (res) { return res.json(); })
+      .then(function (data) {
+        demoMode = Boolean(data.demo);
+        paintPayMode();
+      })
+      .catch(function () {
+        demoMode = true;
+        paintPayMode();
+      });
+  }
+
+  function startCheckout(items, button) {
+    if (payBusy) return;
+    if (!items.length) {
+      setPayError("La cesta está vacía, colega.");
+      return;
+    }
+    setPayError("");
+    payBusy = true;
+    if (button) button.disabled = true;
+    fetch("/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ items: items })
+    })
+      .then(function (res) {
+        return res.json().then(function (data) {
+          return { ok: res.ok, data: data };
+        });
+      })
+      .then(function (result) {
+        if (!result.ok || !result.data.url) {
+          throw new Error(result.data.error || "No se ha podido abrir el pago.");
+        }
+        window.location.href = result.data.url;
+      })
+      .catch(function (err) {
+        payBusy = false;
+        if (button) button.disabled = false;
+        setPayError(err.message || "No se ha podido abrir el pago.");
+      });
   }
 
   function renderAll() {
@@ -250,13 +357,15 @@
   function onReady() {
     renderCatalog();
     renderAll();
+    paintPayMode();
+    loadPayStatus();
 
     document.addEventListener("click", function (event) {
       var add = event.target.closest("[data-add]");
       if (add) {
         var original = add.textContent;
         addItem(add.getAttribute("data-add"));
-        add.textContent = "Añadido";
+        add.textContent = "Ya está";
         window.setTimeout(function () {
           if (add.isConnected) add.textContent = original;
         }, 1400);
@@ -275,7 +384,19 @@
         return;
       }
       var remove = event.target.closest("[data-remove]");
-      if (remove) removeItem(remove.getAttribute("data-remove"));
+      if (remove) {
+        removeItem(remove.getAttribute("data-remove"));
+        return;
+      }
+      var pay = event.target.closest("[data-cart-pay]");
+      if (pay) {
+        startCheckout(cartItems(readCart()), pay);
+        return;
+      }
+      var one = event.target.closest("[data-pay-one]");
+      if (one) {
+        startCheckout([{ id: one.getAttribute("data-pay-one"), quantity: 1 }], one);
+      }
     });
 
     var form = document.getElementById("pedido-form");
@@ -296,7 +417,7 @@
         var body = orderText(cart, fields);
         var mailto =
           "mailto:" + CONTACT_MAIL +
-          "?subject=" + encodeURIComponent("Pedido tienda Ojos de Gato") +
+          "?subject=" + encodeURIComponent("Pedido tienda mikelli") +
           "&body=" + encodeURIComponent(body);
         var preview = document.getElementById("pedido-preview");
         if (preview) {
