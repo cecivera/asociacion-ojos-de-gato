@@ -728,6 +728,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   width: min(var(--measure), 100%);
   margin: 0 auto;
   padding: 1.75rem var(--pad) 0;
+  text-align: left;
 }
 .nota-propia p {
   margin: 0;
