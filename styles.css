@@ -1814,3 +1814,23 @@ form[data-otra-cantidad] { display:flex; flex-direction:column; align-items:flex
 .cantidad-row { display:flex; flex-direction:row; flex-wrap:nowrap; align-items:center; gap:0.5rem; }
 .cantidad-row input { width:6.5rem; height:2.75rem; min-height:0; flex:0 0 auto; }
 .cantidad-row .btn { height:2.75rem; width:auto; flex:0 0 auto; }
+
+.compras > .hero-actions {
+  align-items: flex-end !important;
+}
+.compras > .hero-actions > a.btn,
+.compras > .hero-actions > form[data-otra-cantidad],
+form[data-otra-cantidad] {
+  align-self: flex-end !important;
+}
+.compras > .hero-actions > a.btn,
+.compras > .hero-actions .cantidad-row input,
+.compras > .hero-actions .cantidad-row .btn {
+  height: 2.75rem !important;
+  min-height: 2.75rem !important;
+  max-height: 2.75rem !important;
+  box-sizing: border-box !important;
+}
+.compras > .hero-actions > form#donacion[data-otra-cantidad] {
+  align-self: flex-end !important;
+}
