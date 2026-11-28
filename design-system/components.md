@@ -21,7 +21,7 @@ Altura mínima 44px. En ≥560px se alinean en fila.
 
 ## Navegación
 
-Cabecera `.bar`: wordmark a la izquierda, `Madrid` + anclas (`La señal`, `Colonias`, `Donar`) a la derecha. Enlace skip al contenido.
+Cabecera `.bar`: wordmark a la izquierda, `Madrid` + anclas (`El corte`, `Colonias`, `Donar`) a la derecha. Enlace skip al contenido.
 
 ## Texto
 
@@ -31,7 +31,7 @@ Cabecera `.bar`: wordmark a la izquierda, `Madrid` + anclas (`La señal`, `Colon
 
 ## Listas
 
-- `.notes`: numeración oliva 01–04 (la señal).
+- `.notes`: numeración oliva 01–04 (el corte).
 - `.steps` y `.vias`: tres columnas en ≥800px; borde superior tinta 2px.
 
 ## Foto hero
