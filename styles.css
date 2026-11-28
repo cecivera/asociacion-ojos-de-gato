@@ -735,14 +735,24 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 }
 .compras {
   width: min(var(--measure), 100%);
-  margin: 0 auto;
+  margin-left: auto;
+  margin-right: auto;
   padding: clamp(1.75rem, 5vw, 3rem) var(--pad);
   text-align: left;
 }
 .compras .hero-actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
   justify-content: flex-start;
   align-items: flex-start;
+  align-content: flex-start;
   margin-bottom: 1.25rem;
+}
+.compras .hero-actions .btn {
+  justify-content: flex-start;
+  text-align: left;
+  max-width: 100%;
 }
 .compras h2,
 .compras p,
@@ -793,9 +803,19 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   align-items: center;
   text-align: center;
 }
-.sponsor-strip > .btn {
+.sponsor-strip > .btn,
+.sponsor-strip > .hero-actions {
   align-self: center;
   margin: 2.5rem 0 0;
+}
+.sponsor-strip > .hero-actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 100%;
 }
 .footer-bar {
   margin-top: 2.75rem;
