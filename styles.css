@@ -1,11 +1,11 @@
 :root {
-  --paper: #f6f1ea;
-  --ink: #2a221c;
-  --muted: #6b625a;
-  --line: #ddd4c8;
-  --olive: #6a7340;
-  --olive-ink: #f6f1ea;
-  --brick: #8a4a38;
+  --paper: #f5f1eb;
+  --ink: #2a2218;
+  --muted: #574c3a;
+  --line: #ddd4c4;
+  --olive: #867f4a;
+  --olive-ink: #f5f1eb;
+  --brick: #6a322c;
   --pad: clamp(1rem, 4vw, 1.75rem);
   --measure: 70rem;
 }
