@@ -1670,3 +1670,21 @@ form[data-otra-cantidad] {
   text-align: center;
   white-space: nowrap;
 }
+
+/* El rótulo queda centrado en la altura del botón. */
+.btn,
+.compras .hero-actions > a.btn,
+.cantidad-row .btn,
+.compras .hero-actions > form#donacion.consulta-form.cantidad-row[data-otra-cantidad] > .btn,
+.socio .hero-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding-top: 0;
+  padding-bottom: 0;
+  box-sizing: border-box;
+  height: 2.75rem;
+  min-height: 2.75rem;
+  max-height: 2.75rem;
+}
