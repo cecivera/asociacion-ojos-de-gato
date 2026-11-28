@@ -1325,3 +1325,50 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   margin-right: 0;
   align-self: flex-start;
 }
+
+/* cantidad-abajo-tienda */
+.tienda-donacion {
+  width: min(var(--measure), 100%);
+  margin: 0 auto;
+  padding: 0 var(--pad) clamp(2rem, 5vw, 3.5rem);
+  text-align: left;
+}
+#donacion.consulta-form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  width: max-content;
+  max-width: 100%;
+  margin: 0;
+  gap: 0.35rem;
+  text-align: left;
+}
+#donacion.consulta-form > label {
+  display: block;
+  width: auto;
+  margin: 0;
+  text-align: left;
+}
+#donacion .cantidad-linea {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-start;
+  width: max-content;
+  max-width: 100%;
+  gap: 0.6rem;
+}
+#donacion .cantidad-linea input {
+  width: 8.5rem;
+  min-width: 8.5rem;
+  max-width: 8.5rem;
+  flex: 0 0 8.5rem;
+}
+#donacion .cantidad-linea .btn {
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+  align-self: center;
+}
