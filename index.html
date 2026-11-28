@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Asociación Ojos de Gato — Esa oreja cortá es buena noticia</title>
-<meta name="description" content="Asociación Ojos de Gato. Cuidamos colonias de gatos de la calle en Madrid. El corte recto de una oreja quiere decir que el gato ya está capado: en nuestras colonias, izquierda las hembras y derecha los machos. Las casitas van con marca mikeli.">
-<link rel="stylesheet" href="styles.css?v=15">
+<title>Asociación Ojos de Gato — Esa oreja cortada es buena noticia</title>
+<meta name="description" content="Asociación Ojos de Gato. Cuidamos colonias de gatos de la calle en Madrid. El corte recto de una oreja quiere decir que el gato ya está esterilizado: en nuestras colonias, izquierda las hembras y derecha los machos. Las casitas van con marca mikeli.">
+<link rel="stylesheet" href="styles.css?v=16">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <style>
 .hero-photo,.hero-photo img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center top!important;overflow:visible!important}
@@ -16,6 +16,7 @@
 <a class="skip" href="#contenido">Saltar al contenido</a>
 
 <header class="bar">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span class="burger" aria-hidden="true"><span></span></span></button>
   <a class="wordmark" href="index.html">
     <img class="mark" src="assets/mark.svg" width="40" height="40" alt="">
     <span class="lockup">
@@ -25,31 +26,30 @@
     </span>
   </a>
   <div class="datos">
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span class="burger" aria-hidden="true"><span></span></span>Menú</button>
-    <nav id="menu" aria-label="Secciones">
+    <a class="bar-shop" href="tienda.html">Tienda</a>
+    <a class="bar-bag" href="tienda.html#cesta" aria-label="Bolsa"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M6.2 8.2h11.6l-1 12.1H7.2l-1-12.1z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M9 8.2V6.4a3 3 0 0 1 6 0v1.8"/></svg><span class="cart-count" data-cart-count hidden></span></a>
+    <a class="bar-user" href="cuenta.html" aria-label="Cuenta"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8.2" r="3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5.4 19.2c1.3-3.1 3.5-4.7 6.6-4.7s5.3 1.6 6.6 4.7"/></svg></a>
+  </div>
+  <nav id="menu" aria-label="Secciones">
       <a href="senal.html">La señal</a>
       <a href="colonias.html">Colonias</a>
       <a href="empresas.html">Para empresas</a>
-      <a href="donar.html">Echar un cable</a>
-    </nav>
-    <a class="bar-shop" href="tienda.html">Tienda</a>
-    <a class="bar-bag" href="tienda.html#cesta" aria-label="Bolsa"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M6.2 8.2h11.6l-1 12.1H7.2l-1-12.1z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M9 8.2V6.4a3 3 0 0 1 6 0v1.8"/></svg><span class="cart-count" data-cart-count hidden></span></a>
-    <a class="bar-user" href="cuenta.html" aria-label="Cuenta"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8.2" r="3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5.4 19.2c1.3-3.1 3.5-4.7 6.6-4.7s5.3 1.6 6.6 4.7"/></svg><span class="user-label" data-user-label hidden></span></a>
-  </div>
+      <a href="donar.html">Ayudar</a>
+  </nav>
 </header>
 
 <div class="opening">
   <figure class="hero-photo" id="inicio">
-    <img src="assets/gato-portada.jpg" width="3000" height="2160" alt="Gato atigrado de la calle, mirando a cámara. Cara y las dos orejas enteras: la de su lado izquierdo termina en un corte recto, la señal de que ya está capado.">
+    <img src="assets/gato-portada.jpg" width="3000" height="2160" alt="Gato atigrado de la calle, mirando a cámara. Cara y las dos orejas enteras: la de su lado izquierdo termina en un corte recto, la señal de que ya está esterilizado.">
   </figure>
 </div>
 
 <main id="contenido">
   <section class="hero-copy">
-    <h1>Esa oreja cortá es buena noticia, tronco.</h1>
-    <p class="entradilla">Si el gato lleva la punta de la oreja en corte recto, ya pasó por el vet. En nuestras colonias de Madrid, la hembra suele llevarlo a la izquierda y el macho a la derecha. Se lo hicieron dormido, el mismo día de la operación, y se volvió a su keli. Desde la acera se ve; si el corte es chiquitín, hay que acercarse.</p>
+    <h1>Esa oreja cortada es una buena noticia.</h1>
+    <p class="entradilla">Si el gato lleva la punta de la oreja en corte recto, ya pasó por el veterinario. En nuestras colonias de Madrid, la hembra suele llevarlo a la izquierda y el macho a la derecha. Se hace con el animal sedado, el mismo día de la esterilización, y vuelve a su colonia. Desde la acera se ve; si el corte es pequeño, hay que acercarse.</p>
     <div class="hero-actions">
-      <a class="btn btn-solid" href="https://www.teaming.net/asociacion-ojosdegato-" target="_blank" rel="noopener noreferrer">Un pavo al mes</a>
+      <a class="btn btn-solid" href="https://www.teaming.net/asociacion-ojosdegato-" target="_blank" rel="noopener noreferrer">1 € al mes</a>
       <a class="btn btn-line" href="tienda.html">Casas mikeli</a>
     </div>
   </section>
@@ -57,17 +57,17 @@
   <section class="atajos" aria-label="Secciones">
     <a class="atajo" href="senal.html">
       <p class="kicker">La señal</p>
-      <h2>No es un hostión. Es un trato.</h2>
+      <h2>No es una herida. Es un método.</h2>
       <p>El corte recto se lee de lejos. En Madrid, izquierda las hembras y derecha los machos.</p>
     </a>
     <a class="atajo" href="colonias.html">
       <p class="kicker">Colonias</p>
       <h2>El gato se queda en su barrio.</h2>
-      <p>Cinco colonias en Madrid. Unos 3.000 pavos al mes en pienso, traslados y vet.</p>
+      <p>Cinco colonias en Madrid. Unos 3.000 € al mes en pienso, traslados y veterinario.</p>
     </a>
     <a class="atajo" href="tienda.html">
       <p class="kicker">Tienda</p>
-      <h2>Pienso, vet y casitas mikeli.</h2>
+      <h2>Pienso, veterinario y casitas mikeli.</h2>
       <p>Las casas mikeli las hacemos con Carlos. Se piden aquí, no en el menú. Pago con tarjeta en euros.</p>
     </a>
   </section>
@@ -100,6 +100,6 @@
     <p class="footer-copy">Asociación Ojos de Gato, 2026. Todos los derechos reservados.</p>
   </div>
 </footer>
-<script src="shop.js?v=15"></script>
+<script src="shop.js?v=16"></script>
 </body>
 </html>

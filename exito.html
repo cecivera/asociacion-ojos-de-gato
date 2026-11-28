@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pago recibido — Asociación Ojos de Gato</title>
 <meta name="description" content="Hecho. El pedido de la tienda de Ojos de Gato entra en las colonias de Madrid.">
-<link rel="stylesheet" href="styles.css?v=15">
+<link rel="stylesheet" href="styles.css?v=16">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
 <body>
 <noscript><style>.bar nav{display:flex!important;position:static;border:0;padding:0.35rem 0}</style></noscript>
 <a class="skip" href="#contenido">Saltar al contenido</a>
 <header class="bar">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span class="burger" aria-hidden="true"><span></span></span></button>
   <a class="wordmark" href="index.html">
     <img class="mark" src="assets/mark.svg" width="40" height="40" alt="">
     <span class="lockup">
@@ -21,26 +22,25 @@
     </span>
   </a>
   <div class="datos">
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span class="burger" aria-hidden="true"><span></span></span>Menú</button>
-    <nav id="menu" aria-label="Secciones">
+    <a class="bar-shop" href="tienda.html">Tienda</a>
+    <a class="bar-bag" href="tienda.html#cesta" aria-label="Bolsa"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M6.2 8.2h11.6l-1 12.1H7.2l-1-12.1z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M9 8.2V6.4a3 3 0 0 1 6 0v1.8"/></svg><span class="cart-count" data-cart-count hidden></span></a>
+    <a class="bar-user" href="cuenta.html" aria-label="Cuenta"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8.2" r="3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5.4 19.2c1.3-3.1 3.5-4.7 6.6-4.7s5.3 1.6 6.6 4.7"/></svg></a>
+  </div>
+  <nav id="menu" aria-label="Secciones">
       <a href="senal.html">La señal</a>
       <a href="colonias.html">Colonias</a>
       <a href="empresas.html">Para empresas</a>
-      <a href="donar.html">Echar un cable</a>
-    </nav>
-    <a class="bar-shop" href="tienda.html">Tienda</a>
-    <a class="bar-bag" href="tienda.html#cesta" aria-label="Bolsa"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M6.2 8.2h11.6l-1 12.1H7.2l-1-12.1z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M9 8.2V6.4a3 3 0 0 1 6 0v1.8"/></svg><span class="cart-count" data-cart-count hidden></span></a>
-    <a class="bar-user" href="cuenta.html" aria-label="Cuenta"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="8.2" r="3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5.4 19.2c1.3-3.1 3.5-4.7 6.6-4.7s5.3 1.6 6.6 4.7"/></svg><span class="user-label" data-user-label hidden></span></a>
-  </div>
+      <a href="donar.html">Ayudar</a>
+  </nav>
 </header>
 <main id="contenido" class="hero-copy page-pay">
   <p class="kicker">Tienda</p>
-  <h1>Hecho, tronco. La pasta entra en las colonias.</h1>
-  <p class="entradilla" id="pay-msg">El pago con tarjeta en euros se ha completado. Te escribimos pa la talla, la entrega o el plazo de las casas mikeli. Teaming sigue siendo el pavo al mes, aparte de la tienda.</p>
-  <p class="cart-demo" id="demo-msg" hidden>Esto ha sido una demo: no había clave de Stripe, no se ha cobrado na.</p>
+  <h1>El pago se ha completado. El importe llega a las colonias.</h1>
+  <p class="entradilla" id="pay-msg">El pago con tarjeta en euros se ha completado. Te escribiremos para la talla, la entrega o el plazo de las casas mikeli. Teaming sigue siendo 1 € al mes, aparte de la tienda.</p>
+  <p class="cart-demo" id="demo-msg" hidden>Esto ha sido una demo: no había clave de Stripe, no se ha cobrado.</p>
   <div class="hero-actions">
     <a class="btn btn-solid" href="tienda.html">Volver a la tienda</a>
-    <a class="btn btn-line" href="index.html">Pa casa</a>
+    <a class="btn btn-line" href="index.html">Inicio</a>
   </div>
 </main>
 <footer class="site-footer">
@@ -78,6 +78,6 @@
   try { localStorage.removeItem("odg-cart-v1"); } catch (e) {}
 })();
 </script>
-<script src="shop.js?v=15"></script>
+<script src="shop.js?v=16"></script>
 </body>
 </html>

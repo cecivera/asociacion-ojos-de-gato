@@ -11,16 +11,16 @@
       kicker: "Comida",
       name: "Saco de pienso 15 kg",
       price: 28,
-      funds: "Aguanta más o menos una semana de comida en una colonia de Valdezarza, Canillas o el Parque Juan Carlos I.",
-      cta: "Meter saco"
+      funds: "Cubre aproximadamente una semana de comida en una colonia de Valdezarza, Canillas o el Parque Juan Carlos I.",
+      cta: "Añadir saco"
     },
     {
       id: "transporte",
       kicker: "Traslado",
       name: "Pack de transporte",
       price: 40,
-      funds: "Gasolina, jaula y el viaje de ida y vuelta al vet. Sin esto, un gato herido no sale de la colonia.",
-      cta: "Meter pack"
+      funds: "Gasolina, jaula y el viaje de ida y vuelta al veterinario. Sin esto, un gato herido no sale de la colonia.",
+      cta: "Añadir pack"
     },
     {
       id: "casita-oreja",
@@ -36,7 +36,7 @@
       name: "Casita Colonia",
       price: 120,
       image: "assets/casita-colonia.svg",
-      funds: "Dos estancias, pa dormir y pa el plato. Confirmamos el plazo; el pago va con tarjeta en euros.",
+      funds: "Dos estancias, para dormir y para el comedero. Confirmamos el plazo; el pago va con tarjeta en euros.",
       cta: "Pedir casita"
     },
     {
@@ -45,8 +45,8 @@
       name: "100 casitas para calles y parques",
       price: 10000,
       image: "assets/casitas.jpg",
-      funds: "Cien casas mikeli pa aceras, solares y parques. El logo de quien compra va en cada una. La pasta entra en las colonias.",
-      cta: "Meter lote de 100"
+      funds: "Cien casas mikeli para aceras, solares y parques. El logo de quien compra va en cada una. El importe se destina a las colonias.",
+      cta: "Pedir lote de 100"
     },
     {
       id: "casitas-200",
@@ -54,8 +54,8 @@
       name: "200 casitas para calles y parques",
       price: 20000,
       image: "assets/casitas.jpg",
-      funds: "Doscientas casas mikeli, con vuestro logo, pa calles y parques. Las hacemos con Carlos; el lote se paga con tarjeta en euros.",
-      cta: "Meter lote de 200"
+      funds: "Doscientas casas mikeli, con vuestro logo, para calles y parques. Las hacemos con Carlos; el lote se paga con tarjeta en euros.",
+      cta: "Pedir lote de 200"
     },
     {
       id: "casitas-500",
@@ -63,16 +63,16 @@
       name: "500 casitas para calles y parques",
       price: 50000,
       image: "assets/casitas.jpg",
-      funds: "Quinientas casas pa un barrio o un parque entero. El logo de quien compra va en cada keli. Cubre pienso, traslados y vet.",
-      cta: "Meter lote de 500"
+      funds: "Quinientas casas para un barrio o un parque entero. El logo de quien compra va en cada casa. Cubre pienso, traslados y veterinario.",
+      cta: "Pedir lote de 500"
     },
     {
       id: "veterinario",
       kicker: "Veterinario",
       name: "Cura veterinaria",
       price: 55,
-      funds: "Una consulta, vacuna o cura pa un gato de las cinco colonias. Los ~3.000 pavos al mes también cubren esto.",
-      cta: "Meter cura"
+      funds: "Una consulta, vacuna o cura para un gato de las cinco colonias. Los 3.000 € al mes también cubren esto.",
+      cta: "Añadir cura"
     },
     {
       id: "camiseta-oreja",
@@ -80,8 +80,8 @@
       name: "Camiseta Oreja cortada",
       price: 22,
       image: "assets/camiseta-oreja.svg",
-      funds: "Algodón, tallas S a XL. El corte recto de la oreja, impreso al pecho. Lo que sobra del coste es pienso pa la colonia.",
-      cta: "Meter camiseta"
+      funds: "Algodón, tallas S a XL. El corte recto de la oreja, impreso al pecho. Lo que sobra del coste es pienso para la colonia.",
+      cta: "Añadir camiseta"
     },
     {
       id: "camiseta-ojos",
@@ -90,7 +90,7 @@
       price: 22,
       image: "assets/camiseta-ojos.svg",
       funds: "Algodón oscuro, tallas S a XL. Los dos ojos de la marca. Lo que sobra va a las colonias.",
-      cta: "Meter camiseta"
+      cta: "Añadir camiseta"
     },
     {
       id: "sudadera-colonia",
@@ -99,7 +99,7 @@
       price: 42,
       image: "assets/sudadera-colonia.svg",
       funds: "Felpa con capucha, oliva. Cada sudadera paga varios días de pienso en una colonia.",
-      cta: "Meter sudadera"
+      cta: "Añadir sudadera"
     },
     {
       id: "casita-invierno",
@@ -256,7 +256,7 @@
         '<button type="button" data-inc="' + id + '" aria-label="Añadir uno de ' + p.name + '">+</button>' +
         "</div>" +
         '<p class="cesta-linea-total">' + money(p.price * qty) + "</p>" +
-        '<button class="cesta-quitar" type="button" data-remove="' + id + '">Fuera</button>';
+        '<button class="cesta-quitar" type="button" data-remove="' + id + '">Quitar</button>';
       list.appendChild(li);
     });
 
@@ -274,7 +274,7 @@
       lines.push("- " + cart[id] + " × " + p.name + " — " + money(p.price * cart[id]));
     });
     lines.push("", "Total: " + money(cartTotal(cart)));
-    lines.push("", "Pago con tarjeta en euros (Stripe). Bizum, de momento, nasti.");
+    lines.push("", "Pago con tarjeta en euros (Stripe). Bizum aún no está disponible.");
     return lines.join("\n");
   }
 
@@ -292,7 +292,7 @@
 
   function paintPayMode() {
     document.querySelectorAll("[data-cart-pay]").forEach(function (btn) {
-      btn.textContent = demoMode ? "Pagar (demo, no se cobra na)" : "Pagar con tarjeta";
+      btn.textContent = demoMode ? "Pagar (demo, no se cobra)" : "Pagar con tarjeta";
     });
     document.querySelectorAll("[data-pay-one]").forEach(function (btn) {
       var live = btn.getAttribute("data-pay-label");
@@ -320,7 +320,7 @@
   function startCheckout(items, button) {
     if (payBusy) return;
     if (!items.length) {
-      setPayError("La cesta está vacía, colega.");
+      setPayError("La cesta está vacía.");
       return;
     }
     setPayError("");

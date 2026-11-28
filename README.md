@@ -4,7 +4,7 @@
 
 Web de la asociación **Ojos de Gato**: colonias de gatos callejeros en Madrid. **mikeli** es la marca de las casitas, no el nombre de la asociación.
 
-La página pública habla en **cheli madrileño** (tronco, keli, pasta, nasti, pavo). Los hechos del CER y los nombres de producto se quedan claros.
+La página pública usa un tono serio y neutro. Los hechos del CER y los nombres de producto se quedan claros.
 
 La página explica el **CER** (Captura, Esterilización, Retorno) y el corte recto de una oreja como señal de que el gato ya está esterilizado: en estas colonias, izquierda en hembras y derecha en machos. Un mordisco o un desgarro no cuentan.
 
@@ -72,7 +72,7 @@ También: [openart.ai/mcp/cursor](https://openart.ai/mcp/cursor/) → **Connect 
 
 Website for **Ojos de Gato**, a Madrid non-profit caring for street-cat colonies. **mikeli** is the house brand, not the association name.
 
-Public copy is **Madrid street Spanish (cheli)**. CER/TNR facts and product names stay plain.
+Public copy is serious, neutral Spanish. CER/TNR facts and product names stay plain.
 
 The page explains **TNR** (Trap, Neuter, Return) and the straight ear-tip cut as the mark that a cat is already sterilised: in these colonies, left ear for females, right ear for males. Bites or tears do not count.
 

@@ -187,13 +187,20 @@ a { color: inherit; }
   cursor: pointer;
   color: var(--muted);
 }
+.nav-toggle {
+  flex-shrink: 0;
+  width: 44px;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
 .burger {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  width: 1.05rem;
-  height: 0.72rem;
-  margin-right: 0.45rem;
+  width: 1.15rem;
+  height: 0.78rem;
+  margin: 0;
 }
 .burger span,
 .burger::before,
@@ -243,21 +250,11 @@ a { color: inherit; }
 }
 .nav-user,
 .bar-user {
-  gap: 0.2rem;
-  flex-direction: column;
   color: var(--olive);
 }
 .nav-user-name,
 .user-label {
-  font-size: 0.62rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  max-width: 4.8rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  line-height: 1;
-  color: var(--ink);
+  display: none;
 }
 .nav-shop[aria-current="page"],
 .nav-icon[aria-current="page"],
@@ -666,8 +663,6 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 
 @media (max-width: 799px) {
   .datos { justify-content: flex-end; }
-  .nav-user-name,
-  .user-label { display: none; }
 }
 
 @media (min-width: 800px) {
@@ -675,16 +670,6 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .vias { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .catalog { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
-  .nav-user,
-  .bar-user {
-    flex-direction: row;
-    gap: 0.35rem;
-  }
-  .nav-user-name,
-  .user-label {
-    max-width: 7rem;
-    font-size: 0.72rem;
-  }
 }
 
 .bar nav a[aria-current="page"] { color: var(--ink); }
