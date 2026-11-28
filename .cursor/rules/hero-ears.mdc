@@ -5,6 +5,10 @@ alwaysApply: true
 
 # Foto de portada
 
+No cambies el archivo, el recorte ni el tamaño de la foto de portada salvo que lo pidan en ese mensaje. `assets/gato-cara.jpg` se queda como está.
+
+No menciones a quien fabrica las casas. mikeli es solo la marca. Ningún nombre propio.
+
 `index.html` usa `assets/gato-cara.jpg`. Se ve el gato al entrar: las dos orejas enteras, los ojos, el hocico y la barbilla, con un poco de pared por encima de las puntas y un poco de suelo por debajo del pecho.
 
 El original sin recortar es `assets/gato-entero.jpg`. No lo pongas en la portada: el muro de arriba llena la primera pantalla y el gato queda fuera.

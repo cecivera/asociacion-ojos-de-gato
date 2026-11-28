@@ -54,7 +54,7 @@
       name: "200 casitas para calles y parques",
       price: 20000,
       image: "assets/casitas.jpg",
-      funds: "Doscientas casas mikeli, con vuestro logo, para calles y parques. Las hacemos con Carlos; el lote se paga con tarjeta en euros.",
+      funds: "Doscientas casas mikeli, con vuestro logo, para calles y parques. El lote se paga con tarjeta en euros.",
       cta: "Pedir lote de 200"
     },
     {
