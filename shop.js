@@ -432,9 +432,24 @@
     if (teaming) teaming.href = TEAMING;
   }
 
+  function wireNav() {
+    var bar = document.querySelector("header.bar");
+    var btn = document.querySelector(".nav-toggle");
+    if (!bar || !btn) return;
+    btn.addEventListener("click", function () {
+      var open = bar.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    });
+  }
+
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", onReady);
+    document.addEventListener("DOMContentLoaded", function () {
+      wireNav();
+      onReady();
+    });
   } else {
+    wireNav();
     onReady();
   }
 })();

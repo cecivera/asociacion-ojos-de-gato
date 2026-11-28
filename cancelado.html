@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pago cancelado — Asociación Ojos de Gato</title>
 <meta name="description" content="Has cancelado el pago. La cesta de Ojos de Gato sigue en la tienda.">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=6">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -20,9 +20,13 @@
   </a>
   <div class="datos">
     <p class="place">Madrid</p>
-    <nav aria-label="Secciones">
-      <a href="index.html">Inicio</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">Menú</button>
+    <nav id="menu" aria-label="Secciones">
+      <a href="senal.html">La señal</a>
+      <a href="colonias.html">Colonias</a>
       <a href="tienda.html">Tienda</a>
+      <a href="empresas.html">Para empresas</a>
+      <a href="donar.html">Echar un cable</a>
     </nav>
   </div>
 </header>
@@ -36,7 +40,7 @@
   </div>
 </main>
 <footer>
-  <p>Asociación Ojos de Gato · Madrid · 2026 · <a href="index.html#contacto">contacto</a></p>
+  <p>Asociación Ojos de Gato · Madrid · 2026 · <a href="donar.html#contacto">contacto</a></p>
 </footer>
 </body>
 </html>

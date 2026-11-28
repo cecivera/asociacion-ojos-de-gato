@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para empresas — Asociación Ojos de Gato</title>
+<meta name="description" content="Lotes de casitas mikelli para calles y parques, con el logo de la empresa. Patrocinio desde unos 1.000 €.">
+<link rel="stylesheet" href="styles.css?v=6">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="bar">
+  <a class="wordmark" href="index.html">
+    <img class="mark" src="assets/mark.svg" width="40" height="40" alt="">
+    <span class="lockup">
+      <span class="org">Asociación</span>
+      <span class="name">Ojos de Gato</span>
+    </span>
+  </a>
+  <div class="datos">
+    <p class="place">Madrid</p>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">Menú</button>
+    <nav id="menu" aria-label="Secciones">
+      <a href="senal.html">La señal</a>
+      <a href="colonias.html">Colonias</a>
+      <a href="tienda.html">Tienda <span class="cart-count" data-cart-count hidden></span></a>
+      <a href="empresas.html" aria-current="page">Para empresas</a>
+      <a href="donar.html">Echar un cable</a>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+  <section class="empresas" aria-labelledby="empresas-title">
+    <p class="kicker">Para empresas</p>
+    <h1 id="empresas-title">Casitas pa la calle y el parque, con vuestro logo.</h1>
+    <p>Una empresa, un ayuntamiento o un barrio puede pillar un lote. Carlos las arma y el logo de quien pone la pasta va en cada casita. Se colocan en aceras y parques. El parné entra en pienso, traslados y vet. El pago, con tarjeta en euros.</p>
+    <figure class="folleto folleto-wide">
+      <img src="assets/casitas.jpg" width="1200" height="900" alt="Dos casitas de madera pa gatos de colonia, tejado oliva y placa TU LOGO en la fachada.">
+    </figure>
+    <div class="catalog pack-catalog">
+      <article class="casa pack" id="lote-casitas-100">
+        <figure class="casa-photo"><img src="assets/casitas.jpg" width="480" height="360" alt=""></figure>
+        <p class="casa-status">Para empresas</p>
+        <h2>100 casitas para calles y parques</h2>
+        <p class="casa-story">Cien kelis con vuestro logo. Pa aceras, solares y el borde de un parque.</p>
+        <p class="casa-price">10.000 €</p>
+        <button class="btn btn-solid" type="button" data-pay-one="casitas-100" data-pay-label="Pillar 100 casitas" data-pay-label-demo="Pillar 100 casitas (demo, no se cobra)">Pillar 100 casitas</button>
+      </article>
+      <article class="casa pack" id="lote-casitas-200">
+        <figure class="casa-photo"><img src="assets/casitas.jpg" width="480" height="360" alt=""></figure>
+        <p class="casa-status">Para empresas</p>
+        <h2>200 casitas para calles y parques</h2>
+        <p class="casa-story">Doscientas casas. El logo se lee al pasar. Carlos confirma el plazo del lote.</p>
+        <p class="casa-price">20.000 €</p>
+        <button class="btn btn-solid" type="button" data-pay-one="casitas-200" data-pay-label="Pillar 200 casitas" data-pay-label-demo="Pillar 200 casitas (demo, no se cobra)">Pillar 200 casitas</button>
+      </article>
+      <article class="casa pack" id="lote-casitas-500">
+        <figure class="casa-photo"><img src="assets/casitas.jpg" width="480" height="360" alt=""></figure>
+        <p class="casa-status">Para empresas</p>
+        <h2>500 casitas para calles y parques</h2>
+        <p class="casa-story">Quinientas casas pa un barrio o un parque entero. Cada una lleva el logo de quien compra.</p>
+        <p class="casa-price">50.000 €</p>
+        <button class="btn btn-solid" type="button" data-pay-one="casitas-500" data-pay-label="Pillar 500 casitas" data-pay-label-demo="Pillar 500 casitas (demo, no se cobra)">Pillar 500 casitas</button>
+      </article>
+    </div>
+    <p class="pack-shop-note">Los mismos lotes están en la <a href="tienda.html#casitas-100">tienda</a>.</p>
+    <article class="sponsor-card" id="sponsor-form">
+      <figure class="casa-photo sponsor-photo">
+        <img src="assets/casitas.jpg" width="480" height="360" alt="Casita con placa pa el logo de la empresa.">
+      </figure>
+      <p class="sponsor-logo-wrap">Logo de la empresa</p>
+      <p><strong>Una sola casita</strong> · 1.000 € · el logo sale en la madera y abajo, en el pie. El importe aún no está cerrado.</p>
+      <p class="cart-demo" data-pay-demo hidden>Esto es demo: no hay clave de Stripe, no se cobra na.</p>
+      <p class="cart-error" data-pay-error hidden></p>
+      <div class="hero-actions">
+        <button class="btn btn-solid" type="button" data-pay-one="casita-patrocinio" data-pay-label="Apadrinar casita (1.000 €)" data-pay-label-demo="Apadrinar casita (demo, 1.000 €)">Apadrinar casita (1.000 €)</button>
+        <a class="btn btn-line" href="mailto:ceciliapvera@gmail.com?subject=Sponsor%20Ojos%20de%20Gato">¿Quieres ser sponsor?</a>
+      </div>
+    </article>
+  </section>
+</main>
+<footer class="site-footer">
+  <p class="footer-brand">Asociación Ojos de Gato · Madrid · 2026</p>
+  <p>Redes: Instagram y Facebook, pronto.</p>
+  <p><a href="donar.html#contacto">Contacto</a> · <a href="tienda.html">Tienda</a></p>
+</footer>
+<script src="shop.js"></script>
+</body>
+</html>
