@@ -787,7 +787,8 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 }
 .nota-propia p {
   margin: 0;
-  max-width: 38rem;
+  max-width: none;
+  width: 100%;
   font-weight: 600;
 }
 .nota-propia .btn {
