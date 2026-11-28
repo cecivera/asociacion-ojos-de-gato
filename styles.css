@@ -620,7 +620,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 }
 .consulta-form .btn { justify-self: start; }
 
-.socio { text-align: left; }
+.socio { text-align: left; width: min(54rem, 100%); }
 .socio p { margin: 0 0 1.25rem; max-width: 38rem; }
 
 .socio .hero-actions {
@@ -628,18 +628,22 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: flex-start;
-  align-items: flex-start;
+  align-items: center;
   align-content: flex-start;
   gap: 0.6rem;
-  margin: 0 0 0.6rem;
+  margin: 0;
   margin-left: 0;
   margin-right: auto;
 }
 .socio .hero-actions .btn {
+  display: inline-flex;
   justify-content: flex-start;
-  align-self: flex-start;
+  align-self: center;
   text-align: left;
   width: auto;
+  max-width: none;
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
 
 .donar p { margin: 0 0 1.25rem; max-width: 38rem; }
