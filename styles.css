@@ -41,7 +41,12 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: auto; background: #ffffff; }
+html {
+  scroll-behavior: auto;
+  background: #ffffff;
+  overflow-x: clip;
+  scroll-padding-top: 4.75rem;
+}
 body {
   margin: 0;
   background: var(--paper);
@@ -49,7 +54,6 @@ body {
   font-family: var(--sans);
   font-size: clamp(1rem, 0.95rem + 0.3vw, 1.0625rem);
   line-height: 1.55;
-  overflow-x: hidden;
 }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
@@ -61,7 +65,7 @@ a { color: inherit; }
   background: var(--ink);
   color: var(--paper);
   padding: 0.4rem 0.7rem;
-  z-index: 2;
+  z-index: 30;
 }
 .skip:focus { top: 0.6rem; }
 
@@ -71,7 +75,9 @@ a { color: inherit; }
   background: #ffffff;
 }
 .bar {
-  flex: 0 0 auto;
+  position: sticky;
+  top: 0;
+  z-index: 20;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
