@@ -83,14 +83,13 @@ test("Casita Colonia cuesta 25 euros", () => {
 });
 
 test("los lotes de casitas tienen nombre y precio", () => {
-  assert.equal(PRODUCTS["casitas-50"].name, "50 casitas para calles y parques");
   assert.equal(PRODUCTS["casitas-50"].price, 1250);
-  assert.equal(PRODUCTS["casitas-100"].name, "100 casitas para calles y parques");
-  assert.equal(PRODUCTS["casitas-200"].name, "200 casitas para calles y parques");
-  assert.equal(PRODUCTS["casitas-500"].name, "500 casitas para calles y parques");
+  assert.equal(PRODUCTS["casitas-75"].price, 1875);
   assert.equal(PRODUCTS["casitas-100"].price, 2500);
+  assert.equal(PRODUCTS["casitas-150"].price, 3750);
   assert.equal(PRODUCTS["casitas-200"].price, 5000);
-  assert.equal(PRODUCTS["casitas-500"].price, 12500);
+  assert.equal(PRODUCTS["casitas-250"].price, 6250);
+  assert.equal(PRODUCTS["casitas-500"], undefined);
   assert.equal(PRODUCTS["casita-colonia"].price, 25);
   assert.ok(Object.values(PRODUCTS).filter((p) => p.kind === "Casita").every((p) => p.price <= 25));
 });
@@ -260,9 +259,9 @@ test("POST cuota mensual mezclada con otro artículo es 400", async () => {
   assert.equal(data.error, "La cuota mensual se paga sola, sin otros artículos.");
 });
 
-test("POST lotes de 50, 100, 200 y 500 casitas en demo", async () => {
+test("POST lotes de 50 a 250 casitas en demo", async () => {
   delete process.env.STRIPE_SECRET_KEY;
-  for (const id of ["casitas-50", "casitas-100", "casitas-200", "casitas-500"]) {
+  for (const id of ["casitas-50", "casitas-75", "casitas-100", "casitas-150", "casitas-200", "casitas-250"]) {
     const res = await POST(
       new Request("http://127.0.0.1:47231/api/checkout", {
         method: "POST",

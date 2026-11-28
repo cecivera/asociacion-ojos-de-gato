@@ -2187,15 +2187,29 @@ form[data-otra-cantidad],
   display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  align-self: stretch !important;
-  width: 100% !important;
-  height: auto !important;
-  min-height: 2.75rem !important;
-  max-height: none !important;
-  margin: 0 !important;
-  padding: 0.7rem 1rem !important;
-  line-height: 1.25 !important;
-  text-align: center !important;
-  white-space: normal !important;
   box-sizing: border-box !important;
+}
+.tienda-cat .casa.product .btn.btn-sm,
+.pack-catalog .casa.pack .btn.btn-sm {
+  align-self: flex-start !important;
+  width: auto !important;
+  height: 2rem !important;
+  min-height: 2rem !important;
+  max-height: 2rem !important;
+  margin: 0.35rem 0 0 !important;
+  padding: 0 0.75rem !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  white-space: nowrap !important;
+}
+.tienda-cat .casa.product .casa-status,
+.pack-catalog .casa.pack .casa-status {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-size: 0.92rem !important;
+}
+.tienda-cat .qty-pick,
+.pack-catalog .qty-pick {
+  margin: 0 0 0.85rem;
 }

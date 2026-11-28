@@ -18,9 +18,19 @@ export const PRODUCTS = {
     price: 1250,
     kind: "Para empresas"
   },
+  "casitas-75": {
+    name: "75 casitas para calles y parques",
+    price: 1875,
+    kind: "Para empresas"
+  },
   "casitas-100": {
     name: "100 casitas para calles y parques",
     price: 2500,
+    kind: "Para empresas"
+  },
+  "casitas-150": {
+    name: "150 casitas para calles y parques",
+    price: 3750,
     kind: "Para empresas"
   },
   "casitas-200": {
@@ -28,9 +38,9 @@ export const PRODUCTS = {
     price: 5000,
     kind: "Para empresas"
   },
-  "casitas-500": {
-    name: "500 casitas para calles y parques",
-    price: 12500,
+  "casitas-250": {
+    name: "250 casitas para calles y parques",
+    price: 6250,
     kind: "Para empresas"
   },
   "camiseta-ojos": { name: "Camiseta Ojos de Gato", price: 18, kind: "Ropa" },

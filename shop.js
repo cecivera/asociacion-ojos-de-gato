@@ -66,10 +66,12 @@
       funds: "El logo de quien compra va en cada casa mikeli. Se colocan en aceras, solares y parques. El importe se destina a las colonias.",
       cta: "Pedir lote",
       lots: [
-        { id: "casitas-50", label: "50", price: 1250 },
-        { id: "casitas-100", label: "100", price: 2500 },
-        { id: "casitas-200", label: "200", price: 5000 },
-        { id: "casitas-500", label: "500", price: 12500 }
+        { id: "casitas-50", label: "50", price: 1250, name: "50 casitas para calles y parques" },
+        { id: "casitas-75", label: "75", price: 1875, name: "75 casitas para calles y parques" },
+        { id: "casitas-100", label: "100", price: 2500, name: "100 casitas para calles y parques" },
+        { id: "casitas-150", label: "150", price: 3750, name: "150 casitas para calles y parques" },
+        { id: "casitas-200", label: "200", price: 5000, name: "200 casitas para calles y parques" },
+        { id: "casitas-250", label: "250", price: 6250, name: "250 casitas para calles y parques" }
       ]
     },
     {
