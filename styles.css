@@ -1038,16 +1038,16 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 .sponsor-list a.sponsor-mikeli:hover,
 .sponsor-list a.sponsor-mikeli:focus,
 .sponsor-list a.sponsor-mikeli:focus-visible,
-.sponsor-list a.sponsor-mikeli[aria-current="page"] {
-  border-style: none;
-  border-width: 0;
-  border-color: transparent;
-  outline-style: none;
-  outline-width: 0;
-  outline-color: transparent;
-  outline-offset: 0;
+.sponsor-list a.sponsor-mikeli[aria-current="page"],
+.sponsor-list a[href="sponsor-mikeli.html"],
+.sponsor-list a[href="sponsor-mikeli.html"]:hover,
+.sponsor-list a[href="sponsor-mikeli.html"]:focus,
+.sponsor-list a[href="sponsor-mikeli.html"]:focus-visible,
+.sponsor-list a[href="sponsor-mikeli.html"][aria-current="page"] {
+  border: 0 !important;
+  outline: none;
   box-shadow: none;
-  background-color: #fff;
+  background: #fff;
 }
 .sponsor-list a.sponsor-mikeli svg,
 .sponsor-list a.sponsor-mikeli svg rect,
@@ -1833,4 +1833,21 @@ form[data-otra-cantidad] {
 }
 .compras > .hero-actions > form#donacion[data-otra-cantidad] {
   align-self: flex-end !important;
+}
+
+/* casas mikeli: fondo blanco y sin raya. Gana a la lista y al foco. El resto de sponsors no cambia. */
+.sponsor-list a.sponsor-mikeli,
+.sponsor-list a.sponsor-mikeli:hover,
+.sponsor-list a.sponsor-mikeli:focus,
+.sponsor-list a.sponsor-mikeli:focus-visible,
+.sponsor-list a.sponsor-mikeli[aria-current="page"],
+.sponsor-list a[href="sponsor-mikeli.html"],
+.sponsor-list a[href="sponsor-mikeli.html"]:hover,
+.sponsor-list a[href="sponsor-mikeli.html"]:focus,
+.sponsor-list a[href="sponsor-mikeli.html"]:focus-visible,
+.sponsor-list a[href="sponsor-mikeli.html"][aria-current="page"] {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: #fff !important;
 }
