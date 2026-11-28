@@ -31,6 +31,38 @@
       cta: "Comprar tests, antibióticos y vacunas"
     },
     {
+      id: "socio-5",
+      kicker: "Socio",
+      name: "Socio, 5 € al mes",
+      price: 5,
+      funds: "Cuota mensual. Entra en el pienso y el veterinario de las cinco colonias.",
+      cta: "Hacerme socio"
+    },
+    {
+      id: "socio-10",
+      kicker: "Socio",
+      name: "Socio, 10 € al mes",
+      price: 10,
+      funds: "Cuota mensual. Entra en el pienso y el veterinario de las cinco colonias.",
+      cta: "Hacerme socio"
+    },
+    {
+      id: "socio-30",
+      kicker: "Socio",
+      name: "Socio, 30 € al mes",
+      price: 30,
+      funds: "Cuota mensual. Entra en el pienso y el veterinario de las cinco colonias.",
+      cta: "Hacerme socio"
+    },
+    {
+      id: "socio-50",
+      kicker: "Socio",
+      name: "Socio, 50 € al mes",
+      price: 50,
+      funds: "Cuota mensual. Entra en el pienso y el veterinario de las cinco colonias.",
+      cta: "Hacerme socio"
+    },
+    {
       id: "casita-oreja",
       kicker: "mikeli",
       name: "Casita Oreja",

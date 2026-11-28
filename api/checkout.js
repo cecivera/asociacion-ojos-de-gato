@@ -152,6 +152,13 @@ export async function POST(request) {
   const parsed = parseItems(await readJson(request));
   if (parsed.error) return json({ error: parsed.error }, 400);
 
+  const hasSocio = parsed.items.some((item) => item.id.startsWith("socio-"));
+  const hasOther = parsed.items.some((item) => !item.id.startsWith("socio-"));
+  if (hasSocio && hasOther) {
+    return json({ error: "La cuota mensual se paga sola, sin otros artículos." }, 400);
+  }
+  const mode = hasSocio ? "subscription" : "payment";
+
   const origin = originFrom(request);
   if (isDemo()) {
     return json({
@@ -161,14 +168,16 @@ export async function POST(request) {
   }
 
   const params = new URLSearchParams();
-  params.set("mode", "payment");
+  params.set("mode", mode);
   params.set("locale", "es");
-  params.set("submit_type", "pay");
+  if (mode === "payment") params.set("submit_type", "pay");
   params.set("billing_address_collection", "auto");
   params.set("success_url", origin + "/exito.html?session_id={CHECKOUT_SESSION_ID}");
   params.set("cancel_url", origin + "/cancelado.html");
   params.append("payment_method_types[0]", "card");
-  params.append("shipping_address_collection[allowed_countries][0]", "ES");
+  if (mode === "payment") {
+    params.append("shipping_address_collection[allowed_countries][0]", "ES");
+  }
   params.set("metadata[origen]", "tienda-ojos-de-gato");
 
   parsed.items.forEach((item, i) => {
@@ -180,6 +189,9 @@ export async function POST(request) {
       `line_items[${i}][price_data][product_data][description]`,
       item.product.kind + " · Asociación Ojos de Gato"
     );
+    if (item.id.startsWith("socio-")) {
+      params.set(`line_items[${i}][price_data][recurring][interval]`, "month");
+    }
   });
 
   const stripeRes = await fetch("https://api.stripe.com/v1/checkout/sessions", {

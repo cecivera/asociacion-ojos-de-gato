@@ -179,6 +179,76 @@ test("POST donación de 0 o 5000 €, o sin importe, se rechaza", async () => {
   assert.equal(missing.status, 400);
 });
 
+test("las cuotas de socio son 5, 10, 30 y 50 euros", () => {
+  assert.equal(PRODUCTS["socio-5"].price, 5);
+  assert.equal(PRODUCTS["socio-10"].price, 10);
+  assert.equal(PRODUCTS["socio-30"].price, 30);
+  assert.equal(PRODUCTS["socio-50"].price, 50);
+  assert.equal(PRODUCTS["socio-20"], undefined);
+});
+
+test("POST cuota de socio de 30 € en demo redirige a éxito", async () => {
+  delete process.env.STRIPE_SECRET_KEY;
+  const res = await POST(
+    new Request("http://127.0.0.1:47231/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ items: [{ id: "socio-30", quantity: 1 }] })
+    })
+  );
+  const data = await res.json();
+  assert.equal(res.status, 200);
+  assert.equal(data.demo, true);
+  assert.match(data.url, /exito\.html\?demo=1/);
+});
+
+test("socio-30 cuesta 30 euros", () => {
+  assert.equal(PRODUCTS["socio-5"].name, "Socio, 5 € al mes");
+  assert.equal(PRODUCTS["socio-5"].price, 5);
+  assert.equal(PRODUCTS["socio-5"].kind, "Socio");
+  assert.equal(PRODUCTS["socio-10"].name, "Socio, 10 € al mes");
+  assert.equal(PRODUCTS["socio-10"].price, 10);
+  assert.equal(PRODUCTS["socio-30"].name, "Socio, 30 € al mes");
+  assert.equal(PRODUCTS["socio-30"].price, 30);
+  assert.equal(PRODUCTS["socio-30"].kind, "Socio");
+  assert.equal(PRODUCTS["socio-50"].name, "Socio, 50 € al mes");
+  assert.equal(PRODUCTS["socio-50"].price, 50);
+});
+
+test("POST socio-10 en demo redirige a éxito", async () => {
+  delete process.env.STRIPE_SECRET_KEY;
+  const res = await POST(
+    new Request("http://127.0.0.1:47231/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ items: [{ id: "socio-10", quantity: 1 }] })
+    })
+  );
+  const data = await res.json();
+  assert.equal(res.status, 200);
+  assert.equal(data.demo, true);
+  assert.match(data.url, /exito\.html\?demo=1/);
+});
+
+test("POST cuota mensual mezclada con otro artículo es 400", async () => {
+  delete process.env.STRIPE_SECRET_KEY;
+  const res = await POST(
+    new Request("http://127.0.0.1:47231/api/checkout", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        items: [
+          { id: "socio-30", quantity: 1 },
+          { id: "pienso", quantity: 1 }
+        ]
+      })
+    })
+  );
+  const data = await res.json();
+  assert.equal(res.status, 400);
+  assert.equal(data.error, "La cuota mensual se paga sola, sin otros artículos.");
+});
+
 test("POST lotes de 100, 200 y 500 casitas en demo", async () => {
   delete process.env.STRIPE_SECRET_KEY;
   for (const id of ["casitas-100", "casitas-200", "casitas-500"]) {

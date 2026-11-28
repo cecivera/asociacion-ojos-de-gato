@@ -599,6 +599,25 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .socio { text-align: left; }
 .socio p { margin: 0 0 1.25rem; max-width: 38rem; }
 
+.socio .hero-actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 0.6rem;
+  margin: 0 0 0.6rem;
+  margin-left: 0;
+  margin-right: auto;
+}
+.socio .hero-actions .btn {
+  justify-content: flex-start;
+  align-self: flex-start;
+  text-align: left;
+  width: auto;
+}
+
 .donar p { margin: 0 0 1.25rem; max-width: 38rem; }
 .donar h3 {
   margin: 0 0 0.5rem;
@@ -761,11 +780,12 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: flex-start;
-  align-items: flex-start;
+  align-items: flex-end;
   align-content: flex-start;
+  gap: 0.6rem;
   width: 100%;
   max-width: 100%;
-  margin-bottom: 1.25rem;
+  margin-bottom: 0;
   margin-right: auto;
   margin-left: 0;
 }
@@ -781,7 +801,6 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   margin-left: 0;
 }
 .compras p { text-align: left; }
-.compras .consulta-form,
 .tienda-intro .consulta-form {
   width: min(22rem, 100%);
   margin-top: 0;
@@ -793,8 +812,42 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   align-items: flex-start;
   text-align: left;
 }
-.compras .consulta-form input,
 .tienda-intro .consulta-form input { width: 8.5rem; }
+.compras .hero-actions > .consulta-form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 0.5rem 0.6rem;
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+}
+.compras .hero-actions > .consulta-form label {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.45rem 0.6rem;
+  width: auto;
+  margin: 0;
+  text-align: left;
+}
+.compras .hero-actions > .consulta-form input {
+  width: 5.5rem;
+  max-width: 100%;
+  flex: 0 0 auto;
+}
+.compras .hero-actions > .btn,
+.compras .hero-actions > .consulta-form .btn {
+  margin-left: 0;
+  margin-right: 0;
+  align-self: flex-end;
+  width: auto;
+}
 .compras p { margin: 0; }
 .atajos {
   width: min(var(--measure), 100%);
@@ -1192,8 +1245,37 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   margin-left: 0;
 }
 .compras .hero-actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
   justify-content: flex-start;
-  align-items: flex-start;
+  align-items: flex-end;
+  align-content: flex-start;
+  gap: 0.6rem;
   margin-right: auto;
   margin-left: 0;
+}
+.compras .hero-actions > .consulta-form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 0.5rem 0.6rem;
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+}
+.compras .hero-actions > .consulta-form label {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.45rem 0.6rem;
+}
+.compras .hero-actions > .btn,
+.compras .hero-actions > .consulta-form .btn {
+  margin-right: 0;
+  align-self: flex-end;
 }
