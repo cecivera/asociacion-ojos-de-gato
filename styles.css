@@ -1963,8 +1963,24 @@ form[data-otra-cantidad],
   text-underline-offset: 0.18em;
   cursor: pointer;
 }
-.donar {
-  width: min(54rem, 100%);
+.hero-copy,
+.senal,
+.cuenta,
+.colonias,
+.casas,
+.empresas,
+.donar,
+.contacto,
+.socio,
+.compras,
+.nota-propia,
+.cifras,
+.atajos,
+.tienda-intro,
+.catalogo-wrap,
+.tienda-layout {
+  width: min(var(--measure), 100%);
+  max-width: var(--measure);
   margin-left: auto;
   margin-right: auto;
   text-align: left;
@@ -1972,11 +1988,30 @@ form[data-otra-cantidad],
 .donar h1,
 .donar h2,
 .donar .beat,
-.donar .beat > p,
-.donar .hero-actions {
+.donar .hero-actions,
+.contacto h2,
+.socio h2 {
   text-align: left;
   margin-left: 0;
   margin-right: auto;
+}
+.donar .beat > p,
+.contacto > p,
+.socio > p,
+.empresas > p,
+.casas > p,
+.colonias > p:not(.madrid-salud),
+.tienda-intro .entradilla,
+.tienda-intro > p,
+.hero-copy .entradilla,
+.nota-propia p,
+.pack-shop-note,
+.sponsor-contact > p {
+  max-width: none;
+  width: 100%;
+  margin-left: 0;
+  margin-right: auto;
+  text-align: left;
 }
 .cuenta [data-cuenta-forms],
 .cuenta .cuenta-modes {
