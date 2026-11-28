@@ -12,7 +12,15 @@
       name: "Saco de pienso 15 kg",
       price: 28,
       funds: "Cubre aproximadamente una semana de comida en una colonia de Valdezarza, Canillas o el Parque Juan Carlos I.",
-      cta: "Añadir saco"
+      cta: "Comprar saco de pienso"
+    },
+    {
+      id: "veterinario",
+      kicker: "Veterinario",
+      name: "Cura veterinaria",
+      price: 55,
+      funds: "Una consulta, vacuna o cura para un gato de las cinco colonias. Los 3.000 € al mes también cubren esto.",
+      cta: "Comprar cura veterinaria"
     },
     {
       id: "transporte",
@@ -20,7 +28,7 @@
       name: "Pack de transporte",
       price: 40,
       funds: "Gasolina, jaula y el viaje de ida y vuelta al veterinario. Sin esto, un gato herido no sale de la colonia.",
-      cta: "Añadir pack"
+      cta: "Comprar traslado"
     },
     {
       id: "casita-oreja",
@@ -28,7 +36,7 @@
       name: "Casita Oreja",
       price: 25,
       funds: "Una plaza, dos puertas, techo a un agua.",
-      cta: "Pedir casita"
+      cta: "Comprar casita"
     },
     {
       id: "casita-colonia",
@@ -37,7 +45,7 @@
       price: 120,
       image: "assets/casita-colonia.svg",
       funds: "Dos estancias, para dormir y para el comedero. Confirmamos el plazo; el pago va con tarjeta en euros.",
-      cta: "Pedir casita"
+      cta: "Comprar casita"
     },
     {
       id: "casitas-100",
@@ -65,14 +73,6 @@
       image: "assets/casitas.jpg",
       funds: "Quinientas casas para un barrio o un parque entero. El logo de quien compra va en cada casa. Cubre pienso, traslados y veterinario.",
       cta: "Pedir lote de 500"
-    },
-    {
-      id: "veterinario",
-      kicker: "Veterinario",
-      name: "Cura veterinaria",
-      price: 55,
-      funds: "Una consulta, vacuna o cura para un gato de las cinco colonias. Los 3.000 € al mes también cubren esto.",
-      cta: "Añadir cura"
     },
     {
       id: "casita-invierno",

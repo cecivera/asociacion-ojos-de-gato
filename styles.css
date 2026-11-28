@@ -730,6 +730,40 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   max-width: 38rem;
   font-weight: 600;
 }
+.compras {
+  width: min(var(--measure), 100%);
+  margin: 0 auto;
+  padding: 2.25rem var(--pad) 0;
+}
+.compras h2 { margin-bottom: 1rem; }
+.compras ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.35rem;
+}
+.compras a {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+  text-decoration: none;
+}
+.compras strong {
+  font-size: 1.15rem;
+  letter-spacing: -0.03em;
+}
+.compras span {
+  color: var(--olive);
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: -0.04em;
+}
+.compras a:hover strong { color: var(--olive); }
+@media (min-width: 800px) {
+  .compras ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 .atajos {
   width: min(var(--measure), 100%);
   margin: 0 auto;
