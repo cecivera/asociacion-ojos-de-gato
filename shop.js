@@ -393,6 +393,15 @@
     if (signed) signed.hidden = !verified;
   }
 
+  function isDemoSession(data) {
+    if (!data) return false;
+    var name = String(data.name || "").trim().toLowerCase();
+    var email = String(data.email || "").trim().toLowerCase();
+    if (name === "prueba gmail" || name === "prueba google" || name === "prueba facebook" || name === "prueba apple") return true;
+    if (email.endsWith("@example.com")) return true;
+    return false;
+  }
+
   function readSession() {
     try {
       var raw = localStorage.getItem("odg-session-v1");
@@ -400,6 +409,10 @@
       var data = JSON.parse(raw);
       if (!data || typeof data.name !== "string" || !data.name.trim()) return null;
       if (typeof data.email !== "string" || !data.email.trim()) return null;
+      if (isDemoSession(data)) {
+        localStorage.removeItem("odg-session-v1");
+        return null;
+      }
       return data;
     } catch (e) {
       return null;

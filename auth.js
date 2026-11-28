@@ -6,12 +6,25 @@
     apple: { name: "Prueba Apple", email: "prueba.apple@example.com" }
   };
 
+  function isDemo(data) {
+    if (!data) return false;
+    var name = String(data.name || "").trim().toLowerCase();
+    var email = String(data.email || "").trim().toLowerCase();
+    if (name === "prueba gmail" || name === "prueba google" || name === "prueba facebook" || name === "prueba apple") return true;
+    if (email.endsWith("@example.com")) return true;
+    return false;
+  }
+
   function readSession() {
     try {
       var raw = localStorage.getItem(SESSION_KEY);
       if (!raw) return null;
       var data = JSON.parse(raw);
       if (!data || typeof data.name !== "string" || !String(data.name).trim()) return null;
+      if (isDemo(data)) {
+        localStorage.removeItem(SESSION_KEY);
+        return null;
+      }
       return data;
     } catch (e) {
       return null;
@@ -35,6 +48,12 @@
   }
 
   function writeSession(session) {
+    if (isDemo(session)) {
+      localStorage.removeItem(SESSION_KEY);
+      paintGreeting();
+      document.dispatchEvent(new Event("odg-session"));
+      return;
+    }
     localStorage.setItem(SESSION_KEY, JSON.stringify({
       name: session.name,
       email: session.email
