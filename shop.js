@@ -135,7 +135,7 @@
     { id: "veterinario", title: "Veterinario" },
     { id: "casitas", title: "Casitas" },
     { id: "ropa", title: "Ropa" },
-    { id: "socio", title: "Socio" }
+    { id: "socio", title: "Socios (Patreon)" }
   ];
 
   function money(n) {
