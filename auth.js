@@ -193,6 +193,20 @@
         clearSession();
       });
     }
+
+    var google = document.querySelector("[data-auth-google]");
+    if (google) {
+      google.addEventListener("click", function () {
+        var email = "prueba@gmail.com";
+        var name = "Prueba Google";
+        var accounts = readAccounts();
+        if (!accounts.some(function (row) { return row.email === email; })) {
+          accounts.push({ email: email, name: name, google: true });
+          localStorage.setItem(ACCOUNTS_KEY, JSON.stringify(accounts));
+        }
+        writeSession({ name: name, email: email });
+      });
+    }
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", onReady);

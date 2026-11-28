@@ -1050,6 +1050,7 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
 .cuenta .consulta-form { max-width: 28rem; }
 .cuenta .consulta-form + h2 { margin-top: 2.25rem; }
 .cuenta [data-cuenta-in] .btn { margin-top: 0.25rem; }
+.cuenta [data-auth-google] { margin-bottom: 0.75rem; }
 .empresas > p { margin: 0 0 0.5rem; max-width: 38rem; }
 .pack-catalog { margin-top: 1.5rem; }
 .pack .btn { align-self: flex-start; }

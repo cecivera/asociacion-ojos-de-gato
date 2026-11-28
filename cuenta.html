@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cuenta — Asociación Ojos de Gato</title>
 <meta name="description" content="Tu cuenta en Asociación Ojos de Gato. Inicia sesión o regístrate.">
-<link rel="stylesheet" href="styles.css?v=40">
+<link rel="stylesheet" href="styles.css?v=41">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -43,7 +43,6 @@
     </div>
     <div data-cuenta-forms>
       <p class="entradilla">Inicia sesión o regístrate.</p>
-      <p class="form-note" data-auth-local>Por ahora la cuenta se guarda en este navegador.</p>
       <h2 id="entrar">Inicia sesión</h2>
       <form class="consulta-form" data-auth="login">
         <label>Correo
@@ -56,6 +55,8 @@
         <button class="btn btn-solid" type="submit">Inicia sesión</button>
       </form>
       <h2 id="registro">Regístrate</h2>
+      <button class="btn btn-line" type="button" data-auth-google>Regístrate con Google</button>
+      <p class="form-note">Prueba. No abre la cuenta real de Google.</p>
       <form class="consulta-form" data-auth="register">
         <label>Nombre
           <input type="text" name="nombre" autocomplete="name" required maxlength="80">
@@ -97,6 +98,6 @@
 </footer>
 <script src="auth-config.js?v=1"></script>
 <script src="shop.js?v=22"></script>
-<script src="auth.js?v=1"></script>
+<script src="auth.js?v=2"></script>
 </body>
 </html>
