@@ -185,11 +185,15 @@
     });
   }
 
-  function addItem(id) {
+  function addItem(id, qty) {
     var product = byId[id];
     if (!product || product.soldOut || product.openAmount || !product.price) return;
+    var n = parseInt(qty, 10);
+    if (!n || n < 1) n = 1;
+    if (n > 20) n = 20;
     var cart = readCart();
-    cart[id] = (cart[id] || 0) + 1;
+    var next = (cart[id] || 0) + n;
+    cart[id] = next > 20 ? 20 : next;
     writeCart(cart);
   }
 
@@ -210,8 +214,15 @@
   }
 
   function productImage(p) {
-    if (!p.image) return "";
+    if (!p.image) return '<figure class="casa-photo casa-photo-vacia" aria-hidden="true"></figure>';
     return '<figure class="casa-photo"><img src="' + p.image + '" width="480" height="360" alt=""></figure>';
+  }
+
+  function qtySelect() {
+    var html = '<label class="qty-pick"><span class="visually-hidden">Cantidad</span><select data-qty>';
+    var i;
+    for (i = 1; i <= 10; i++) html += '<option value="' + i + '">Cantidad: ' + i + "</option>";
+    return html + "</select></label>";
   }
 
   function renderCounts() {
@@ -230,32 +241,35 @@
   function cardHtml(p) {
     if (p.lots) {
       var options = p.lots.map(function (lot, i) {
-        return '<option value="' + lot.id + '"' + (i === 0 ? " selected" : "") + ">" + lot.label + "</option>";
+        return '<option value="' + lot.id + '"' + (i === 0 ? " selected" : "") + ">Cantidad: " + lot.label + "</option>";
       }).join("");
       return (
         '<article class="casa product" id="' + p.id + '">' +
         productImage(p) +
+        '<div class="casa-body">' +
         '<p class="casa-status">' + p.kicker + "</p>" +
         "<h3>" + p.name + "</h3>" +
         '<p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p>" +
         '<p class="casa-story">' + p.funds + "</p>" +
-        '<label class="lote-cantidad">Cantidad<select data-lote>' + options + "</select></label>" +
-        '<button class="btn btn-solid" type="button" data-add-lote>' + p.cta + "</button>" +
-        "</article>"
+        '<label class="qty-pick"><span class="visually-hidden">Cantidad</span><select data-lote>' + options + "</select></label>" +
+        '<button class="btn btn-solid" type="button" data-add-lote>Comprar</button>' +
+        "</div></article>"
       );
     }
     var sold = p.soldOut
       ? '<p class="casa-sold-note">Ya no hay</p><button class="btn btn-line" type="button" disabled>Ya no hay</button>'
-      : '<button class="btn btn-solid" type="button" data-add="' + p.id + '">' + p.cta + "</button>";
+      : '<button class="btn btn-solid" type="button" data-add="' + p.id + '">Comprar</button>';
     return (
       '<article class="casa product' + (p.soldOut ? " is-sold" : "") + '" id="' + p.id + '">' +
       productImage(p) +
+      '<div class="casa-body">' +
       '<p class="casa-status">' + (p.soldOut ? "Ya no hay" : p.kicker) + "</p>" +
       "<h3>" + p.name + "</h3>" +
       '<p class="casa-price">' + money(p.price) + "</p>" +
       '<p class="casa-story">' + p.funds + "</p>" +
+      (p.soldOut ? "" : qtySelect()) +
       sold +
-      "</article>"
+      "</div></article>"
     );
   }
 
@@ -501,7 +515,8 @@
       var add = event.target.closest("[data-add]");
       if (add) {
         var original = add.textContent;
-        addItem(add.getAttribute("data-add"));
+        var qtyPick = add.closest("article") && add.closest("article").querySelector("select[data-qty]");
+        addItem(add.getAttribute("data-add"), qtyPick ? qtyPick.value : 1);
         add.textContent = "Ya está";
         window.setTimeout(function () {
           if (add.isConnected) add.textContent = original;
