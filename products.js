@@ -7,13 +7,17 @@ export const PRODUCTS = {
     kind: "Colaboración",
     openAmount: true
   },
-  "casita-oreja": { name: "Casita Oreja", price: 25, kind: "Casita" },
   "casita-colonia": { name: "Casita Colonia", price: 25, kind: "Casita" },
   veterinario: { name: "Cura veterinaria", price: 55, kind: "Veterinario" },
   "socio-5": { name: "Socio, 5 € al mes", price: 5, kind: "Socio" },
   "socio-10": { name: "Socio, 10 € al mes", price: 10, kind: "Socio" },
   "socio-30": { name: "Socio, 30 € al mes", price: 30, kind: "Socio" },
   "socio-50": { name: "Socio, 50 € al mes", price: 50, kind: "Socio" },
+  "casitas-50": {
+    name: "50 casitas para calles y parques",
+    price: 1250,
+    kind: "Para empresas"
+  },
   "casitas-100": {
     name: "100 casitas para calles y parques",
     price: 2500,

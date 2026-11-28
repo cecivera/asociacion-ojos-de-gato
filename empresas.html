@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Para empresas — Asociación Ojos de Gato</title>
 <meta name="description" content="Lotes de casitas mikeli para calles y parques, con el logo de la empresa.">
-<link rel="stylesheet" href="styles.css?v=boton-ficha-370">
+<link rel="stylesheet" href="styles.css?v=lote-50-420">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -42,32 +42,24 @@
       <img src="assets/casitas.jpg" width="1200" height="900" alt="Dos casitas de madera para gatos de colonia, tejado oliva y placa TU LOGO en la fachada.">
     </figure>
     <div class="catalog pack-catalog">
-      <article class="casa pack" id="lote-casitas-100">
+      <article class="casa pack" id="casitas-lote">
         <figure class="casa-photo"><img src="assets/casitas.jpg" width="480" height="360" alt=""></figure>
         <p class="casa-status">Para empresas</p>
-        <h2>100 casitas para calles y parques</h2>
-        <p class="casa-story">Cien casas mikeli con vuestro logo. Para aceras, solares y el borde de un parque.</p>
-        <p class="casa-price">2.500 €</p>
-        <button class="btn btn-solid" type="button" data-pay-one="casitas-100" data-pay-label="Pedir 100 casitas" data-pay-label-demo="Pedir 100 casitas (demo, no se cobra)">Pedir 100 casitas</button>
-      </article>
-      <article class="casa pack" id="lote-casitas-200">
-        <figure class="casa-photo"><img src="assets/casitas.jpg" width="480" height="360" alt=""></figure>
-        <p class="casa-status">Para empresas</p>
-        <h2>200 casitas para calles y parques</h2>
-        <p class="casa-story">Doscientas casas. El logo se lee al pasar. Confirmamos el plazo del lote.</p>
-        <p class="casa-price">5.000 €</p>
-        <button class="btn btn-solid" type="button" data-pay-one="casitas-200" data-pay-label="Pedir 200 casitas" data-pay-label-demo="Pedir 200 casitas (demo, no se cobra)">Pedir 200 casitas</button>
-      </article>
-      <article class="casa pack" id="lote-casitas-500">
-        <figure class="casa-photo"><img src="assets/casitas.jpg" width="480" height="360" alt=""></figure>
-        <p class="casa-status">Para empresas</p>
-        <h2>500 casitas para calles y parques</h2>
-        <p class="casa-story">Quinientas casas para un barrio o un parque entero. Cada una lleva el logo de quien compra.</p>
-        <p class="casa-price">12.500 €</p>
-        <button class="btn btn-solid" type="button" data-pay-one="casitas-500" data-pay-label="Pedir 500 casitas" data-pay-label-demo="Pedir 500 casitas (demo, no se cobra)">Pedir 500 casitas</button>
+        <h2>Casitas para calles y parques</h2>
+        <p class="casa-story">El logo de quien compra va en cada casa mikeli. Se colocan en aceras, solares y parques.</p>
+        <p class="casa-price" data-lote-precio>1.250 €</p>
+        <label class="lote-cantidad">Cantidad
+          <select data-lote>
+            <option value="casitas-50" selected>50</option>
+            <option value="casitas-100">100</option>
+            <option value="casitas-200">200</option>
+            <option value="casitas-500">500</option>
+          </select>
+        </label>
+        <button class="btn btn-solid" type="button" data-pay-one="casitas-50">Pedir lote</button>
       </article>
     </div>
-    <p class="pack-shop-note">Los mismos lotes están en la <a href="tienda.html#casitas-100">tienda</a>.</p>
+    <p class="pack-shop-note">El mismo lote está en la <a href="tienda.html#casitas-lote">tienda</a>.</p>
     <section class="sponsor-contact" id="sponsor-form" aria-labelledby="sponsor-form-title">
       <h2 id="sponsor-form-title">¿Quieres ser sponsor?</h2>
       <p>Dejad cómo contactaros. Os escribimos con propuestas: el logo en las casitas, pienso, veterinario u otra forma de apoyar las colonias.</p>
@@ -119,6 +111,6 @@
     <p class="footer-copy">Asociación Ojos de Gato, 2026. Todos los derechos reservados.</p>
   </div>
 </footer>
-<script src="shop.js?v=23"></script>
+<script src="shop.js?v=lote-50-420"></script>
 </body>
 </html>

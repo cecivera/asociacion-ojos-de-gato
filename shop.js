@@ -70,15 +70,6 @@
       cta: "Hacerme socio"
     },
     {
-      id: "casita-oreja",
-      group: "casitas",
-      kicker: "mikeli",
-      name: "Casita Oreja",
-      price: 25,
-      funds: "Una plaza, dos puertas, techo a un agua.",
-      cta: "Comprar casita"
-    },
-    {
       id: "casita-colonia",
       group: "casitas",
       kicker: "mikeli",
@@ -89,34 +80,19 @@
       cta: "Comprar casita"
     },
     {
-      id: "casitas-100",
+      id: "casitas-lote",
       group: "casitas",
       kicker: "Para empresas",
-      name: "100 casitas para calles y parques",
-      price: 2500,
+      name: "Casitas para calles y parques",
       image: "assets/casitas.jpg",
-      funds: "Cien casas mikeli para aceras, solares y parques. El logo de quien compra va en cada una. El importe se destina a las colonias.",
-      cta: "Pedir lote de 100"
-    },
-    {
-      id: "casitas-200",
-      group: "casitas",
-      kicker: "Para empresas",
-      name: "200 casitas para calles y parques",
-      price: 5000,
-      image: "assets/casitas.jpg",
-      funds: "Doscientas casas mikeli, con vuestro logo, para calles y parques. El lote se paga con tarjeta en euros.",
-      cta: "Pedir lote de 200"
-    },
-    {
-      id: "casitas-500",
-      group: "casitas",
-      kicker: "Para empresas",
-      name: "500 casitas para calles y parques",
-      price: 12500,
-      image: "assets/casitas.jpg",
-      funds: "Quinientas casas para un barrio o un parque entero. El logo de quien compra va en cada casa. Cubre pienso, traslados y veterinario.",
-      cta: "Pedir lote de 500"
+      funds: "El logo de quien compra va en cada casa mikeli. Se colocan en aceras, solares y parques. El importe se destina a las colonias.",
+      cta: "Pedir lote",
+      lots: [
+        { id: "casitas-50", label: "50", price: 1250 },
+        { id: "casitas-100", label: "100", price: 2500 },
+        { id: "casitas-200", label: "200", price: 5000 },
+        { id: "casitas-500", label: "500", price: 12500 }
+      ]
     }
   ];
 
@@ -128,7 +104,24 @@
       openAmount: true
     }
   };
-  PRODUCTS.forEach(function (p) { byId[p.id] = p; });
+  var lotById = {};
+  PRODUCTS.forEach(function (p) {
+    if (p.lots) {
+      p.lots.forEach(function (lot) {
+        var item = {
+          id: lot.id,
+          name: lot.label + " casitas para calles y parques",
+          price: lot.price,
+          kicker: "Para empresas",
+          funds: p.funds
+        };
+        byId[lot.id] = item;
+        lotById[lot.id] = lot;
+      });
+      return;
+    }
+    byId[p.id] = p;
+  });
 
   var CATALOG_GROUPS = [
     { id: "comida", title: "Comida" },
@@ -235,6 +228,22 @@
   }
 
   function cardHtml(p) {
+    if (p.lots) {
+      var options = p.lots.map(function (lot, i) {
+        return '<option value="' + lot.id + '"' + (i === 0 ? " selected" : "") + ">" + lot.label + "</option>";
+      }).join("");
+      return (
+        '<article class="casa product" id="' + p.id + '">' +
+        productImage(p) +
+        '<p class="casa-status">' + p.kicker + "</p>" +
+        "<h3>" + p.name + "</h3>" +
+        '<p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p>" +
+        '<p class="casa-story">' + p.funds + "</p>" +
+        '<label class="lote-cantidad">Cantidad<select data-lote>' + options + "</select></label>" +
+        '<button class="btn btn-solid" type="button" data-add-lote>' + p.cta + "</button>" +
+        "</article>"
+      );
+    }
     var sold = p.soldOut
       ? '<p class="casa-sold-note">Ya no hay</p><button class="btn btn-line" type="button" disabled>Ya no hay</button>'
       : '<button class="btn btn-solid" type="button" data-add="' + p.id + '">' + p.cta + "</button>";
@@ -462,7 +471,33 @@
     loadMe();
     document.addEventListener("odg-session", loadMe);
 
+    document.addEventListener("change", function (event) {
+      var select = event.target.closest("select[data-lote]");
+      if (!select) return;
+      var lot = lotById[select.value];
+      var card = select.closest("article");
+      if (!lot || !card) return;
+      var price = card.querySelector("[data-lote-precio]");
+      if (price) price.textContent = money(lot.price);
+      var pay = card.querySelector("[data-pay-one]");
+      if (pay) pay.setAttribute("data-pay-one", lot.id);
+    });
+
     document.addEventListener("click", function (event) {
+      var loteAdd = event.target.closest("[data-add-lote]");
+      if (loteAdd) {
+        var loteCard = loteAdd.closest("article");
+        var loteSelect = loteCard && loteCard.querySelector("select[data-lote]");
+        var loteId = loteSelect && loteSelect.value;
+        if (!loteId || !lotById[loteId]) return;
+        var loteLabel = loteAdd.textContent;
+        addItem(loteId);
+        loteAdd.textContent = "Ya está";
+        window.setTimeout(function () {
+          if (loteAdd.isConnected) loteAdd.textContent = loteLabel;
+        }, 1400);
+        return;
+      }
       var add = event.target.closest("[data-add]");
       if (add) {
         var original = add.textContent;
