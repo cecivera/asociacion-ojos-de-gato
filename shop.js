@@ -42,6 +42,33 @@
       cta: "Pedir casita"
     },
     {
+      id: "casitas-100",
+      kicker: "Para empresas",
+      name: "100 casitas para calles y parques",
+      price: 10000,
+      image: "assets/casita-colonia.svg",
+      funds: "Cien casitas de Carlos para aceras, solares y parques. El logo de quien compra va en cada una. El dinero entra en las colonias.",
+      cta: "Añadir lote de 100"
+    },
+    {
+      id: "casitas-200",
+      kicker: "Para empresas",
+      name: "200 casitas para calles y parques",
+      price: 20000,
+      image: "assets/casita-colonia.svg",
+      funds: "Doscientas casitas, con vuestro logo, para calles y parques. Carlos las construye; el lote se paga con tarjeta en euros.",
+      cta: "Añadir lote de 200"
+    },
+    {
+      id: "casitas-500",
+      kicker: "Para empresas",
+      name: "500 casitas para calles y parques",
+      price: 50000,
+      image: "assets/casita-colonia.svg",
+      funds: "Quinientas casitas para un barrio o un parque entero. El logo del comprador va en cada casa. El dinero cubre pienso, traslados y veterinario.",
+      cta: "Añadir lote de 500"
+    },
+    {
       id: "veterinario",
       kicker: "Veterinario",
       name: "Cura veterinaria",
@@ -106,7 +133,7 @@
       var out = {};
       Object.keys(raw).forEach(function (id) {
         var n = parseInt(raw[id], 10);
-        if (byId[id] && !byId[id].soldOut && n > 0) out[id] = n;
+        if (byId[id] && !byId[id].soldOut && byId[id].price && n > 0) out[id] = n;
       });
       return out;
     } catch (e) {
@@ -137,7 +164,7 @@
 
   function addItem(id) {
     var product = byId[id];
-    if (!product || product.soldOut) return;
+    if (!product || product.soldOut || !product.price) return;
     var cart = readCart();
     cart[id] = (cart[id] || 0) + 1;
     writeCart(cart);
@@ -146,7 +173,7 @@
   function setQty(id, qty) {
     var cart = readCart();
     var n = parseInt(qty, 10);
-    if (!byId[id] || byId[id].soldOut) return;
+    if (!byId[id] || byId[id].soldOut || !byId[id].price) return;
     if (!n || n < 1) delete cart[id];
     else cart[id] = n;
     writeCart(cart);
@@ -160,7 +187,7 @@
 
   function productImage(p) {
     if (!p.image) return "";
-    var src = hasCasitasJpg && p.id.indexOf("casita") === 0 ? "assets/casitas.jpg" : p.image;
+    var src = hasCasitasJpg && p.id.indexOf("casita") !== -1 ? "assets/casitas.jpg" : p.image;
     return '<figure class="casa-photo"><img src="' + src + '" width="480" height="360" alt=""></figure>';
   }
 
@@ -267,12 +294,13 @@
   }
 
   function paintPayMode() {
-    document.querySelectorAll("[data-cart-pay], [data-pay-one]").forEach(function (btn) {
-      if (btn.hasAttribute("data-pay-one")) {
-        btn.textContent = demoMode ? "Patrocinar casita (demo, 1.000 €)" : "Patrocinar casita (1.000 €)";
-      } else {
-        btn.textContent = demoMode ? "Pagar (demo, no se cobra)" : "Pagar con tarjeta";
-      }
+    document.querySelectorAll("[data-cart-pay]").forEach(function (btn) {
+      btn.textContent = demoMode ? "Pagar (demo, no se cobra)" : "Pagar con tarjeta";
+    });
+    document.querySelectorAll("[data-pay-one]").forEach(function (btn) {
+      var live = btn.getAttribute("data-pay-label");
+      var demo = btn.getAttribute("data-pay-label-demo");
+      if (live) btn.textContent = demoMode && demo ? demo : live;
     });
     document.querySelectorAll("[data-pay-demo]").forEach(function (el) {
       el.hidden = !demoMode;

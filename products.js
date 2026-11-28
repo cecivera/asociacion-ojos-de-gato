@@ -9,6 +9,21 @@ export const PRODUCTS = {
   "camiseta-ojos": { name: "Camiseta Ojos de Gato", price: 22, kind: "Camiseta" },
   "sudadera-colonia": { name: "Sudadera Colonia", price: 42, kind: "Sudadera" },
   "sudadera-madrid": { name: "Sudadera Madrid", price: 42, kind: "Sudadera" },
+  "casitas-100": {
+    name: "100 casitas para calles y parques",
+    price: 10000,
+    kind: "Para empresas"
+  },
+  "casitas-200": {
+    name: "200 casitas para calles y parques",
+    price: 20000,
+    kind: "Para empresas"
+  },
+  "casitas-500": {
+    name: "500 casitas para calles y parques",
+    price: 50000,
+    kind: "Para empresas"
+  },
   "casita-patrocinio": {
     name: "Patrocinio de casita (empresa)",
     price: 1000,
