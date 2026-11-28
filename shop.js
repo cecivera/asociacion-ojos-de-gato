@@ -53,7 +53,7 @@
       kicker: "mikeli",
       name: "Casita Colonia",
       price: 25,
-      image: "assets/casita-gato-negra.jpg?v=casita-foto-530",
+      image: "assets/casita-gato-negra.jpg?v=casita-foto-531",
       funds: "Dos estancias, para dormir y para el comedero. Confirmamos el plazo; el pago va con tarjeta en euros.",
       cta: "Comprar casita"
     },
@@ -62,7 +62,7 @@
       group: "casitas",
       kicker: "Para empresas",
       name: "Casitas para calles y parques",
-      image: "assets/casita-gato-negra.jpg?v=casita-foto-530",
+      image: "assets/casita-gato-negra.jpg?v=casita-foto-531",
       funds: "El logo de quien compra va en cada casa mikeli. Se colocan en aceras, solares y parques. El importe se destina a las colonias.",
       cta: "Pedir lote",
       lots: [
