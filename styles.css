@@ -44,7 +44,6 @@
 html {
   scroll-behavior: auto;
   background: #ffffff;
-  overflow-x: clip;
   scroll-padding-top: 4.75rem;
 }
 body {
@@ -70,8 +69,6 @@ a { color: inherit; }
 .skip:focus { top: 0.6rem; }
 
 .opening {
-  display: flex;
-  flex-direction: column;
   background: #ffffff;
 }
 .bar {
@@ -159,15 +156,15 @@ a { color: inherit; }
 .hero-photo {
   margin: 0;
   overflow: hidden;
-  background: #5c3a32;
-  line-height: 0;
+  background: #ffffff;
 }
 .hero-photo img {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: center center;
+  object-position: center 28%;
 }
 
 .hero-copy,
