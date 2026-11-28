@@ -7,7 +7,7 @@ export const PRODUCTS = {
     kind: "Colaboración",
     openAmount: true
   },
-  "casita-oreja": { name: "Casita Oreja", price: 25, kind: "Casita" },
+  "casita-oreja": { name: "Casita", price: 25, kind: "Casita" },
   "casita-colonia": { name: "Casita Colonia", price: 25, kind: "Casita" },
   veterinario: { name: "Cura veterinaria", price: 55, kind: "Veterinario" },
   "socio-5": { name: "Socio, 5 € al mes", price: 5, kind: "Socio" },

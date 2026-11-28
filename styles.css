@@ -414,8 +414,8 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .notes span { color: var(--olive); font-weight: 600; font-size: 0.85rem; }
 .notes p, .steps p { margin: 0; }
 
-.colonias > p,
 .casas > p { margin: 0 0 0.5rem; max-width: 38rem; }
+.colonias > p { margin: 0 0 0.5rem; max-width: none; width: 100%; }
 .steps {
   display: grid;
   grid-template-columns: 1fr;
@@ -1942,15 +1942,41 @@ form[data-otra-cantidad],
   width: 100%;
   margin: 0 0 0.75rem;
 }
+.cuenta .cuenta-saludo {
+  margin: 0 0 1.75rem;
+  max-width: none;
+}
 .cuenta [data-logout] {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 2.75rem;
-  min-height: 2.75rem;
-  margin: 0;
-  padding: 0 1rem;
-  line-height: 1;
+  display: inline;
+  height: auto;
+  min-height: 0;
+  margin: 0 0 0 0.35rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  font: inherit;
+  font-weight: 600;
+  line-height: inherit;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+.donar {
+  width: min(54rem, 100%);
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+.donar h1,
+.donar h2,
+.donar .beat,
+.donar .beat > p,
+.donar .hero-actions {
+  text-align: left;
+  margin-left: 0;
+  margin-right: auto;
 }
 .cuenta [data-cuenta-forms],
 .cuenta .cuenta-modes {
