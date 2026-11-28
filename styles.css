@@ -1161,8 +1161,8 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
 }
 .cesta-panel {
   margin-top: 1.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
+  padding-top: 0;
+  border: 0;
 }
 .cesta-vacia { color: var(--muted); margin: 0 0 1rem; }
 .cesta-lista { list-style: none; margin: 0; padding: 0; }
@@ -1171,7 +1171,7 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   grid-template-columns: 1fr auto;
   gap: 0.35rem 0.8rem;
   padding: 0.85rem 0;
-  border-top: 1px solid var(--line);
+  border: 0;
 }
 .cesta-info { display: flex; flex-direction: column; gap: 0.15rem; }
 .cesta-info span { color: var(--muted); font-size: 0.9rem; }
@@ -1240,8 +1240,8 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
     position: sticky;
     top: 5.75rem;
     margin-top: 0;
-    padding: 1.25rem 0 0;
-    border-top: 2px solid var(--ink);
+    padding: 0;
+    border: 0;
   }
   .catalogo.catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -2230,4 +2230,19 @@ form[data-otra-cantidad],
 }
 .tienda-cat .casa.product .casa-body {
   padding: 0.5rem 1.5rem 0 !important;
+}
+.cesta-panel,
+.cesta-panel h2,
+.cesta-lista,
+.cesta-linea,
+.cesta-total-line,
+.cesta-panel .consulta,
+.cesta-panel .pedido {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+.cesta-panel .consulta {
+  margin-top: 1.25rem;
+  padding-top: 0;
 }
