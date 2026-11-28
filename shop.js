@@ -65,7 +65,7 @@
     {
       id: "casita-oreja",
       kicker: "mikeli",
-      name: "Casita",
+      name: "Casita Oreja",
       price: 25,
       funds: "Una plaza, dos puertas, techo a un agua.",
       cta: "Comprar casita"

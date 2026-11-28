@@ -68,8 +68,8 @@ test("POST patrocinio de una casita a 25 € en demo", async () => {
   assert.equal(data.demo, true);
 });
 
-test("Casita cuesta 25 euros", () => {
-  assert.equal(PRODUCTS["casita-oreja"].name, "Casita");
+test("Casita Oreja cuesta 25 euros", () => {
+  assert.equal(PRODUCTS["casita-oreja"].name, "Casita Oreja");
   assert.equal(PRODUCTS["casita-oreja"].price, 25);
 });
 
