@@ -1386,19 +1386,23 @@ form[data-otra-cantidad] {
   margin: 0;
 }
 .compras .hero-actions > form[data-otra-cantidad] {
-  flex: 0 0 auto;
-  align-self: flex-end;
-  flex-wrap: nowrap;
-  align-items: flex-end !important;
+  flex: 1 0 100%;
+  align-self: flex-start;
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  align-items: center !important;
   justify-content: flex-start;
-  width: max-content !important;
-  max-width: none;
+  width: auto !important;
+  max-width: 100%;
   min-width: 0;
-  gap: 0.45rem;
+  gap: 0.5rem;
 }
 .compras .hero-actions > form[data-otra-cantidad] > label {
-  flex: 0 0 auto;
-  white-space: nowrap;
+  display: block;
+  flex: 1 0 100%;
+  flex-basis: 100%;
+  width: 100%;
+  white-space: normal;
   margin: 0;
 }
 .cantidad-linea {
@@ -1451,15 +1455,6 @@ form[data-otra-cantidad] label {
     align-self: flex-end;
     padding: 0.55rem 0.7rem;
     font-size: 0.84rem;
-  }
-  .compras .hero-actions .cantidad-linea input,
-  .compras .hero-actions > form[data-otra-cantidad] input {
-    width: 4.15rem !important;
-    min-width: 4.15rem;
-    max-width: 4.15rem !important;
-    flex-basis: 4.15rem;
-    padding-left: 0.4rem;
-    padding-right: 0.3rem;
   }
   .compras .hero-actions > form[data-otra-cantidad] > label {
     font-size: 0.84rem;
