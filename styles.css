@@ -855,13 +855,10 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   text-align: left;
 }
 .compras .hero-actions > .consulta-form label {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 0.45rem 0.6rem;
-  width: auto;
+  display: block;
+  flex: 1 0 100%;
+  flex-basis: 100%;
+  width: 100%;
   margin: 0;
   text-align: left;
 }
@@ -1352,12 +1349,10 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
   margin: 0;
 }
 .compras .hero-actions > .consulta-form label {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 0.45rem 0.6rem;
+  display: block;
+  flex: 1 0 100%;
+  flex-basis: 100%;
+  width: 100%;
 }
 .compras .hero-actions > .btn,
 .compras .hero-actions > .consulta-form .btn,
@@ -1375,7 +1370,7 @@ button.btn:disabled { cursor: not-allowed; opacity: 0.55; }
 .compras .consulta-form,
 .consulta-inline,
 form[data-otra-cantidad] {
-  display: inline-flex !important;
+  display: flex !important;
   flex-direction: row !important;
   flex-wrap: wrap;
   align-items: center !important;
@@ -1435,11 +1430,14 @@ form[data-otra-cantidad] .btn,
   margin: 0 !important;
   align-self: center;
 }
-form[data-otra-cantidad] label {
-  display: inline-flex;
-  width: auto;
+.compras .consulta-form > label,
+.consulta-inline > label,
+form[data-otra-cantidad] > label {
+  display: block;
+  flex: 1 0 100%;
+  flex-basis: 100%;
+  width: 100%;
   margin: 0;
-  flex: 0 1 auto;
 }
 @media (min-width: 1100px) {
   .compras .hero-actions {
