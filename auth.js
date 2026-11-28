@@ -198,7 +198,7 @@
     if (google) {
       google.addEventListener("click", function () {
         var email = "prueba@gmail.com";
-        var name = "Prueba Google";
+        var name = "Prueba Gmail";
         var accounts = readAccounts();
         if (!accounts.some(function (row) { return row.email === email; })) {
           accounts.push({ email: email, name: name, google: true });
