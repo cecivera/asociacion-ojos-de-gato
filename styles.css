@@ -296,7 +296,7 @@ body.nav-open::before {
 .bar-shop[aria-current="page"],
 .bar-user[aria-current="page"] { color: var(--ink); }
 
-/* Las dos orejas van enteras. Nunca height fijo, 100svh ni object-fit: cover. */
+/* Foto ya encuadrada: orejas y cara enteras, con un poco de aire arriba y abajo. */
 .hero-photo {
   margin: 0;
   width: 100%;

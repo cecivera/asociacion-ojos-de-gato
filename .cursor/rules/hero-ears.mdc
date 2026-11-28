@@ -1,18 +1,12 @@
 ---
-description: Nunca recortar las orejas del gato del hero
+description: La portada muestra al gato con aire arriba y abajo
 alwaysApply: true
 ---
 
-# Orejas del gato del hero
+# Foto de portada
 
-La foto de portada (`assets/gato-hero.jpg` en `index.html`) tiene que mostrar **la cara entera y las dos orejas enteras**: ojos, hocico, barbilla, la oreja puntiaguda y la de corte CER/TNR. Un poco de pared encima de las puntas, sin un muro enorme.
+`index.html` usa `assets/gato-cara.jpg`. Se ve el gato al entrar: las dos orejas enteras, los ojos, el hocico y la barbilla, con un poco de pared por encima de las puntas y un poco de suelo por debajo del pecho.
 
-Prohibido, en el hero o en cualquier recorte de esta foto:
+El original sin recortar es `assets/gato-entero.jpg`. No lo pongas en la portada: el muro de arriba llena la primera pantalla y el gato queda fuera.
 
-- `object-fit: cover`
-- `height: 100svh`, `100vh`, o cualquier altura fija / `max()` que fuerce recorte
-- `overflow: hidden` en `.hero-photo`, `.opening` o el `img`
-- recortar el JPG por arriba (orejas), por abajo (hocico/barbilla) o por los lados
-- forzar 16:9 si eso corta la cara
-
-El CSS del hero es siempre: `width: 100%; height: auto; object-fit: contain`. Parte de `assets/gato-oreja.jpg`. Si una captura enseña orejas o cara cortadas, es un bug: arréglalo antes que cualquier otra cosa.
+En el hero, el CSS sigue siendo `width: 100%`, `height: auto`, `object-fit: contain`. Nada de `object-fit: cover`, `100vh` ni `overflow: hidden` que vuelva a cortar orejas o cara.
