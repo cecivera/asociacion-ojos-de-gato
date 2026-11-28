@@ -34,7 +34,7 @@ test("POST artículo desconocido es 400", async () => {
   assert.equal(res.status, 400);
 });
 
-test("POST camisetas y casitas en demo redirige a éxito", async () => {
+test("POST pienso y casita en demo redirige a éxito", async () => {
   delete process.env.STRIPE_SECRET_KEY;
   const res = await POST(
     new Request("http://127.0.0.1:47231/api/checkout", {
@@ -42,8 +42,7 @@ test("POST camisetas y casitas en demo redirige a éxito", async () => {
       headers: { "content-type": "application/json" },
       body: JSON.stringify({
         items: [
-          { id: "camiseta-oreja", quantity: 2 },
-          { id: "sudadera-colonia", quantity: 1 },
+          { id: "pienso", quantity: 2 },
           { id: "casita-oreja", quantity: 1 }
         ]
       })

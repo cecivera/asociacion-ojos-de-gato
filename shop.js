@@ -75,33 +75,6 @@
       cta: "Añadir cura"
     },
     {
-      id: "camiseta-oreja",
-      kicker: "Merch",
-      name: "Camiseta Oreja cortada",
-      price: 22,
-      image: "assets/camiseta-oreja.svg",
-      funds: "Algodón, tallas S a XL. El corte recto de la oreja, impreso al pecho. Lo que sobra del coste es pienso para la colonia.",
-      cta: "Añadir camiseta"
-    },
-    {
-      id: "camiseta-ojos",
-      kicker: "Merch",
-      name: "Camiseta Ojos de Gato",
-      price: 22,
-      image: "assets/camiseta-ojos.svg",
-      funds: "Algodón oscuro, tallas S a XL. Los dos ojos de la marca. Lo que sobra va a las colonias.",
-      cta: "Añadir camiseta"
-    },
-    {
-      id: "sudadera-colonia",
-      kicker: "Merch",
-      name: "Sudadera Colonia",
-      price: 42,
-      image: "assets/sudadera-colonia.svg",
-      funds: "Felpa con capucha, oliva. Cada sudadera paga varios días de pienso en una colonia.",
-      cta: "Añadir sudadera"
-    },
-    {
       id: "casita-invierno",
       kicker: "mikeli",
       name: "Casita Invierno",

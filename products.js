@@ -5,10 +5,6 @@ export const PRODUCTS = {
   "casita-oreja": { name: "Casita Oreja", price: 25, kind: "Casita" },
   "casita-colonia": { name: "Casita Colonia", price: 120, kind: "Casita" },
   veterinario: { name: "Cura veterinaria", price: 55, kind: "Veterinario" },
-  "camiseta-oreja": { name: "Camiseta Oreja cortada", price: 22, kind: "Camiseta" },
-  "camiseta-ojos": { name: "Camiseta Ojos de Gato", price: 22, kind: "Camiseta" },
-  "sudadera-colonia": { name: "Sudadera Colonia", price: 42, kind: "Sudadera" },
-  "sudadera-madrid": { name: "Sudadera Madrid", price: 42, kind: "Sudadera" },
   "casitas-100": {
     name: "100 casitas para calles y parques",
     price: 10000,
