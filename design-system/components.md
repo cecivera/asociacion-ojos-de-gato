@@ -19,6 +19,17 @@ En la cabecera de la web el lockup es HTML (no el SVG): `Asociación` en 0.6rem 
 
 Altura mínima 44px. En ≥560px se alinean en fila.
 
+## Pestañas
+
+Fila de botones (`.tabs`), alineada a la izquierda. No es otro botón: la pestaña activa es `.btn.btn-solid` y las demás son `.btn.btn-line`.
+
+En la cuenta hay dos niveles:
+
+1. **Iniciar sesión** | **Crear cuenta**
+2. Bajo la activa: **Google** | **Facebook** | **Apple**. Solo se ve un panel, con el logo del proveedor y el botón «Continuar con …».
+
+Debajo queda el correo: «o usa tu correo electrónico», correo, contraseña y enviar. Los botones de Google, Facebook y Apple son una prueba: no abren la cuenta del proveedor. Dejan una sesión local (Prueba Google, Prueba Facebook o Prueba Apple).
+
 ## Navegación
 
 Cabecera `.bar`: wordmark a la izquierda, `Madrid` + anclas (`El corte`, `Colonias`, `Donar`) a la derecha. Enlace skip al contenido.

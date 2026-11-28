@@ -203,21 +203,40 @@
       apple: { name: "Prueba Apple", email: "prueba@apple.com" }
     };
 
-    function showMode(mode) {
-      document.querySelectorAll("[data-auth-mode]").forEach(function (btn) {
-        var on = btn.getAttribute("data-auth-mode") === mode;
-        btn.classList.toggle("btn-solid", on);
-        btn.classList.toggle("btn-line", !on);
-        btn.setAttribute("aria-pressed", on ? "true" : "false");
-      });
-      document.querySelectorAll("[data-auth-panel]").forEach(function (panel) {
-        panel.hidden = panel.getAttribute("data-auth-panel") !== mode;
+    function selectTab(tab) {
+      var list = tab.closest("[role='tablist']");
+      if (!list) return;
+      list.querySelectorAll("[role='tab']").forEach(function (item) {
+        var on = item === tab;
+        item.classList.toggle("btn-solid", on);
+        item.classList.toggle("btn-line", !on);
+        item.setAttribute("aria-selected", on ? "true" : "false");
+        item.tabIndex = on ? 0 : -1;
+        var panelId = item.getAttribute("aria-controls");
+        var panel = panelId ? document.getElementById(panelId) : null;
+        if (panel) panel.hidden = !on;
       });
     }
 
-    document.querySelectorAll("[data-auth-mode]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        showMode(btn.getAttribute("data-auth-mode"));
+    document.querySelectorAll("[role='tablist']").forEach(function (list) {
+      list.addEventListener("click", function (event) {
+        var tab = event.target.closest("[role='tab']");
+        if (!tab || !list.contains(tab)) return;
+        selectTab(tab);
+      });
+      list.addEventListener("keydown", function (event) {
+        var tabs = Array.prototype.slice.call(list.querySelectorAll("[role='tab']"));
+        var index = tabs.indexOf(document.activeElement);
+        if (index < 0) return;
+        var next = index;
+        if (event.key === "ArrowRight") next = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        selectTab(tabs[next]);
+        tabs[next].focus();
       });
     });
 

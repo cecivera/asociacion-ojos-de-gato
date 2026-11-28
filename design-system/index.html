@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sistema de diseño — Ojos de Gato</title>
 <link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="../styles.css?v=44">
 <style>
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.5; }
 main { width: min(56rem, 100%); margin: 0 auto; padding: var(--pad); }
@@ -22,6 +23,11 @@ h2 { font-size: 1.25rem; margin: 2rem 0 0.8rem; }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0.7rem 1.05rem; text-decoration: none; font-weight: 600; border: 1px solid var(--ink); margin: 0 0.4rem 0.4rem 0; }
 .btn-solid { background: var(--ink); color: var(--paper); }
 .btn-line { background: var(--paper); color: var(--ink); }
+.tabs { display: flex; flex-wrap: wrap; justify-content: flex-start; align-items: center; gap: 0.5rem; margin: 0 0 1rem; }
+.tabs .btn { margin: 0; }
+.cuenta-provider { margin: 0 0 0.15rem; }
+.cuenta-provider .btn { gap: 0.65rem; }
+.cuenta-provider .btn svg { display: block; width: 1.25rem; height: 1.25rem; flex: none; }
 .mark { width: 4rem; height: 4rem; }
 </style>
 </head>
@@ -45,6 +51,28 @@ h2 { font-size: 1.25rem; margin: 2rem 0 0.8rem; }
   <h2>Botones</h2>
   <a class="btn btn-solid" href="#">Hazte Teaming</a>
   <a class="btn btn-line" href="#">Dona por PayPal</a>
+  <h2>Pestañas</h2>
+  <p>Fila de botones. La activa es <code>.btn.btn-solid</code>; el resto, <code>.btn.btn-line</code>.</p>
+  <div data-ds-tabs>
+    <div class="tabs" role="tablist" aria-label="Cuenta">
+      <button class="btn btn-solid" type="button" role="tab" aria-selected="true">Iniciar sesión</button>
+      <button class="btn btn-line" type="button" role="tab" aria-selected="false">Crear cuenta</button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Proveedor">
+      <button class="btn btn-solid" type="button" role="tab" id="ds-tab-google" aria-selected="true" aria-controls="ds-google">Google</button>
+      <button class="btn btn-line" type="button" role="tab" id="ds-tab-facebook" aria-selected="false" aria-controls="ds-facebook" tabindex="-1">Facebook</button>
+      <button class="btn btn-line" type="button" role="tab" id="ds-tab-apple" aria-selected="false" aria-controls="ds-apple" tabindex="-1">Apple</button>
+    </div>
+    <div class="cuenta-provider" id="ds-google" role="tabpanel" aria-labelledby="ds-tab-google">
+      <button class="btn btn-line" type="button"><svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg> Continuar con Google</button>
+    </div>
+    <div class="cuenta-provider" id="ds-facebook" role="tabpanel" aria-labelledby="ds-tab-facebook" hidden>
+      <button class="btn btn-line" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg> Continuar con Facebook</button>
+    </div>
+    <div class="cuenta-provider" id="ds-apple" role="tabpanel" aria-labelledby="ds-tab-apple" hidden>
+      <button class="btn btn-line" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#000" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg> Continuar con Apple</button>
+    </div>
+  </div>
   <h2>Iconos</h2>
   <div class="icons">
     <div class="icon"><img src="icons/cat.svg" alt=""><p>cat</p></div>
@@ -65,5 +93,26 @@ h2 { font-size: 1.25rem; margin: 2rem 0 0.8rem; }
     <div class="icon"><img src="icons/stethoscope.svg" alt=""><p>stethoscope</p></div>
   </div>
 </main>
+<script>
+document.querySelectorAll("[data-ds-tabs]").forEach(function (root) {
+  root.addEventListener("click", function (event) {
+    var tab = event.target.closest("[role=tab]");
+    if (!tab || !root.contains(tab)) return;
+    var list = tab.closest("[role=tablist]");
+    if (!list) return;
+    list.querySelectorAll("[role=tab]").forEach(function (item) {
+      var on = item === tab;
+      item.classList.toggle("btn-solid", on);
+      item.classList.toggle("btn-line", !on);
+      item.setAttribute("aria-selected", on ? "true" : "false");
+      item.tabIndex = on ? 0 : -1;
+      var id = item.getAttribute("aria-controls");
+      if (!id) return;
+      var panel = document.getElementById(id);
+      if (panel) panel.hidden = !on;
+    });
+  });
+});
+</script>
 </body>
 </html>

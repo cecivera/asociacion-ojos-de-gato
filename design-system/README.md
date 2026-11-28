@@ -49,4 +49,4 @@ Trazo oliva `#867f4a`, set Lucide recortado a lo que usa la asociación (colonia
 
 ## Componentes
 
-Ver `components.md`: botones sólido/línea, kickers, listas numeradas, cabecera.
+Ver `components.md`: botones sólido/línea, pestañas, kickers, listas numeradas, cabecera.
