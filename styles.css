@@ -2022,6 +2022,14 @@ form[data-otra-cantidad],
   display: flex;
   margin-top: 0;
 }
+.tienda-cat { margin: 2.5rem 0 0; text-align: left; }
+.tienda-cat:first-child { margin-top: 0.35rem; }
+.tienda-cat h3 {
+  margin: 0 0 0.9rem;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+}
+.tienda-cat .catalog { margin-top: 0; }
+.tienda-cat-vacia { margin: 0; color: var(--muted); }
 .catalog .btn,
 .casa .btn,
 .product .btn,

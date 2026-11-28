@@ -8,6 +8,7 @@
   var PRODUCTS = [
     {
       id: "pienso",
+      group: "comida",
       kicker: "Comida",
       name: "Saco de pienso 15 kg",
       price: 28,
@@ -16,6 +17,7 @@
     },
     {
       id: "veterinario",
+      group: "veterinario",
       kicker: "Veterinario",
       name: "Cura veterinaria",
       price: 55,
@@ -24,6 +26,7 @@
     },
     {
       id: "clinica",
+      group: "veterinario",
       kicker: "Veterinario",
       name: "Tests, antibióticos y vacunas",
       price: 70,
@@ -32,6 +35,7 @@
     },
     {
       id: "socio-5",
+      group: "socio",
       kicker: "Socio",
       name: "Socio, 5 € al mes",
       price: 5,
@@ -40,6 +44,7 @@
     },
     {
       id: "socio-10",
+      group: "socio",
       kicker: "Socio",
       name: "Socio, 10 € al mes",
       price: 10,
@@ -48,6 +53,7 @@
     },
     {
       id: "socio-30",
+      group: "socio",
       kicker: "Socio",
       name: "Socio, 30 € al mes",
       price: 30,
@@ -56,6 +62,7 @@
     },
     {
       id: "socio-50",
+      group: "socio",
       kicker: "Socio",
       name: "Socio, 50 € al mes",
       price: 50,
@@ -64,6 +71,7 @@
     },
     {
       id: "casita-oreja",
+      group: "casitas",
       kicker: "mikeli",
       name: "Casita Oreja",
       price: 25,
@@ -72,6 +80,7 @@
     },
     {
       id: "casita-colonia",
+      group: "casitas",
       kicker: "mikeli",
       name: "Casita Colonia",
       price: 25,
@@ -81,6 +90,7 @@
     },
     {
       id: "casitas-100",
+      group: "casitas",
       kicker: "Para empresas",
       name: "100 casitas para calles y parques",
       price: 2500,
@@ -90,6 +100,7 @@
     },
     {
       id: "casitas-200",
+      group: "casitas",
       kicker: "Para empresas",
       name: "200 casitas para calles y parques",
       price: 5000,
@@ -99,6 +110,7 @@
     },
     {
       id: "casitas-500",
+      group: "casitas",
       kicker: "Para empresas",
       name: "500 casitas para calles y parques",
       price: 12500,
@@ -117,6 +129,14 @@
     }
   };
   PRODUCTS.forEach(function (p) { byId[p.id] = p; });
+
+  var CATALOG_GROUPS = [
+    { id: "comida", title: "Comida" },
+    { id: "veterinario", title: "Veterinario" },
+    { id: "casitas", title: "Casitas" },
+    { id: "ropa", title: "Ropa" },
+    { id: "socio", title: "Socio" }
+  ];
 
   function money(n) {
     return new Intl.NumberFormat("es-ES", {
@@ -214,22 +234,36 @@
     });
   }
 
+  function cardHtml(p) {
+    var sold = p.soldOut
+      ? '<p class="casa-sold-note">Ya no hay</p><button class="btn btn-line" type="button" disabled>Ya no hay</button>'
+      : '<button class="btn btn-solid" type="button" data-add="' + p.id + '">' + p.cta + "</button>";
+    return (
+      '<article class="casa product' + (p.soldOut ? " is-sold" : "") + '" id="' + p.id + '">' +
+      productImage(p) +
+      '<p class="casa-status">' + (p.soldOut ? "Ya no hay" : p.kicker) + "</p>" +
+      "<h3>" + p.name + "</h3>" +
+      '<p class="casa-price">' + money(p.price) + "</p>" +
+      '<p class="casa-story">' + p.funds + "</p>" +
+      sold +
+      "</article>"
+    );
+  }
+
   function renderCatalog() {
     var root = document.getElementById("catalogo");
     if (!root) return;
-    root.innerHTML = PRODUCTS.map(function (p) {
-      var sold = p.soldOut
-        ? '<p class="casa-sold-note">Ya no hay</p><button class="btn btn-line" type="button" disabled>Ya no hay</button>'
-        : '<button class="btn btn-solid" type="button" data-add="' + p.id + '">' + p.cta + "</button>";
+    root.innerHTML = CATALOG_GROUPS.map(function (group) {
+      var items = PRODUCTS.filter(function (p) { return p.group === group.id; });
+      if (!items.length && group.id !== "ropa") return "";
+      var body = items.length
+        ? '<div class="catalog">' + items.map(cardHtml).join("") + "</div>"
+        : '<p class="tienda-cat-vacia">Todavía no hay ropa.</p>';
       return (
-        '<article class="casa product' + (p.soldOut ? " is-sold" : "") + '" id="' + p.id + '">' +
-        productImage(p) +
-        '<p class="casa-status">' + (p.soldOut ? "Ya no hay" : p.kicker) + "</p>" +
-        "<h3>" + p.name + "</h3>" +
-        '<p class="casa-price">' + money(p.price) + "</p>" +
-        '<p class="casa-story">' + p.funds + "</p>" +
-        sold +
-        "</article>"
+        '<section class="tienda-cat" id="cat-' + group.id + '" aria-labelledby="cat-' + group.id + '-title">' +
+        '<h3 id="cat-' + group.id + '-title">' + group.title + "</h3>" +
+        body +
+        "</section>"
       );
     }).join("");
   }
