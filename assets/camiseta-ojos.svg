@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="c-ojos-title">
+  <title id="c-ojos-title">Camiseta Ojos de Gato</title>
+  <rect width="480" height="360" fill="#efe8de"/>
+  <path fill="#2a2218" d="M156 92 L198 118 L198 292 L282 292 L282 118 L324 92 L348 128 L318 158 L318 308 L162 308 L162 158 L132 128 Z"/>
+  <path fill="#867f4a" d="M210 96 L240 78 L270 96 L270 118 L240 108 L210 118 Z"/>
+  <ellipse cx="226" cy="188" rx="14" ry="8" fill="#f5f1eb"/>
+  <ellipse cx="254" cy="188" rx="14" ry="8" fill="#f5f1eb"/>
+</svg>

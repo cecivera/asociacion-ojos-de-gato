@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asociación Ojos de Gato — La oreja cortada es una buena noticia</title>
-<meta name="description" content="Asociación Ojos de Gato. Cuidamos colonias de gatos callejeros en Madrid. El corte recto de una oreja significa que el gato ya está esterilizado: en nuestras colonias, izquierda en hembras y derecha en machos.">
+<meta name="description" content="Asociación Ojos de Gato. Cuidamos colonias de gatos callejeros en Madrid. El corte recto de una oreja significa que el gato ya está esterilizado: en nuestras colonias, izquierda en hembras y derecha en machos. Carlos construye casitas para las colonias.">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
@@ -24,6 +24,9 @@
     <nav aria-label="Secciones">
       <a href="#senal">La señal</a>
       <a href="#colonias">Colonias</a>
+      <a href="#casas">Casas</a>
+      <a href="tienda.html">Tienda <span class="cart-count" data-cart-count hidden></span></a>
+      <a href="#empresas">Para empresas</a>
       <a href="#donar">Ayudar</a>
     </nav>
   </div>
@@ -41,7 +44,7 @@
     <p class="lede">Un gato con la punta de una oreja en corte recto ya pasó por el veterinario. En nuestras colonias de Madrid, la hembra suele llevarlo a la izquierda y el macho a la derecha. El corte se hizo dormido, el mismo día de la esterilización, y el gato volvió a su colonia. Casi siempre se ve desde la acera; si el corte es pequeño, hay que acercarse. Así nadie lo captura otra vez para operarlo de nuevo.</p>
     <div class="hero-actions">
       <a class="btn btn-solid" href="https://www.teaming.net/asociacion-ojosdegato-" target="_blank" rel="noopener noreferrer">Hazte Teaming</a>
-      <a class="btn btn-line" href="#donar">Dona por PayPal</a>
+      <a class="btn btn-line" href="#casas">Casas con Carlos</a>
     </div>
   </section>
 
@@ -89,6 +92,92 @@
     </ol>
   </section>
 
+  <section class="casas" id="casas" aria-labelledby="casas-title">
+    <p class="kicker">Con Carlos</p>
+    <h2 id="casas-title">Casas hechas con Carlos.</h2>
+    <p>No vendemos pisos. Carlos construye casitas de madera para gatos de colonia — o para un patio que ya da de comer. El dinero de cada casa entra en la asociación: pienso, traslados y veterinario. Cuando termina una, la ponemos aquí. El pedido se hace en la <a href="tienda.html">tienda</a>; el pago se concierta por Bizum, transferencia o Teaming.</p>
+    <div class="catalog">
+      <article class="casa" id="casita-oreja">
+        <figure class="casa-photo">
+          <img src="assets/casita-oreja.svg" width="480" height="360" alt="">
+        </figure>
+        <p class="casa-status">Disponible</p>
+        <h3>Casita Oreja</h3>
+        <p class="casa-story">Una plaza, techo a un agua, entrada baja para que no entre el viento. La primera que Carlos armó con la medida de un gato del Parque Juan Carlos I.</p>
+        <p class="casa-meta">60 × 40 × 40 cm · pino, tejado de tela asfáltica, suelo elevado</p>
+        <p class="casa-price">85 €</p>
+        <a class="btn btn-line" href="tienda.html#casita-oreja">Pedir en la tienda</a>
+      </article>
+      <article class="casa" id="casita-colonia">
+        <figure class="casa-photo">
+          <img src="assets/casita-colonia.svg" width="480" height="360" alt="">
+        </figure>
+        <p class="casa-status">Disponible</p>
+        <h3>Casita Colonia</h3>
+        <p class="casa-story">Dos estancias: una para dormir, otra para el plato. Cabe en el rincón de un solar o junto al bebedero de un patio de vecinos.</p>
+        <p class="casa-meta">90 × 50 × 45 cm · OSB, aislamiento de corcho, gatera</p>
+        <p class="casa-price">120 €</p>
+        <a class="btn btn-line" href="tienda.html#casita-colonia">Pedir en la tienda</a>
+      </article>
+      <article class="casa is-sold" id="casita-invierno">
+        <figure class="casa-photo">
+          <img src="assets/casita-invierno.svg" width="480" height="360" alt="">
+        </figure>
+        <p class="casa-status">Entregada</p>
+        <h3>Casita Invierno</h3>
+        <p class="casa-story">Doble pared y techo grueso para las noches de Valdezarza. Esta ya está en una colonia; la dejamos aquí para que se vea cómo queda.</p>
+        <p class="casa-meta">70 × 45 × 50 cm · palet, lana, plástico de invernadero</p>
+        <p class="casa-price">Entregada</p>
+        <p class="casa-sold-note">Esta ya no se consulta. Si quieres una igual, escríbenos y Carlos te dice plazo.</p>
+        <a class="btn btn-line" href="tienda.html#casita-invierno">Ver en la tienda</a>
+      </article>
+    </div>
+    <div class="catalog-empty" aria-live="polite">
+      <figure class="casa-photo">
+        <img src="assets/casita-vacia.svg" width="480" height="360" alt="">
+      </figure>
+      <p class="casa-status">Pronto</p>
+      <h3>Aún no hay casas en venta.</h3>
+      <p>Carlos está en el taller. Cuando termine la siguiente casita, aparece aquí con nombre, medida y precio. Si quieres encargar una antes, <a href="tienda.html">entra en la tienda</a> o <a href="#consulta">escríbenos</a>.</p>
+    </div>
+    <div class="consulta" id="consulta">
+      <h3>Consultar una casa</h3>
+      <p>Para una casita ya listada, <a href="tienda.html">pídela en la tienda</a>. Si es otra medida, di el nombre, si es para una colonia o para un patio, y te respondemos con plazo de Carlos.</p>
+      <form class="consulta-form" action="#contacto" method="get">
+        <label>
+          Tu nombre
+          <input type="text" name="nombre" autocomplete="name" maxlength="80">
+        </label>
+        <label>
+          Casita
+          <select name="casa">
+            <option value="oreja">Casita Oreja</option>
+            <option value="colonia">Casita Colonia</option>
+            <option value="invierno">Una igual a la Invierno</option>
+            <option value="otra">Otra medida</option>
+          </select>
+        </label>
+        <label>
+          Mensaje
+          <textarea name="mensaje" rows="4" maxlength="600" placeholder="Colonia o patio, zona, y si hay prisa por el frío."></textarea>
+        </label>
+        <p class="form-note">El formulario no envía ni cobra. Te lleva al contacto de la asociación para que copies el texto y nos lo hagas llegar.</p>
+        <button class="btn btn-solid" type="submit">Ir a contacto</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="empresas" id="empresas" aria-labelledby="empresas-title">
+    <p class="kicker">Para empresas</p>
+    <h2 id="empresas-title">Una empresa puede pagar una casita.</h2>
+    <p>Por ejemplo <strong>1.000 €</strong> por casita — el importe aún no está cerrado. El logo de la empresa sale en la casita y en esta franja. El dinero entra en pienso, traslados y veterinario de las colonias.</p>
+    <article class="sponsor-card">
+      <p class="sponsor-logo-wrap">Logo de la empresa</p>
+      <p><strong>Patrocinio de ejemplo</strong> · 1.000 € · aquí irá vuestro logo.</p>
+      <p><a href="#contacto">Quiero poner el logo de mi empresa</a></p>
+    </article>
+  </section>
+
   <section class="donar" id="donar" aria-labelledby="donar-title">
     <p class="kicker">Ayudar</p>
     <h2 id="donar-title">Necesitamos voluntarios y donaciones.</h2>
@@ -98,31 +187,38 @@
     </div>
     <div class="beat">
       <h3>Donaciones</h3>
-      <p>Además del pienso hay traslados y, cada mes, gastos veterinarios. Entre las cinco colonias sumamos unos 3.000 € al mes, que cubren todo eso. Puedes comprar un saco de pienso de una colonia que ya tiene quien la cuide, aportar 1 € al mes en Teaming o hacer una donación por PayPal.</p>
+      <p>Además del pienso hay traslados y, cada mes, gastos veterinarios. Entre las cinco colonias sumamos unos 3.000 € al mes, que cubren todo eso. En la <a href="tienda.html">tienda</a> puedes comprar un saco de pienso, un pack de transporte o una <a href="#casas">casita con Carlos</a>. También puedes aportar 1 € al mes en Teaming.</p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="https://www.teaming.net/asociacion-ojosdegato-" target="_blank" rel="noopener noreferrer">Hazte Teaming</a>
-        <a class="btn btn-line" href="https://www.paypal.com/paypalme/" target="_blank" rel="noopener noreferrer">Dona por PayPal</a>
+        <a class="btn btn-line" href="tienda.html">Ir a la tienda</a>
       </div>
       <ol class="vias">
         <li>
           <span>Parque Juan Carlos I</span>
-          <p>Dos colonias. Compra un saco para una que ya tiene quien la cuide.</p>
+          <p>Dos colonias. <a href="tienda.html#pienso">Compra un saco</a> para una que ya tiene quien la cuide.</p>
         </li>
         <li>
           <span>Carretera de Canillas</span>
-          <p>Una colonia. Compra un saco de pienso.</p>
+          <p>Una colonia. <a href="tienda.html#pienso">Compra un saco de pienso</a>.</p>
         </li>
         <li>
           <span>Valdezarza</span>
-          <p>Dos colonias. Compra un saco de pienso.</p>
+          <p>Dos colonias. <a href="tienda.html#pienso">Compra un saco de pienso</a>.</p>
         </li>
       </ol>
     </div>
   </section>
+
+  <section class="contacto" id="contacto" aria-labelledby="contacto-title">
+    <p class="kicker">Contacto</p>
+    <h2 id="contacto-title">Escríbenos. No hay pago en la web.</h2>
+    <p>Para una casita de Carlos o un saco de pienso, el pedido sale de la <a href="tienda.html">tienda</a>. Para voluntariado, di la zona. Respondemos con plazos y cómo aportar a la asociación (Bizum, transferencia o Teaming). El correo se pondrá aquí cuando esté listo; de momento usa este apartado o el enlace de contacto del pie.</p>
+  </section>
 </main>
 
 <footer>
-  <p>Asociación Ojos de Gato · Madrid · 2026 · <a href="#contacto" id="contacto">contacto</a></p>
+  <p>Asociación Ojos de Gato · Madrid · 2026 · <a href="#contacto">contacto</a></p>
 </footer>
+<script src="shop.js"></script>
 </body>
 </html>
