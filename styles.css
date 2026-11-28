@@ -836,7 +836,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   text-underline-offset: 0.15em;
 }
 @media (min-width: 700px) {
-  .sponsor-list { grid-template-columns: repeat(4, minmax(0, 9.5rem)); }
+  .sponsor-list { grid-template-columns: repeat(5, minmax(0, 9.5rem)); }
 }
 .sponsor-list a:hover,
 .sponsor-list a[aria-current="page"] {
