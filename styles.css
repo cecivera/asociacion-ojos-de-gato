@@ -695,8 +695,16 @@ footer p { margin: 0; overflow-wrap: anywhere; }
     display: block;
     padding: 0 0 0.2rem;
     border-bottom: 0;
-    border-top: 2px solid var(--olive);
-    padding-top: 0.75rem;
+    border-top: 0;
+    padding-top: 0;
+  }
+  .cifras li::before {
+    content: "";
+    display: block;
+    width: 2.25rem;
+    height: 2px;
+    margin: 0 0 0.85rem;
+    background: var(--olive);
   }
   .cifras strong { display: block; }
   .cifras span {
@@ -715,8 +723,16 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 .atajo {
   display: block;
   text-decoration: none;
-  border-top: 2px solid var(--ink);
-  padding-top: 0.85rem;
+  border-top: 0;
+  padding-top: 0;
+}
+.atajo::before {
+  content: "";
+  display: block;
+  width: 2.25rem;
+  height: 2px;
+  margin: 0 0 0.85rem;
+  background: var(--ink);
 }
 .atajo h2 { font-size: clamp(1.2rem, 3vw, 1.5rem); margin-bottom: 0.4rem; }
 .atajo p { margin: 0; color: var(--muted); }
