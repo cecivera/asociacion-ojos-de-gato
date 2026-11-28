@@ -140,33 +140,35 @@ a { color: inherit; }
   gap: 0.05rem 0.1rem;
   min-width: 0;
 }
-.bar nav a {
+.bar nav a,
+.nav-toggle {
   text-decoration: none;
   color: var(--muted);
   font-family: var(--sans);
   font-size: 0.86rem;
   font-weight: 500;
-  min-height: 36px;
+  min-height: 44px;
   display: inline-flex;
   align-items: center;
   padding: 0 0.4rem;
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  outline: none;
 }
-.bar nav a:hover { color: var(--ink); }
+.bar nav a:hover,
+.nav-toggle:hover { color: var(--ink); }
 .nav-toggle {
   display: none;
-  appearance: none;
-  background: transparent;
-  color: var(--muted);
-  border: 0;
-  box-shadow: none;
-  min-height: 44px;
-  padding: 0 0.4rem;
-  font: inherit;
-  font-size: 0.86rem;
-  font-weight: 500;
   cursor: pointer;
 }
-.nav-toggle:hover { color: var(--ink); }
+.nav-toggle:focus-visible {
+  outline: 2px solid var(--olive);
+  outline-offset: 3px;
+}
 
 /* Las dos orejas van enteras. Nunca height fijo, 100svh ni object-fit: cover. */
 .hero-photo {
