@@ -25,7 +25,7 @@ La asociación es **Ojos de Gato**. **mikelli** (minúsculas) es solo la marca d
 | --- | --- |
 | Página | `index.html`, `styles.css` |
 | Tienda | `tienda.html`, `shop.js`, `products.js` |
-| Marca y foto | `assets/mark.svg`, `assets/logo.svg`, `assets/gato.jpg` |
+| Marca y foto | `assets/mark.svg`, `assets/logo.svg`, `assets/gato-hero.jpg` (orejas enteras) |
 | Fuentes | `assets/fonts/` |
 | Sistema de diseño | `design-system/` (iconos, tokens, componentes) |
 
@@ -93,7 +93,7 @@ The association is **Ojos de Gato**. **mikelli** (lowercase) is only the cat-hou
 | --- | --- |
 | Site | `index.html`, `styles.css` |
 | Shop | `tienda.html`, `shop.js`, `products.js` |
-| Mark and photo | `assets/mark.svg`, `assets/logo.svg`, `assets/gato.jpg` |
+| Mark and photo | `assets/mark.svg`, `assets/logo.svg`, `assets/gato-hero.jpg` (full ears) |
 | Fonts | `assets/fonts/` |
 | Design system | `design-system/` (icons, tokens, components) |
 

@@ -1,0 +1,19 @@
+---
+description: Nunca recortar las orejas del gato del hero
+alwaysApply: true
+---
+
+# Orejas del gato del hero
+
+La foto de portada (`assets/gato-hero.jpg` en `index.html`) tiene que mostrar **las dos orejas enteras**: la puntiaguda y la de corte CER/TNR.
+
+Prohibido, en el hero o en cualquier recorte de esta foto:
+
+- `object-fit: cover`
+- `height: 100svh`, `100vh`, o cualquier altura fija / `max()` que fuerce recorte
+- `overflow: hidden` en `.hero-photo`, `.opening` o el `img`
+- recortar el JPG por arriba, por los lados o en un canvas más bajo que las puntas
+
+El CSS del hero es siempre: `width: 100%; height: auto; object-fit: contain`. El archivo `gato-hero.jpg` ya es 16:9 con pared de margen encima de las dos orejas. Si hace falta otra foto, parte de `assets/gato-oreja.jpg` (retrato con orejas y margen) y deja aire encima de las puntas.
+
+Si una captura o el sitio publicado enseña orejas cortadas, es un bug: arréglalo antes que cualquier otra cosa.
