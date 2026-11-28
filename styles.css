@@ -418,6 +418,21 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .steps li { border-top: 0; padding-top: 0; }
 .steps span { display: block; margin-bottom: 0.4rem; font-weight: 600; }
 .steps p { color: var(--muted); }
+.colonias > p.madrid-salud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  margin: 1.25rem 0 0;
+  max-width: 40rem;
+  text-align: left;
+}
+.colonias > p.madrid-salud img {
+  height: 2.75rem;
+  width: auto;
+  flex: 0 0 auto;
+}
 
 .catalog {
   display: grid;
