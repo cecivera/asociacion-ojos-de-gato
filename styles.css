@@ -973,12 +973,23 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   border: 0;
   color: inherit;
 }
-.sponsor-list a.sponsor-logo img {
+.sponsor-list a.sponsor-logo img,
+.sponsor-list span.sponsor-logo img {
   display: block;
   width: 100%;
   height: auto;
   max-height: 3.4rem;
   object-fit: contain;
+}
+.sponsor-list span.sponsor-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 5.5rem;
+  padding: 0.35rem 0.15rem;
+  background: transparent;
+  border: 0;
 }
 .sponsor-mark {
   margin: 0.4rem 0 1.5rem;
