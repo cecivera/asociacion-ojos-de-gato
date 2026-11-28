@@ -475,6 +475,30 @@
       });
     }
 
+    var sponsorForm = document.getElementById("sponsor-contact-form");
+    if (sponsorForm) {
+      sponsorForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var nombre = (sponsorForm.elements.namedItem("nombre") || {}).value || "";
+        var empresa = (sponsorForm.elements.namedItem("empresa") || {}).value || "";
+        var correo = (sponsorForm.elements.namedItem("correo") || {}).value || "";
+        var telefono = (sponsorForm.elements.namedItem("telefono") || {}).value || "";
+        var mensaje = (sponsorForm.elements.namedItem("mensaje") || {}).value || "";
+        var body = [
+          "Nombre: " + nombre.trim(),
+          "Empresa: " + empresa.trim(),
+          "Correo: " + correo.trim(),
+          "Teléfono: " + (telefono.trim() || "—"),
+          "",
+          mensaje.trim() || "Sin mensaje. Pedimos propuestas de patrocinio."
+        ].join("\n");
+        window.location.href =
+          "mailto:" + CONTACT_MAIL +
+          "?subject=" + encodeURIComponent("Sponsor: " + empresa.trim()) +
+          "&body=" + encodeURIComponent(body);
+      });
+    }
+
     var teaming = document.getElementById("pedido-teaming");
     if (teaming) teaming.href = TEAMING;
   }
