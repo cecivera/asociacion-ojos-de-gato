@@ -69,6 +69,11 @@ test("POST patrocinio de empresa 1000 € en demo", async () => {
   assert.equal(data.demo, true);
 });
 
+test("Casita Oreja cuesta 25 euros", () => {
+  assert.equal(PRODUCTS["casita-oreja"].name, "Casita Oreja");
+  assert.equal(PRODUCTS["casita-oreja"].price, 25);
+});
+
 test("los tres lotes de casitas tienen nombre y precio", () => {
   assert.equal(PRODUCTS["casitas-100"].name, "100 casitas para calles y parques");
   assert.equal(PRODUCTS["casitas-200"].name, "200 casitas para calles y parques");

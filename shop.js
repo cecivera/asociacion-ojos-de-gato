@@ -24,11 +24,10 @@
     },
     {
       id: "casita-oreja",
-      kicker: "Carlos",
+      kicker: "mikelli",
       name: "Casita Oreja",
-      price: 85,
-      image: "assets/casita-oreja.svg",
-      funds: "La arma Carlos: una plaza, techo a un agua, entrada baja. La pasta entra en pienso, traslados y vet.",
+      price: 25,
+      funds: "Una plaza, dos puertas, techo a un agua.",
       cta: "Pedir casita"
     },
     {

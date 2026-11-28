@@ -271,6 +271,42 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   border-top: 2px solid var(--ink);
   padding-top: 0.85rem;
 }
+.card-producto,
+.casa.product {
+  border: 1px solid #c9bfa8;
+  border-radius: 0.9rem;
+  padding: 1.2rem 1.25rem 1.3rem;
+  background: #ffffff;
+  box-shadow: none;
+}
+.card-producto .casa-status,
+.casa.product .casa-status {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--olive);
+  margin: 0 0 0.55rem;
+}
+.card-producto h3,
+.casa.product h3 {
+  margin: 0 0 0.55rem;
+  font-size: clamp(1.25rem, 2.8vw, 1.45rem);
+  letter-spacing: -0.03em;
+}
+.card-producto .casa-price,
+.casa.product .casa-price {
+  margin: 0 0 0.85rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.card-producto .casa-story,
+.casa.product .casa-story {
+  margin: 0 0 1.05rem;
+  color: var(--muted);
+  font-size: 0.98rem;
+  max-width: 22rem;
+}
 .folleto {
   margin: 1.5rem 0 0;
   max-width: 28rem;
