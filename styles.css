@@ -740,8 +740,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
 }
 .compras {
   width: min(var(--measure), 100%);
-  margin-left: auto;
-  margin-right: auto;
+  margin: 0 auto;
   padding: clamp(1.75rem, 5vw, 3rem) var(--pad);
   text-align: left;
 }
