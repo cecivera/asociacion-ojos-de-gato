@@ -61,9 +61,9 @@ a { color: inherit; }
 .hero-photo { margin: 0; background: #5c3a32; }
 .hero-photo img {
   width: 100%;
-  height: min(72vh, 38rem);
+  height: min(62vh, 34rem);
   object-fit: cover;
-  object-position: 50% 22%;
+  object-position: 48% 42%;
 }
 
 .hero-copy,
@@ -195,6 +195,6 @@ footer p { margin: 0; }
 @media (max-width: 800px) {
   .bar { flex-wrap: wrap; }
   .bar nav { width: 100%; }
-  .hero-photo img { height: 18rem; }
+  .hero-photo img { height: 22rem; object-position: 48% 40%; }
   .steps, .ayudar { grid-template-columns: 1fr; }
 }
