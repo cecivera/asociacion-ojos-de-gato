@@ -153,18 +153,24 @@ a { color: inherit; }
 }
 .bar nav a:hover { color: var(--ink); }
 
+/* Las dos orejas van enteras. Nunca height fijo, 100svh ni object-fit: cover. */
 .hero-photo {
   margin: 0;
   width: 100%;
+  height: auto;
+  max-height: none;
+  overflow: visible;
   background: #5c3a32;
   line-height: 0;
 }
 .hero-photo img {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
+  max-height: none;
   object-fit: contain;
-  object-position: center top;
+  object-position: center center;
 }
 
 .hero-copy,
