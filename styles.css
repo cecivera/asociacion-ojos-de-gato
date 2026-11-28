@@ -794,6 +794,47 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   font-weight: 500;
   background: transparent;
 }
+.sponsor-list a.sponsor-logo {
+  padding: 0.55rem 0.7rem;
+  background: #ffffff;
+}
+.sponsor-list a.sponsor-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 3.4rem;
+  object-fit: contain;
+}
+.sponsor-mark {
+  margin: 0.4rem 0 1.5rem;
+  max-width: 16rem;
+}
+.sponsor-mark img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ficha {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1.15rem;
+  max-width: 38rem;
+}
+.ficha span {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--olive);
+}
+.ficha a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 @media (min-width: 700px) {
   .sponsor-list { grid-template-columns: repeat(4, minmax(0, 9.5rem)); }
 }
