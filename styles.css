@@ -726,6 +726,30 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   gap: 1rem;
 }
 .sponsor-strip { margin-top: 0.4rem; }
+.sponsor-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.75rem 0 1rem;
+  padding: 0;
+}
+.sponsor-list a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 4rem;
+  padding: 0 1.15rem;
+  border: 1px solid var(--ink);
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+.sponsor-list a:hover,
+.sponsor-list a[aria-current="page"] {
+  color: var(--olive);
+  border-color: var(--olive);
+}
 .sponsor-slots {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
