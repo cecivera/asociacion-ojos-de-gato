@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cuenta — Asociación Ojos de Gato</title>
 <meta name="description" content="Tu cuenta en Asociación Ojos de Gato.">
-<link rel="stylesheet" href="styles.css?v=46">
+<link rel="stylesheet" href="styles.css?v=47">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -61,6 +61,16 @@
             Apple
           </button>
         </div>
+        <p class="cuenta-or">o con tu correo</p>
+        <form class="consulta-form" data-auth="login">
+          <label>Correo
+            <input type="email" name="correo" autocomplete="email" required maxlength="120">
+          </label>
+          <label>Contraseña
+            <input type="password" name="clave" autocomplete="current-password" required maxlength="80">
+          </label>
+          <button class="btn btn-solid" type="submit">Entrar</button>
+        </form>
       </div>
       <div id="panel-register" role="tabpanel" aria-labelledby="tab-register" hidden>
         <div class="cuenta-social">
@@ -77,6 +87,19 @@
             Apple
           </button>
         </div>
+        <p class="cuenta-or">o con tu correo</p>
+        <form class="consulta-form" data-auth="register">
+          <label>Nombre
+            <input type="text" name="nombre" autocomplete="name" maxlength="80">
+          </label>
+          <label>Correo
+            <input type="email" name="correo" autocomplete="email" required maxlength="120">
+          </label>
+          <label>Contraseña
+            <input type="password" name="clave" autocomplete="new-password" required maxlength="80">
+          </label>
+          <button class="btn btn-solid" type="submit">Crear cuenta</button>
+        </form>
       </div>
     </div>
   </section>
@@ -109,6 +132,6 @@
 </footer>
 <script src="auth-config.js?v=1"></script>
 <script src="shop.js?v=23"></script>
-<script src="auth.js?v=9"></script>
+<script src="auth.js?v=10"></script>
 </body>
 </html>

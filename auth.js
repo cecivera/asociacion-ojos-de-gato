@@ -19,6 +19,21 @@
     document.dispatchEvent(new Event("odg-session"));
   }
 
+  function emailOf(value) {
+    return String(value || "").trim().toLowerCase();
+  }
+
+  function onEmail(form) {
+    var nameField = form.elements.namedItem("nombre");
+    var typed = nameField ? String(nameField.value || "").trim() : "";
+    var emailField = form.elements.namedItem("correo");
+    var email = emailOf(emailField && emailField.value);
+    var local = email.split("@")[0];
+    var name = typed || local;
+    if (!name || !email) return;
+    writeSession({ name: name, email: email });
+  }
+
   function selectTab(tab) {
     var list = tab.closest("[role='tablist']");
     if (!list) return;
@@ -59,6 +74,13 @@
         event.preventDefault();
         selectTab(tabs[next]);
         tabs[next].focus();
+      });
+    });
+
+    document.querySelectorAll("form[data-auth]").forEach(function (form) {
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        onEmail(form);
       });
     });
 
