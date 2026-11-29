@@ -12,11 +12,6 @@ export const PRODUCTS = {
     openAmount: true
   },
   "casita-colonia": { name: "Casita Colonia", price: 25, kind: "Casita" },
-  "casita-colonia-azul": { name: "Casita Colonia, azul", price: 25, kind: "Casita" },
-  "casita-colonia-rosa": { name: "Casita Colonia, rosa", price: 25, kind: "Casita" },
-  "casita-colonia-naranja": { name: "Casita Colonia, naranja", price: 25, kind: "Casita" },
-  "casita-colonia-amarillo": { name: "Casita Colonia, amarillo", price: 25, kind: "Casita" },
-  "casita-colonia-verde": { name: "Casita Colonia, verde", price: 25, kind: "Casita" },
   veterinario: { name: "Cura veterinaria", price: 55, kind: "Veterinario" },
   "socio-5": { name: "Socio, 5 € al mes", price: 5, kind: "Socio" },
   "socio-10": { name: "Socio, 10 € al mes", price: 10, kind: "Socio" },
@@ -62,5 +57,12 @@ export const PRODUCTS = {
     kind: "Patrocinio"
   }
 };
+
+// Las casitas se piden en negro (id sin sufijo) o en un color, al mismo precio.
+for (const id of Object.keys(PRODUCTS).filter((id) => id === "casita-colonia" || /^casitas-\d+$/.test(id))) {
+  for (const color of ["azul", "rosa", "naranja", "amarillo", "verde"]) {
+    PRODUCTS[`${id}-${color}`] = { ...PRODUCTS[id], name: `${PRODUCTS[id].name}, ${color}` };
+  }
+}
 
 export const SOLD_OUT = new Set();

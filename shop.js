@@ -5,6 +5,21 @@
   var demoMode = true;
   var payBusy = false;
 
+  // sufijo del artículo en la cesta, nombre, muestra y final del archivo de la foto
+  var COLORES = [
+    ["-verde", "Verde", "#46ac45", "verde"],
+    ["", "Negro", "#3a3836", ""],
+    ["-azul", "Azul", "#17415f", "azul"],
+    ["-rosa", "Rosa", "#d3245c", "rosa"],
+    ["-naranja", "Naranja", "#f0652a", "naranja"],
+    ["-amarillo", "Amarillo", "#f5bf2a", "amarilla"]
+  ];
+  function casitaColors(negro, prefijo) {
+    return COLORES.map(function (c) {
+      return { sufijo: c[0], label: c[1], hex: c[2], image: c[3] ? prefijo + c[3] + ".jpg?v=1" : negro };
+    });
+  }
+
   var PRODUCTS = [
     {
       id: "pienso",
@@ -84,14 +99,7 @@
       price: 25,
       image: "assets/casita-real.jpg?v=casita-real-540",
       chips: ["Resistente", "Muy ligera", "Fácil de armar"],
-      colors: [
-        { id: "casita-colonia", label: "Negro", hex: "#3a3836", image: "assets/casita-real.jpg?v=casita-real-540" },
-        { id: "casita-colonia-azul", label: "Azul", hex: "#17415f", image: "assets/casita-color-azul.jpg?v=1" },
-        { id: "casita-colonia-rosa", label: "Rosa", hex: "#d3245c", image: "assets/casita-color-rosa.jpg?v=1" },
-        { id: "casita-colonia-naranja", label: "Naranja", hex: "#f0652a", image: "assets/casita-color-naranja.jpg?v=1" },
-        { id: "casita-colonia-amarillo", label: "Amarillo", hex: "#f5bf2a", image: "assets/casita-color-amarilla.jpg?v=1" },
-        { id: "casita-colonia-verde", label: "Verde", hex: "#46ac45", image: "assets/casita-color-verde.jpg?v=1" }
-      ],
+      colors: casitaColors("assets/casita-real.jpg?v=casita-real-540", "assets/casita-color-"),
       funds: "Un techo seco y abrigado para un gato de la calle.",
       cta: "Comprar casita"
     },
@@ -101,6 +109,7 @@
       kicker: "Para empresas",
       name: "Casitas para calles y parques",
       image: "assets/casita-shoplane.jpg?v=tejado",
+      colors: casitaColors("assets/casita-shoplane.jpg?v=tejado", "assets/casita-shoplane-"),
       funds: "El logo de quien compra va en cada casa mikeli. Se colocan en aceras, solares y parques. El importe se destina a las colonias.",
       cta: "Pedir lote",
       lots: [
@@ -163,6 +172,13 @@
     }
   };
   var lotById = {};
+  // Cada color va a la cesta como un artículo propio, al mismo precio.
+  function addColors(product, item) {
+    (product.colors || []).forEach(function (color) {
+      if (!color.sufijo) return;
+      byId[item.id + color.sufijo] = { id: item.id + color.sufijo, name: item.name + ", " + color.label.toLowerCase(), price: item.price, kicker: item.kicker, funds: item.funds };
+    });
+  }
   PRODUCTS.forEach(function (p) {
     if (p.lots) {
       p.lots.forEach(function (lot) {
@@ -175,15 +191,12 @@
         };
         byId[lot.id] = item;
         lotById[lot.id] = lot;
+        addColors(p, item);
       });
       return;
     }
     byId[p.id] = p;
-    // Cada color va a la cesta como un artículo propio, al mismo precio.
-    (p.colors || []).forEach(function (color) {
-      if (color.id === p.id) return;
-      byId[color.id] = { id: color.id, name: p.name + ", " + color.label.toLowerCase(), price: p.price, kicker: p.kicker, funds: p.funds };
-    });
+    addColors(p, p);
   });
 
   var CATALOG_GROUPS = [
@@ -278,6 +291,8 @@
   }
 
   function productImage(p) {
+    var color = p.colors && p.colors[0];
+    if (color) return '<figure class="casa-photo"><img src="' + color.image + '" width="480" height="360" alt=""></figure>';
     if (!p.image) return '<figure class="casa-photo casa-photo-vacia" aria-hidden="true"></figure>';
     return '<figure class="casa-photo"><img src="' + p.image + '" width="480" height="360" alt=""></figure>';
   }
@@ -315,22 +330,43 @@
 
   function colorHtml(p) {
     if (!p.colors) return "";
-    return '<fieldset class="ficha-colores"><legend>Color: <span data-color-nombre>' + p.colors[0].label + "</span></legend>" +
+    return '<fieldset class="ficha-colores"><legend>Color</legend>' +
       p.colors.map(function (color, i) {
-        return '<label title="' + color.label + '"><input type="radio" name="color-' + p.id + '" value="' + color.id + '"' +
+        return '<label title="' + color.label + '"><input type="radio" name="color-' + p.id + '" value="' + color.sufijo + '"' +
           (i === 0 ? " checked" : "") + ' aria-label="' + color.label + '"><span style="background:' + color.hex + '"></span></label>';
       }).join("") + "</fieldset>";
   }
 
+  function colorSuffix(card) {
+    var input = card && card.querySelector(".ficha-colores input:checked");
+    return input ? input.value : "";
+  }
+
+  // El botón de pago directo lleva el lote y el color elegidos.
+  function updatePayOne(card) {
+    var pay = card.querySelector("[data-pay-one]");
+    var lot = card.querySelector("select[data-lote]");
+    if (pay && lot) pay.setAttribute("data-pay-one", lot.value + colorSuffix(card));
+  }
+
   function pickColor(input) {
     var card = input.closest("article");
-    var product = card && byId[card.id];
-    var color = product && (product.colors || []).filter(function (c) { return c.id === input.value; })[0];
+    var product = card && PRODUCTS.filter(function (p) { return p.id === card.id; })[0];
+    var color = product && product.colors.filter(function (c) { return c.sufijo === input.value; })[0];
     if (!color) return;
     var img = card.querySelector(".casa-photo img");
     if (img) img.src = color.image;
-    card.querySelector("[data-color-nombre]").textContent = color.label;
-    card.querySelector("[data-add]").setAttribute("data-add", color.id);
+    var add = card.querySelector("[data-add]");
+    if (add) add.setAttribute("data-add", product.id + color.sufijo);
+    updatePayOne(card);
+  }
+
+  // En «Para empresas» la ficha viene escrita en el HTML: se le añade el selector.
+  function addStaticColors() {
+    var card = document.querySelector(".pack-catalog #casitas-lote");
+    var product = PRODUCTS.filter(function (p) { return p.id === "casitas-lote"; })[0];
+    var row = card && card.querySelector(".compra-row");
+    if (row && product) row.insertAdjacentHTML("beforebegin", colorHtml(product));
   }
 
   function cardHtml(p) {
@@ -346,6 +382,7 @@
         '<div class="ficha-head"><h3>' + p.name + '</h3><p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p></div>" +
         (p.funds ? '<p class="casa-story">' + p.funds + "</p>" : "") +
         chipsHtml(p) +
+        colorHtml(p) +
         buyRow(
           '<label class="qty-pick"><span>' + (p.selectLabel || "Cantidad") + '</span><select data-lote>' + options + "</select></label>",
           '<button class="btn btn-solid btn-comprar" type="button" data-add-lote>' + (p.button || "Comprar") + "</button>"
@@ -355,7 +392,7 @@
     }
     var sold = p.soldOut
       ? '<button class="btn btn-line btn-comprar" type="button" disabled>Ya no hay</button>'
-      : '<button class="btn btn-solid btn-comprar" type="button" data-add="' + p.id + '">Comprar</button>';
+      : '<button class="btn btn-solid btn-comprar" type="button" data-add="' + p.id + (p.colors ? p.colors[0].sufijo : "") + '">Comprar</button>';
     return (
       '<article class="casa product' + (p.soldOut ? " is-sold" : "") + '" id="' + p.id + '">' +
       productImage(p) +
@@ -573,6 +610,7 @@
 
   function onReady() {
     renderCatalog();
+    addStaticColors();
     renderAll();
     paintPayMode();
     loadPayStatus();
@@ -592,8 +630,7 @@
       if (!lot || !card) return;
       var price = card.querySelector("[data-lote-precio]");
       if (price) price.textContent = money(lot.price);
-      var pay = card.querySelector("[data-pay-one]");
-      if (pay) pay.setAttribute("data-pay-one", lot.id);
+      updatePayOne(card);
     });
 
     document.addEventListener("click", function (event) {
@@ -604,7 +641,7 @@
         var loteId = loteSelect && loteSelect.value;
         if (!loteId || !lotById[loteId]) return;
         var loteLabel = loteAdd.textContent;
-        addItem(loteId);
+        addItem(loteId + colorSuffix(loteCard));
         loteAdd.textContent = "Ya está";
         window.setTimeout(function () {
           if (loteAdd.isConnected) loteAdd.textContent = loteLabel;

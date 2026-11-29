@@ -6,7 +6,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - El corte va en la **oreja izquierda del gato** (a la derecha de quien mira). Todo gato dibujado la lleva cortada.
 - Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
 - Oliva `#867f4a`, tinta `#2a2218`, texto secundario `#574c3a`, línea `#ddd4c4`, fondo blanco. Plus Jakarta Sans.
-- Esquinas rectas en tarjetas, botones y campos.
+- Esquinas rectas en tarjetas, botones y campos. Las muestras de color son redondas.
 
 ## Imágenes
 - Fotos reales. Sin maquetas dibujadas ni carteles ilustrados.
@@ -14,7 +14,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - No se repite la misma foto en varias páginas.
 - El logo de una empresa va integrado en el material: en el tejado de la casita, grabado y en blanco.
 
-- Casita en seis colores (negro, azul, rosa, naranja, amarillo y verde): selector de cuadrados en la ficha; al elegir cambia solo la foto y el nombre del color, nada se mueve.
+- Donde hay una casita hay selector de color (verde primero y visible por defecto; después negro, azul, rosa, naranja y amarillo): círculos pequeños y delicados, sin texto; al elegir cambia solo la foto, nada se mueve.
 
 ## Ropa
 - Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.

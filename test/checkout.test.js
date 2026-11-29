@@ -282,3 +282,8 @@ test("cada color de la casita se puede pedir a 25 €", () => {
   }
 });
 
+test("los lotes también se piden por color, al mismo precio", () => {
+  assert.equal(PRODUCTS["casitas-50-verde"].price, 1250);
+  assert.equal(PRODUCTS["casitas-250-rosa"].price, 6250);
+});
+
