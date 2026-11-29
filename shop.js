@@ -208,12 +208,12 @@
   });
 
   var CATALOG_GROUPS = [
-    { id: "apadrina", title: "Apadrina" },
-    { id: "comida", title: "Comida" },
-    { id: "veterinario", title: "Veterinario" },
     { id: "casitas", title: "Casitas" },
     { id: "ropa", title: "Ropa" },
-    { id: "socio", title: "Socios (Patreon)" }
+    { id: "comida", title: "Comida" },
+    { id: "veterinario", title: "Veterinario" },
+    { id: "socio", title: "Socios (Patreon)" },
+    { id: "apadrina", title: "Apadrina" }
   ];
 
   function money(n) {

@@ -18,6 +18,8 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 
 - Logo de Mikeli: el principal en su página, con «Mikeli. Design to care.»; el horizontal en el pie, sin caja de fondo. La web es mikeli.store (sin enlace todavía y sin correo).
 
+- Orden de la tienda: casitas, ropa, comida, veterinario, socios y, al final, apadrinar.
+
 ## Ropa
 - Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.
 - Calcetines: gatitos ilustrados con la oreja izquierda cortada y etiqueta sin la cabeza de arriba.
