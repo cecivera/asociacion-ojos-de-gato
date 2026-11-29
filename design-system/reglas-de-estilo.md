@@ -40,6 +40,8 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 ## Navegación
 - Menú sin iconos, texto a la izquierda y flecha a la derecha en la página actual.
 - El pie lleva Contacto, Aviso legal y Privacidad.
+- Los logos de patrocinadores van centrados y con aire entre ellos.
+
 - «Cerrar sesión» solo aparece con la sesión iniciada.
 
 ## Contacto y ayuda

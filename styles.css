@@ -2520,3 +2520,13 @@ form[data-otra-cantidad],
 .sponsor-marca img { display: block; width: 360px; max-width: calc(100% + 43px); height: auto; margin-left: -43px; }
 .sponsor-lema { margin: 0 0 24px; font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 700; letter-spacing: -0.02em; }
 
+
+/* Patrocinadores: separados en horizontal y centrados bajo el título. */
+.site-footer .sponsor-strip .sponsor-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: clamp(16px, calc((100vw - 840px) / 4), 64px);
+  row-gap: 16px;
+}
+.site-footer .sponsor-strip .sponsor-list li { width: 9.5rem; }
