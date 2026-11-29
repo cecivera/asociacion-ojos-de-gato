@@ -467,7 +467,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .card-producto,
 .casa.product {
   border: 1px solid #c9bfa8;
-  border-radius: 0.9rem;
+  border-radius: 0;
   padding: 1.2rem 1.25rem 1.3rem;
   background: #ffffff;
   box-shadow: none;
@@ -2068,7 +2068,7 @@ form[data-otra-cantidad],
   padding: 0 0 1rem;
   overflow: hidden;
   border: 1px solid #e4dccf;
-  border-radius: 0.85rem;
+  border-radius: 0;
   background: #fff;
 }
 .tienda-cat .casa.product .casa-photo,
@@ -2141,7 +2141,7 @@ form[data-otra-cantidad],
   min-height: 2.75rem;
   padding: 0 2.2rem 0 1rem;
   border: 1px solid #d9d3c8;
-  border-radius: 999px;
+  border-radius: 0;
   background-color: #fff;
   background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
   background-position: calc(100% - 1.15rem) 50%, calc(100% - 0.75rem) 50%;
@@ -2246,4 +2246,14 @@ form[data-otra-cantidad],
 .cesta-panel .consulta {
   margin-top: 1.25rem;
   padding-top: 0;
+}
+.casa,
+.card-producto,
+.casa.product,
+.pack-catalog .casa.pack,
+.tienda-cat .casa.product,
+.qty-pick select,
+.lote-cantidad select,
+.folleto img {
+  border-radius: 0 !important;
 }
