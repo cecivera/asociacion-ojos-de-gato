@@ -37,7 +37,6 @@
   <p class="kicker">Tienda</p>
   <h1>El pago se ha completado. El importe llega a las colonias.</h1>
   <p class="entradilla" id="pay-msg">El pago con tarjeta en euros se ha completado. Te escribiremos para la entrega o el plazo de las casas mikeli. Teaming sigue siendo 1 € al mes, aparte de la tienda.</p>
-  <p class="cart-demo" id="demo-msg" hidden>Esto ha sido una demo: no había clave de Stripe, no se ha cobrado.</p>
   <div class="hero-actions">
     <a class="btn btn-solid" href="tienda.html">Volver a la tienda</a>
     <a class="btn btn-line" href="index.html">Inicio</a>
@@ -71,9 +70,6 @@
 </footer>
 <script>
 (function () {
-  var demo = new URLSearchParams(location.search).get("demo") === "1";
-  var box = document.getElementById("demo-msg");
-  if (demo && box) box.hidden = false;
   try { localStorage.removeItem("odg-cart-v1"); } catch (e) {}
 })();
 </script>

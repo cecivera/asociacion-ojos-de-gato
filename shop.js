@@ -387,30 +387,30 @@
     }
   }
 
+  function readJson(res) {
+    return res.text().then(function (text) {
+      if (!text) return {};
+      try { return JSON.parse(text); } catch (e) { return {}; }
+    });
+  }
+
   function paintPayMode() {
     document.querySelectorAll("[data-cart-pay]").forEach(function (btn) {
-      btn.textContent = demoMode ? "Pagar (demo, no se cobra)" : "Pagar con tarjeta";
-    });
-    document.querySelectorAll("[data-pay-one]").forEach(function (btn) {
-      var live = btn.getAttribute("data-pay-label");
-      var demo = btn.getAttribute("data-pay-label-demo");
-      if (live) btn.textContent = demoMode && demo ? demo : live;
+      btn.textContent = "Pagar con tarjeta";
     });
     document.querySelectorAll("[data-pay-demo]").forEach(function (el) {
-      el.hidden = !demoMode;
+      el.hidden = true;
     });
   }
 
   function loadPayStatus() {
     return fetch("/api/checkout")
-      .then(function (res) { return res.json(); })
+      .then(readJson)
       .then(function (data) {
-        demoMode = Boolean(data.demo);
-        paintPayMode();
+        demoMode = Boolean(data && data.demo);
       })
       .catch(function () {
         demoMode = true;
-        paintPayMode();
       });
   }
 
@@ -429,20 +429,22 @@
       body: JSON.stringify({ items: items })
     })
       .then(function (res) {
-        return res.json().then(function (data) {
+        return readJson(res).then(function (data) {
           return { ok: res.ok, data: data };
         });
       })
       .then(function (result) {
         if (!result.ok || !result.data.url) {
-          throw new Error(result.data.error || "No se ha podido abrir el pago.");
+          throw new Error((result.data && result.data.error) || "");
         }
         window.location.href = result.data.url;
       })
       .catch(function (err) {
         payBusy = false;
         if (button) button.disabled = false;
-        setPayError(err.message || "No se ha podido abrir el pago.");
+        var message = err && err.message;
+        if (!message || /json|stripe|secret|unexpected/i.test(message)) message = "";
+        setPayError(message);
       });
   }
 
