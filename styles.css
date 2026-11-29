@@ -2494,3 +2494,5 @@ form[data-otra-cantidad],
 .dona #donacion .dona-importe { font-weight: 600; }
 .dona .dona-cuotas { min-width: 0; }
 @media (max-width: 560px) { .dona .dona-cuotas { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.35rem; } .dona-cuotas span { font-size: 0.875rem; } }
+/* La caja arranca a la altura de las mayúsculas del título */
+@media (min-width: 900px) { .ayuda .dona { margin-top: 135px; } }
