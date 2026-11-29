@@ -7,6 +7,7 @@ Iconos, marca, fuentes y tokens de color de la asociación. Extraídos de la web
 | Archivo | Contenido | En el repositorio |
 | --- | --- | --- |
 | [OG — icons](https://www.figma.com/design/4bW9ViPmg7yKE36xjoZrnP/OG-%E2%80%94-icons?node-id=1-7) | 16 iconos Lucide, 24 × 24, trazo oliva | `icons/` y `../assets/icons/` |
+| [Ojos de Gato — Componentes](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-%E2%80%94-Componentes?node-id=0-1) | Fundamentos, iconos y componentes con las mismas variantes que el Storybook | `storybook/stories/` |
 
 ## Color
 

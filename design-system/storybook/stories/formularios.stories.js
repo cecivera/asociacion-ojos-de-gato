@@ -32,8 +32,11 @@ function acceso(pestana) {
   };
   el.querySelectorAll("[role=tab]").forEach((t) => t.addEventListener("click", () => abrir(t.id.replace("tab-", ""))));
   abrir(pestana);
-  const marco = caja("560px", el);
+  // El panel va en «.acceso» para heredar sus estilos, sin la columna de la foto.
+  el.style.cssText = "width:100%;max-width:none";
+  const marco = caja("480px", el);
   marco.className = "acceso";
+  marco.style.display = "block";
   return marco;
 }
 export const IniciarSesion = () => acceso("login");
