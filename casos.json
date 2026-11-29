@@ -21,7 +21,7 @@
     "ejemplo": true,
     "nombre": "Mango",
     "resumen": "No es un caso real.",
-    "historia": "Mango es un gato inventado: así se verá un segundo caso.\nLa foto es de archivo.",
+    "historia": "Mango es un gato inventado: así se verá un segundo caso.\nLa foto es de archivo y el pago está desactivado.",
     "fotos": [
       "assets/casos/mango-1.jpg"
     ],

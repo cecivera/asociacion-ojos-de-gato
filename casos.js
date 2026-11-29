@@ -136,6 +136,14 @@
       detalle.append(enlace);
     });
 
+    // Un ejemplo en tratamiento enseña cómo se ayuda, con el botón desactivado: no cobra.
+    if (caso.ejemplo && estado === "tratamiento") {
+      var apagado = crear("button", "caso-boton", accion[0]);
+      apagado.type = "button";
+      apagado.disabled = true;
+      detalle.append(importes(apagado, detalle.id + "-importe"), apagado);
+    }
+
     var mas = crear("button", "caso-mas", "Ver más");
     mas.type = "button";
     mas.setAttribute("aria-expanded", "false");

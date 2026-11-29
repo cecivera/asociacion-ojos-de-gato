@@ -16,5 +16,11 @@ function casos(estado, abierta) {
 export const Tratamiento = () => casos("tratamiento", false);
 export const TratamientoAbierta = () => casos("tratamiento", true);
 TratamientoAbierta.storyName = "Tratamiento abierta";
+export const EjemploAbierta = () => {
+  const s = casos("tratamiento", false);
+  setTimeout(() => s.querySelectorAll(".caso-mas")[1]?.click(), 600);
+  return s;
+};
+EjemploAbierta.storyName = "Tratamiento: ejemplo abierto";
 export const AdopcionEjemplo = () => casos("adopcion", false);
 AdopcionEjemplo.storyName = "Adopción (ejemplo)";

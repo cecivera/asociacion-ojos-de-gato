@@ -17,7 +17,7 @@ Cada gato es un bloque en `casos.json`. Las fotos van en `assets/casos/` (cuadra
 
 - `estado`: `adopcion` o `tratamiento`.
 - `coste` y `botones` son opcionales. El texto de un botón cabe en una línea.
-- `"ejemplo": true` marca la ficha como ejemplo y le quita los botones.
+- `"ejemplo": true` marca la ficha como ejemplo y le quita los botones. En tratamiento muestra los importes con el botón desactivado.
 - Para retirar un caso, borra su bloque.
 
 ## Fichas de ejemplo

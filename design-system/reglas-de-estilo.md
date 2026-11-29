@@ -50,7 +50,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - «Cerrar sesión» solo aparece con la sesión iniciada.
 
 ## Contacto y ayuda
-- «En tratamiento» no muestra una sola ficha: junto a Mini va Mango, marcado «Ejemplo» y sin donación.
+- «En tratamiento» no muestra una sola ficha: junto a Mini va Mango, marcado «Ejemplo», con los importes a la vista y el botón desactivado (no cobra).
 - El botón de un caso en tratamiento se llama «Ir a la cesta» y lleva directo allí, con el importe elegido en la propia ficha (5, 25, 50 € u otra cantidad, escrita en la cuarta casilla; 25 marcado) y botones − y + para cambiar el importe. Sin páginas intermedias.
 - La dirección de correo no se escribe en el HTML: se usa el formulario (`correo.js` la muestra solo al pulsar).
 - «Apadrinar» lleva a la tienda, no a un formulario.

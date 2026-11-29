@@ -273,6 +273,7 @@
       "«Ver más» despliega la historia, el coste y las acciones.",
       "En tratamiento: se elige un importe e «Ir a la cesta» lleva la donación puesta.",
       "La etiqueta «Ejemplo» va sobre la foto.",
+        "Un ejemplo en tratamiento muestra los importes con el botón desactivado.",
       "Con varias fotos aparecen flechas y puntos.",
       "Los datos salen de casos.json (ver CASOS.md)."
     ],
