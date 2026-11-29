@@ -2414,3 +2414,12 @@ form[data-otra-cantidad],
 
 /* El copyright no debe ensanchar la página en el móvil */
 @media (max-width: 560px) { .footer-copy { white-space: normal !important; } }
+/* Las dos pestañas ocupan la misma caja: la altura no cambia al alternar */
+.acceso [data-cuenta-forms]:not([hidden]) { display: grid !important; grid-template-columns: minmax(0, 1fr); align-content: start; }
+.acceso [role="tabpanel"] { grid-column: 1; grid-row: 2; }
+.acceso [role="tabpanel"][hidden] { display: block !important; visibility: hidden; }
+.acceso .acceso-tab:focus { outline: none; }
+.acceso .acceso-tab:focus-visible { outline: none; background: rgba(134, 127, 74, 0.14); }
+/* Ropa: la prenda se ve entera (las fotos son cuadradas) */
+#cat-ropa.tienda-cat .casa.product .casa-photo { aspect-ratio: 1 / 1 !important; height: auto !important; max-height: none !important; }
+#cat-ropa.tienda-cat .casa.product .casa-photo img { width: 100% !important; height: 100% !important; max-height: none !important; object-fit: contain !important; object-position: center !important; }
