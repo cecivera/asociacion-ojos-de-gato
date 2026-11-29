@@ -39,5 +39,5 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - «Cerrar sesión» solo aparece con la sesión iniciada.
 
 ## Contacto y ayuda
-- La dirección de correo no se escribe en el HTML: se usa el formulario (`correo.js` la compone cuando hace falta).
+- La dirección de correo no se escribe en el HTML: se usa el formulario (`correo.js` la muestra solo al pulsar).
 - «Apadrinar» lleva a la tienda, no a un formulario.
