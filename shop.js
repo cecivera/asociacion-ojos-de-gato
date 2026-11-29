@@ -91,6 +91,7 @@
       name: "Apadrinar a Trufa",
       image: "assets/casos/trufa-1.jpg",
       funds: "Para sus facturas en Vetnobis.",
+      historia: "Historia de ejemplo: Trufa es un gato inventado.\nVive en una colonia, está esterilizado y lleva el corte en la oreja. Es curioso y tranquilo: cada mañana espera su comida asomado a la puerta.",
       selectLabel: "Cuota",
       button: "Apadrinar",
       optionPrefix: "",
@@ -322,6 +323,13 @@
     }).join("") + "</ul>";
   }
 
+  function historiaHtml(p) {
+    if (!p.historia) return "";
+    var id = p.id + "-historia";
+    return '<button class="caso-mas" type="button" data-historia aria-expanded="false" aria-controls="' + id + '">Ver más</button>' +
+      '<div class="caso-detalle" id="' + id + '" hidden><p>' + p.historia + "</p></div>";
+  }
+
   function buyRow(selectHtml, buttonHtml) {
     return '<div class="compra-row">' + selectHtml + buttonHtml + "</div>";
   }
@@ -393,6 +401,7 @@
         (p.ejemplo ? '<span class="caso-etiqueta">Ejemplo</span>' : "") +
         '<div class="ficha-head"><h3>' + p.name + '</h3><p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p></div>" +
         (p.funds ? '<p class="casa-story">' + p.funds + "</p>" : "") +
+        historiaHtml(p) +
         chipsHtml(p) +
         colorHtml(p) +
         buyRow(
@@ -646,6 +655,14 @@
     });
 
     document.addEventListener("click", function (event) {
+      var mas = event.target.closest("[data-historia]");
+      if (mas) {
+        var detalle = document.getElementById(mas.getAttribute("aria-controls"));
+        detalle.hidden = !detalle.hidden;
+        mas.setAttribute("aria-expanded", String(!detalle.hidden));
+        mas.textContent = detalle.hidden ? "Ver más" : "Ver menos";
+        return;
+      }
       var loteAdd = event.target.closest("[data-add-lote]");
       if (loteAdd) {
         var loteCard = loteAdd.closest("article");

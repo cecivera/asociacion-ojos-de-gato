@@ -2531,3 +2531,5 @@ form[data-otra-cantidad],
 }
 .site-footer .sponsor-strip .sponsor-list li { width: 9.5rem; }
 #apadrina .caso-etiqueta { align-self: flex-start; }
+#apadrina .caso-mas { width: 100%; margin: 0 0 1rem; }
+#apadrina .caso-detalle { margin: 0 0 0.25rem; padding-top: 1rem; }
