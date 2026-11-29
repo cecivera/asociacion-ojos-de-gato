@@ -84,8 +84,8 @@
       kicker: "Ropa",
       name: "Camiseta Ojos de Gato",
       price: 18,
-      image: "assets/camiseta-sagrados.jpg?v=ropa-660",
-      funds: "Los animales son sagrados. El importe entra en las colonias.",
+      image: "assets/camiseta-sagrados.jpg?v=marca-izq",
+      funds: "Hasta que no hayas amado a un animal, una parte de tu alma permanece dormida. Anatole France. El importe entra en las colonias.",
       cta: "Comprar"
     },
     {
@@ -94,8 +94,8 @@
       kicker: "Ropa",
       name: "Camiseta Oreja cortada",
       price: 18,
-      image: "assets/camiseta-oreja.jpg?v=ropa-660",
-      funds: "Oreja cortada, vida salvada. El importe entra en las colonias.",
+      image: "assets/camiseta-oreja.jpg?v=marca-izq",
+      funds: "La grandeza de una nación se juzga por cómo trata a sus animales. El importe entra en las colonias.",
       cta: "Comprar"
     },
     {
@@ -104,8 +104,8 @@
       kicker: "Ropa",
       name: "Sudadera Colonia",
       price: 35,
-      image: "assets/sudadera-sagrados.jpg?v=ropa-660",
-      funds: "Los animales son sagrados. El importe entra en pienso y veterinario.",
+      image: "assets/sudadera-sagrados.jpg?v=marca-izq",
+      funds: "Hasta que no hayas amado a un animal, una parte de tu alma permanece dormida. Anatole France. El importe entra en las colonias.",
       cta: "Comprar"
     },
     {
@@ -114,8 +114,8 @@
       kicker: "Ropa",
       name: "Calcetines",
       price: 8,
-      image: "assets/calcetines-gatitos.jpg?v=ropa-660",
-      funds: "Un par con gatitos. El importe entra en las colonias.",
+      image: "assets/calcetines-gatitos.jpg?v=marca-izq",
+      funds: "El icono de la asociación, con la oreja izquierda cortada. El importe entra en las colonias.",
       cta: "Comprar"
     }
   ];
