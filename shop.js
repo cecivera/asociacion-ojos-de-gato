@@ -462,8 +462,12 @@
 
     var greetName = document.querySelector("[data-cuenta-name]");
     var signed = document.querySelector("[data-cuenta-in]");
-    if (greetName) greetName.textContent = verified ? me.name : "";
-    if (signed) signed.hidden = !verified;
+    // Solo una sesión verificada cambia la página; si no, manda auth.js.
+    if (!verified) return;
+    if (greetName) greetName.textContent = me.name;
+    if (signed) signed.hidden = false;
+    var forms = document.querySelector("[data-cuenta-forms]");
+    if (forms) forms.hidden = true;
   }
 
   function isDemoSession(data) {

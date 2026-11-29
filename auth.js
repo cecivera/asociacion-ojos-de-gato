@@ -31,10 +31,10 @@
     }
   }
 
-  function keepFormsVisible() {
+  function showForms(visible) {
     var forms = document.querySelector("[data-cuenta-forms]");
     if (!forms) return;
-    forms.hidden = false;
+    forms.hidden = !visible;
   }
 
   function paintGreeting() {
@@ -44,7 +44,7 @@
     var signed = document.querySelector("[data-cuenta-in]");
     if (greetName) greetName.textContent = name;
     if (signed) signed.hidden = !name;
-    keepFormsVisible();
+    showForms(!name);
   }
 
   function writeSession(session) {
