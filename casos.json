@@ -11,7 +11,7 @@
     "alt": "Mini, gata negra y blanca, tumbada en la clínica con una pata vendada y un cuenco de comida",
     "botones": [
       {
-        "texto": "Gastos veterinarios",
+        "texto": "Ir a la cesta",
         "enlace": "tienda.html?donar=10#cesta"
       }
     ]
