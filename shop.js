@@ -41,10 +41,7 @@
       group: "socio",
       kicker: "Socio",
       name: "Cuota mensual",
-      image: "assets/socios-colonia.jpg?v=carnet",
-      headline: "Invierno en la colonia.",
-      lede: "Hazte socio y que no les falte comida ni abrigo.",
-      funds: "Entra en el pienso y el veterinario de las cinco colonias.",
+      funds: "",
       optionPrefix: "",
       lots: [
         { id: "socio-5", label: "5 € al mes", name: "Socio, 5 € al mes", price: 5 },
@@ -242,10 +239,6 @@
 
   function productImage(p) {
     if (!p.image) return '<figure class="casa-photo casa-photo-vacia" aria-hidden="true"></figure>';
-    if (p.headline) {
-      return '<figure class="casa-photo socio-cartel"><img src="' + p.image + '" width="1045" height="1400" alt="">' +
-        '<figcaption><strong>' + p.headline + "</strong><span>" + p.lede + "</span></figcaption></figure>";
-    }
     return '<figure class="casa-photo"><img src="' + p.image + '" width="480" height="360" alt=""></figure>';
   }
 
@@ -317,11 +310,19 @@
     );
   }
 
-  function carnetHtml() {
-    return '<a class="carnet-banner" href="#socio">' +
-      "<p>¿Te gustan los gatos?<br>Únete al club.</p>" +
+  function carnetHtml(p) {
+    var options = p.lots.map(function (lot) {
+      return '<option value="' + lot.id + '">' + lot.label + "</option>";
+    }).join("");
+    return '<article class="casa product carnet-socio" id="socio">' +
+      '<div class="carnet-banner"><p>¿Te gustan los gatos?<br>Únete al club.</p>' +
       '<span class="carnet" aria-hidden="true"><img src="assets/mark.svg" width="64" height="64" alt="">' +
-      "<span><strong>Ojos de Gato</strong>Club de socios</span></span></a>";
+      "<span><strong>Ojos de Gato</strong>Club de socios</span></span></div>" +
+      buyRow(
+        '<label class="qty-pick"><span>Cuota</span><select data-lote>' + options + "</select></label>",
+        '<button class="btn btn-solid btn-comprar" type="button" data-add-lote>Hacerme socio</button>'
+      ) +
+      "</article>";
   }
 
   function renderCatalog() {
@@ -330,13 +331,14 @@
     root.innerHTML = CATALOG_GROUPS.map(function (group) {
       var items = PRODUCTS.filter(function (p) { return p.group === group.id && p.shop !== false; });
       if (!items.length && group.id !== "ropa") return "";
-      var body = items.length
+      var body = group.id === "socio"
+        ? items.map(carnetHtml).join("")
+        : items.length
         ? '<div class="catalog">' + items.map(cardHtml).join("") + "</div>"
         : '<p class="tienda-cat-vacia">Todavía no hay ropa.</p>';
       return (
         '<section class="tienda-cat" id="cat-' + group.id + '" aria-labelledby="cat-' + group.id + '-title">' +
         '<h3 id="cat-' + group.id + '-title">' + group.title + "</h3>" +
-        (group.id === "socio" ? carnetHtml() : "") +
         body +
         "</section>"
       );
