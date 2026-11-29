@@ -97,7 +97,7 @@
       kicker: "Ropa",
       name: "Camiseta Oreja cortada",
       price: 18,
-      image: "assets/camiseta-oreja.jpg?v=marca-izq",
+      image: "assets/camiseta-oreja.jpg?v=estampada-beige",
       funds: "",
       cta: "Comprar"
     },
