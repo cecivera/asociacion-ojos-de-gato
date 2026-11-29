@@ -1,86 +1,19 @@
 # Componentes
 
-Notas de uso extraídas de `index.html` + `styles.css`. Paleta: oliva `#867f4a` sobre papel blanco `#ffffff`.
+La documentación completa está en el [Storybook](https://storybook.asociacionojosdegato.com) y en [Figma](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=0-1). El texto sale de [storybook/docs/componentes.json](storybook/docs/componentes.json).
 
-## Marca
-
-- **Isotipo** (`marca/mark.svg`): gato con la oreja izquierda en corte recto, rotado ~17°. Relleno oliva, ojos en papel cálido `#f5f1eb`. Favicon y wordmark.
-- **Lockup** (`marca/logo.svg`): isotipo + «ASOCIACIÓN» en versales oliva + «Ojos de Gato».
-- **mikeli**: marca de las casitas (kicker en las fichas), no el nombre de la asociación.
-
-En la cabecera de la web el lockup es HTML (no el SVG): `Asociación` en 0.6rem / 700 / 0.16em, `Ojos de Gato` en ~1rem / 700.
-
-## Botones
-
-Base: **Evergreen DS**, componente Button, talla `sm`. Los colores siguen siendo los de la asociación (tinta y oliva), no la paleta de Evergreen. La tipo sigue siendo Plus Jakarta Sans.
-
-| Clase | Uso | Medida |
-| --- | --- | --- |
-| `.btn.btn-solid` | Acción principal | Fondo tinta `#2a2218`, texto blanco; hover oliva `#867f4a` |
-| `.btn.btn-line` | Acción secundaria | Contorno tinta; hover `#efe8de` |
-| `.btn.btn-sm` | Comprar en una ficha | Evergreen `size="sm"`: alto 28px, tipo 12px / 500, padding horizontal 10px. No se estira. |
-
-En la tienda el rótulo es solo «Comprar».
-
-## Cuenta
-
-Pestañas «Iniciar sesión» y «Crear cuenta» (`.cuenta-modes`). La activa es `.btn.btn-solid`; la otra, `.btn.btn-line`. En las dos, `.cuenta-social` muestra tres botones `.btn.btn-line` con el logo oficial de Google, Facebook y Apple. Sin formulario de correo ni de contraseña.
-
-```html
-<div class="cuenta-modes" role="tablist" aria-label="Cuenta">
-  <button class="btn btn-solid" type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="panel-login">Iniciar sesión</button>
-  <button class="btn btn-line" type="button" role="tab" id="tab-register" aria-selected="false" aria-controls="panel-register" tabindex="-1">Crear cuenta</button>
-</div>
-<div id="panel-login" role="tabpanel" aria-labelledby="tab-login">
-  <div class="cuenta-social">
-    <button class="btn btn-line" type="button" data-auth-provider="google">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
-      Google
-    </button>
-    <button class="btn btn-line" type="button" data-auth-provider="facebook">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-      Facebook
-    </button>
-    <button class="btn btn-line" type="button" data-auth-provider="apple">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
-      Apple
-    </button>
-  </div>
-</div>
-<div id="panel-register" role="tabpanel" aria-labelledby="tab-register" hidden>
-  <div class="cuenta-social">
-    <button class="btn btn-line" type="button" data-auth-provider="google">
-      <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
-      Google
-    </button>
-    <button class="btn btn-line" type="button" data-auth-provider="facebook">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-      Facebook
-    </button>
-    <button class="btn btn-line" type="button" data-auth-provider="apple">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
-      Apple
-    </button>
-  </div>
-</div>
-```
-
-
-## Navegación
-
-Cabecera `.bar`: wordmark a la izquierda, `Madrid` + anclas (`El corte`, `Colonias`, `Donar`) a la derecha. Enlace skip al contenido.
-
-## Texto
-
-- **Kicker** `.kicker`: 0.75rem, 700, 0.14em, mayúsculas, color oliva.
-- **Títulos** `h1`–`h3`: Plus Jakarta 700, tracking -0.03em.
-- **Entradilla** `.entradilla`: párrafo de arranque bajo el titular, máximo 38rem.
-
-## Listas
-
-- `.notes`: numeración oliva 01–04 (el corte).
-- `.steps` y `.vias`: tres columnas en ≥800px; borde superior tinta 2px.
-
-## Foto hero
-
-`.hero-photo` a lo ancho, foto entera (`object-fit: contain`), sin recortar las orejas.
+| Componente | Para qué | Código | Storybook | Figma |
+| --- | --- | --- | --- | --- |
+| Botón | Acciones de la web: comprar, hacerse socio, ver la cesta. | [historia](storybook/stories/boton.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-bot%C3%B3n--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-18) |
+| Ficha de producto | Ficha de la tienda: foto, nombre, precio, descripción y compra. | [historia](storybook/stories/ficha-producto.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-ficha-de-producto--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-41) |
+| Ficha / Casita Colonia | Casita de EPP para un gato de la calle, en seis colores. | [historia](storybook/stories/ficha-casita-colonia.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-ficha-casita-colonia--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-26) |
+| Ficha / Casitas para empresas | Lote de casitas con el logo de la empresa grabado en el tejado. | [historia](storybook/stories/ficha-casitas-empresas.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-ficha-casitas-para-empresas--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-34) |
+| Selector de color | Círculos pequeños para elegir el color de una casita. | [historia](storybook/stories/selector-color.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-selector-de-color--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=59-259) |
+| Cabecera | Cabecera con menú hamburguesa, logo, tienda, cesta y cuenta. | [historia](storybook/stories/cabecera.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-cabecera--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-45) |
+| Pie | Patrocinadores, llamadas a colaborar y enlaces legales. | [historia](storybook/stories/pie.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-pie--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-47) |
+| Caja socio y donación | Una sola caja para la cuota mensual y la donación única. | [historia](storybook/stories/caja-socio.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-caja-socio-y-donaci%C3%B3n--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-51) |
+| Formulario de contacto | Prepara un correo con el nombre, el motivo y el mensaje. | [historia](storybook/stories/contacto.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-formulario-de-contacto--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-53) |
+| Acceso a la cuenta | Inicio de sesión y alta, con redes sociales o correo. | [historia](storybook/stories/acceso.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-acceso-a-la-cuenta--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=62-14) |
+| Ficha de gato | Caso de un gato en tratamiento o en adopción. | [historia](storybook/stories/ficha-gato.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-ficha-de-gato--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-62) |
+| Chat de ayuda | Respuestas escritas por la asociación sobre las dudas habituales. | [historia](storybook/stories/chat.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-chat-de-ayuda--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=58-67) |
+| Botón de ayuda | Bocadillo oliva con el gato de la oreja cortada que abre el chat. | [historia](storybook/stories/boton-ayuda.stories.js) | [ver](https://storybook.asociacionojosdegato.com/?path=/docs/componentes-bot%C3%B3n-de-ayuda--docs) | [ver](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-Componentes?node-id=59-173) |

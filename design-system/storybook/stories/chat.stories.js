@@ -1,6 +1,7 @@
+import { documentacion } from "./doc.js";
 import chatJs from "../../../chat.js?raw";
 
-export default { title: "Componentes/Chat de ayuda", parameters: { layout: "fullscreen" } };
+export default { title: "Componentes/Chat de ayuda", parameters: { layout: "fullscreen", ...documentacion("chat") } };
 
 function chat(abierto, pregunta) {
   const marco = document.createElement("div");
@@ -17,8 +18,7 @@ function chat(abierto, pregunta) {
   });
   return marco;
 }
-export const Boton = () => chat(false);
-Boton.storyName = "Botón";
+export const Cerrado = () => chat(false);
 export const Abierto = () => chat(true);
 export const ConRespuesta = () => chat(true, "¿Cómo adopto?");
 ConRespuesta.storyName = "Con respuesta";

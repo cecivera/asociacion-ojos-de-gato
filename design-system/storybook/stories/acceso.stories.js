@@ -1,23 +1,8 @@
-import donar from "../../../donar.html?raw";
-import contacto from "../../../contacto.html?raw";
 import cuenta from "../../../cuenta.html?raw";
-import donarJs from "../../../donar.js?raw";
-import { trozo, caja, conScript } from "./web.js";
+import { trozo, caja } from "./web.js";
+import { documentacion } from "./doc.js";
 
-export default { title: "Componentes/Formularios" };
-
-function dona(modo) {
-  const el = trozo(donar, ".dona");
-  conScript(el, donarJs);
-  setTimeout(() => el.querySelector(`[data-modo="${modo}"]`)?.click(), 50);
-  return caja("420px", el);
-}
-export const SocioCadaMes = () => dona("mes");
-SocioCadaMes.storyName = "Socio: cada mes";
-export const DonacionUnica = () => dona("una");
-DonacionUnica.storyName = "Donación: una sola vez";
-
-export const Contacto = () => caja("560px", trozo(contacto, "#form-contacto"));
+export default { title: "Componentes/Acceso a la cuenta", parameters: documentacion("acceso") };
 
 function acceso(pestana) {
   const el = trozo(cuenta, ".acceso-panel");

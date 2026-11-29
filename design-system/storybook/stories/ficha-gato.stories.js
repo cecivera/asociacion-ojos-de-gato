@@ -1,7 +1,8 @@
+import { documentacion } from "./doc.js";
 import casosJs from "../../../casos.js?raw";
 import { conScript } from "./web.js";
 
-export default { title: "Componentes/Ficha de gato" };
+export default { title: "Componentes/Ficha de gato", parameters: documentacion("ficha-gato") };
 
 function casos(estado, abierta) {
   const s = document.createElement("section");

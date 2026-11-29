@@ -1,9 +1,10 @@
 import inicio from "../../../index.html?raw";
 import { trozo } from "./web.js";
+import { documentacion } from "./doc.js";
 
-export default { title: "Componentes/Navegación", parameters: { layout: "fullscreen" } };
-
-export const Cabecera = {
+export default {
+  title: "Componentes/Cabecera",
+  parameters: { layout: "fullscreen", ...documentacion("cabecera") },
   argTypes: { menuAbierto: { control: "boolean" } },
   args: { menuAbierto: false },
   render: ({ menuAbierto }) => {
@@ -16,5 +17,6 @@ export const Cabecera = {
     return marco;
   }
 };
-export const MenuAbierto = { ...Cabecera, name: "Menú abierto", args: { menuAbierto: true } };
-export const Pie = () => trozo(inicio, "footer.site-footer");
+
+export const Cerrado = { name: "Menú cerrado" };
+export const Abierto = { name: "Menú abierto", args: { menuAbierto: true } };

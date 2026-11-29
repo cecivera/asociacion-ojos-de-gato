@@ -6,6 +6,6 @@ export default {
   parameters: {
     layout: "padded",
     docs: { story: { inline: false, iframeHeight: 640 } },
-    options: { storySort: { order: ["Fundamentos", "Componentes"] } }
+    options: { storySort: { order: ["Fundamentos", "Componentes", ["Botón", "Selector de color", "Cabecera", "Pie", "*"]] } }
   }
 };

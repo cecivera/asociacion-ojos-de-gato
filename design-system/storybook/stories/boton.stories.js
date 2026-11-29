@@ -1,5 +1,8 @@
+import { documentacion } from "./doc.js";
+
 export default {
   title: "Componentes/Botón",
+  parameters: documentacion("boton"),
   argTypes: {
     variante: { control: "inline-radio", options: ["Principal", "Contorno"] },
     tamano: { control: "inline-radio", options: ["Normal", "Comprar"] },
