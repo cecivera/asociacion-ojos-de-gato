@@ -12,7 +12,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - Fotos reales. Sin maquetas dibujadas ni carteles ilustrados.
 - Los productos se ven **enteros**, nunca recortados.
 - No se repite la misma foto en varias páginas.
-- El logo de una empresa va integrado en el material: en el tejado de la casita, grabado y en blanco.
+- El logo de una empresa va integrado en el material: en el tejado de la casita, grabado. En blanco sobre las casitas negra y azul; en negro sobre verde, rosa, naranja y amarillo.
 
 - Donde hay una casita hay selector de color (verde primero y visible por defecto; después negro, azul, rosa, naranja y amarillo): círculos pequeños y delicados, sin texto; al elegir cambia solo la foto, nada se mueve.
 

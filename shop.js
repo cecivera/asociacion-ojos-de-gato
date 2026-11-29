@@ -16,7 +16,7 @@
   ];
   function casitaColors(negro, prefijo) {
     return COLORES.map(function (c) {
-      return { sufijo: c[0], label: c[1], hex: c[2], image: c[3] ? prefijo + c[3] + ".jpg?v=1" : negro };
+      return { sufijo: c[0], label: c[1], hex: c[2], image: c[3] ? prefijo + c[3] + ".jpg?v=3" : negro };
     });
   }
 

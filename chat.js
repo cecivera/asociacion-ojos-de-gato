@@ -98,7 +98,7 @@
   var titulo = crear("h2", "", "Ayuda");
   titulo.id = "chat-titulo";
   titulos.append(titulo, crear("p", "", "Asociación Ojos de Gato"));
-  var cerrar = crear("button", "chat-cerrar", "×");
+  var cerrar = crear("button", "chat-cerrar");
   cerrar.type = "button";
   cerrar.setAttribute("aria-label", "Cerrar la ayuda");
   cabecera.append(logo, titulos, cerrar);
