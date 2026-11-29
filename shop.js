@@ -21,6 +21,7 @@
       kicker: "Veterinario",
       name: "Cura veterinaria",
       price: 55,
+      image: "assets/vet-cura.jpg?v=vet-foto-650",
       funds: "Una consulta, vacuna o cura para un gato de las cinco colonias. Los 3.000 € al mes también cubren esto.",
       cta: "Comprar cura veterinaria"
     },
@@ -30,6 +31,7 @@
       kicker: "Veterinario",
       name: "Tests, antibióticos y vacunas",
       price: 70,
+      image: "assets/vet-tests.jpg?v=vet-foto-650",
       funds: "Tests, antibióticos y vacunas para un gato de las colonias.",
       cta: "Comprar tests, antibióticos y vacunas"
     },
@@ -397,7 +399,7 @@
 
   function paintPayMode() {
     document.querySelectorAll("[data-cart-pay]").forEach(function (btn) {
-      btn.textContent = "Pagar con tarjeta";
+      btn.textContent = "Pagar";
     });
     document.querySelectorAll("[data-pay-demo]").forEach(function (el) {
       el.hidden = true;
