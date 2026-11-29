@@ -2535,3 +2535,6 @@ form[data-otra-cantidad],
 #apadrina .caso-detalle { margin: 0 0 0.25rem; padding-top: 1rem; }
 .caso-importes { grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: left; }
 .caso-importes span { min-height: 3rem; }
+.caso-importes .caso-otra { position: static; opacity: 1; width: 100%; min-width: 0; min-height: 3rem; padding: 0 0.25rem; border: 1px solid var(--line); border-radius: 0; background: var(--paper); color: var(--ink); font: 700 0.875rem var(--sans); text-align: center; appearance: textfield; -moz-appearance: textfield; }
+.caso-otra::-webkit-inner-spin-button, .caso-otra::-webkit-outer-spin-button { -webkit-appearance: none; }
+.caso-importes .caso-otra:not(:placeholder-shown) { border-color: var(--olive); box-shadow: inset 0 0 0 2px var(--olive); }

@@ -12,7 +12,7 @@
     "botones": [
       {
         "texto": "Ir a la cesta",
-        "enlace": "tienda.html?donar=10#cesta"
+        "enlace": "tienda.html?donar=25#cesta"
       }
     ]
   },

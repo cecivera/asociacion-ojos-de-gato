@@ -10,7 +10,7 @@
   }[estado];
   var accion = {
     adopcion: ["Quiero adoptar", "contacto.html"],
-    tratamiento: ["Ir a la cesta", "tienda.html?donar=10#cesta"]
+    tratamiento: ["Ir a la cesta", "tienda.html?donar=25#cesta"]
   }[estado];
 
   function crear(etiqueta, clase, texto) {
@@ -33,18 +33,45 @@
   function importes(enlace, nombre) {
     var caja = crear("fieldset", "dona-cuotas caso-importes");
     caja.append(crear("legend", "", "Elige un importe"));
-    [5, 10, 30, 50].forEach(function (euros) {
+    var otra = crear("input", "caso-otra");
+    otra.type = "number";
+    otra.inputMode = "numeric";
+    otra.min = "1";
+    otra.max = "500";
+    otra.step = "1";
+    otra.placeholder = "Otra €";
+    otra.setAttribute("aria-label", "Otra cantidad en euros, de 1 a 500");
+    function poner(euros) { enlace.href = "tienda.html?donar=" + euros + "#cesta"; }
+    var opciones = [5, 25, 50].map(function (euros) {
       var etiqueta = crear("label");
       var opcion = crear("input");
       opcion.type = "radio";
       opcion.name = nombre;
-      opcion.checked = euros === 10;
+      opcion.value = String(euros);
+      opcion.checked = euros === 25;
       opcion.addEventListener("change", function () {
-        enlace.href = "tienda.html?donar=" + euros + "#cesta";
+        otra.value = "";
+        otra.setCustomValidity("");
+        poner(euros);
       });
       etiqueta.append(opcion, crear("span", "", euros + " €"));
       caja.append(etiqueta);
+      return opcion;
     });
+    otra.addEventListener("input", function () {
+      otra.setCustomValidity("");
+      opciones.forEach(function (o) { o.checked = !otra.value && o.value === "25"; });
+      poner(otra.value || 25);
+    });
+    // Un importe fuera de rango no pasa a la cesta: se avisa en el propio campo.
+    enlace.addEventListener("click", function (event) {
+      if (otra.validity.valid) return;
+      event.preventDefault();
+      otra.setCustomValidity("Escribe un importe entero entre 1 y 500 €.");
+      otra.reportValidity();
+    });
+    caja.append(otra);
+    poner(25);
     return caja;
   }
   function galeria(caso, fotos) {
