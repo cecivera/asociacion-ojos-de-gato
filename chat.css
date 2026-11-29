@@ -3,26 +3,28 @@
   right: 16px;
   bottom: 16px;
   z-index: 17;
-  width: 104px;
-  height: 48px;
-  border: 1px solid var(--ink);
-  border-radius: 0;
-  background: var(--ink);
-  color: #ffffff;
-  font: 600 1rem var(--sans);
+  width: 64px;
+  height: 72px;
+  padding: 0;
+  border: 0;
+  background: url("assets/chat-gato.svg") center / contain no-repeat;
   cursor: pointer;
-  box-shadow: 0 8px 24px rgb(42 34 24 / 0.18);
+  filter: drop-shadow(0 8px 16px rgb(42 34 24 / 0.24));
+  transition: transform 0.15s;
 }
+.chat-boton:hover { transform: translateY(-4px); }
+.chat-boton[aria-expanded="true"] { background-image: url("assets/chat-cerrar.svg"); }
+@media (prefers-reduced-motion: reduce) { .chat-boton { transition: none; } }
 .chat {
   position: fixed;
   right: 16px;
-  bottom: 72px;
+  bottom: 96px;
   z-index: 31; /* por encima de la cabecera */
   display: flex;
   flex-direction: column;
   width: min(384px, calc(100vw - 32px));
-  height: min(560px, calc(100vh - 96px));
-  height: min(560px, calc(100dvh - 96px));
+  height: min(560px, calc(100vh - 120px));
+  height: min(560px, calc(100dvh - 120px));
   border: 1px solid var(--line);
   background: var(--paper);
   box-shadow: 0 16px 48px rgb(42 34 24 / 0.18);

@@ -75,8 +75,10 @@
     return mejor;
   }
 
-  var boton = crear("button", "chat-boton", "Ayuda");
+  var boton = crear("button", "chat-boton");
   boton.type = "button";
+  boton.title = "Ayuda";
+  boton.setAttribute("aria-label", "Abrir la ayuda");
   boton.setAttribute("aria-expanded", "false");
   boton.setAttribute("aria-controls", "chat");
 
@@ -151,7 +153,7 @@
   function abrir(si) {
     panel.hidden = !si;
     boton.setAttribute("aria-expanded", String(si));
-    boton.textContent = si ? "Cerrar" : "Ayuda";
+    boton.setAttribute("aria-label", si ? "Cerrar la ayuda" : "Abrir la ayuda");
     if (si && window.matchMedia("(pointer: fine)").matches) campo.focus();
   }
 
