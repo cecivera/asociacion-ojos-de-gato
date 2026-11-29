@@ -2,6 +2,12 @@
 
 Iconos, marca, fuentes y tokens de color de la asociación. Extraídos de la web (`styles.css`) para no dejar solo un volcado de archivos.
 
+## Figma
+
+| Archivo | Contenido | En el repositorio |
+| --- | --- | --- |
+| [OG — icons](https://www.figma.com/design/4bW9ViPmg7yKE36xjoZrnP/OG-%E2%80%94-icons?node-id=1-7) | 16 iconos Lucide, 24 × 24, trazo oliva | `icons/` y `../assets/icons/` |
+
 ## Color
 
 | Token | Hex | Uso |
@@ -50,3 +56,16 @@ Trazo oliva `#867f4a`, set Lucide recortado a lo que usa la asociación (colonia
 ## Componentes
 
 Ver `components.md`: botones sólido/línea, pestañas, kickers, listas numeradas, cabecera.
+
+## Storybook
+
+Componentes y fundamentos de la web, generados desde sus propios archivos.
+
+```sh
+cd design-system/storybook
+npm install
+npm run storybook
+```
+
+Se abre en http://localhost:6006. No se publica con la web.
+

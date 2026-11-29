@@ -1,0 +1,19 @@
+import casosJs from "../../../casos.js?raw";
+import { conScript } from "./web.js";
+
+export default { title: "Componentes/Ficha de gato" };
+
+function casos(estado, abierta) {
+  const s = document.createElement("section");
+  s.className = "casos";
+  s.dataset.estado = estado;
+  s.innerHTML = '<ul class="casos-lista"></ul>';
+  conScript(s, casosJs);
+  if (abierta) setTimeout(() => s.querySelector(".caso-mas")?.click(), 600);
+  return s;
+}
+export const Tratamiento = () => casos("tratamiento", false);
+export const TratamientoAbierta = () => casos("tratamiento", true);
+TratamientoAbierta.storyName = "Tratamiento abierta";
+export const AdopcionEjemplo = () => casos("adopcion", false);
+AdopcionEjemplo.storyName = "Adopción (ejemplo)";

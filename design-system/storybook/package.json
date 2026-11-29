@@ -1,0 +1,16 @@
+{
+  "name": "ojos-de-gato-storybook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build": "storybook build -o dist"
+  },
+  "devDependencies": {
+    "@storybook/addon-a11y": "^10.6.9",
+    "@storybook/addon-docs": "^10.6.9",
+    "@storybook/html-vite": "^10.6.9",
+    "storybook": "^10.6.9",
+    "vite": "^8.4.0"
+  }
+}
