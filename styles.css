@@ -920,9 +920,23 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   text-align: center;
 }
 .sponsor-strip > .btn,
-.sponsor-strip > .hero-actions {
+.sponsor-strip > .hero-actions,
+.sponsor-strip > .sponsor-links {
   align-self: center;
-  margin: 2.5rem 0 0;
+  margin: 4.5rem 0 0.5rem;
+}
+.sponsor-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem 2rem;
+  margin: 0;
+  font-size: 1rem;
+}
+.sponsor-links a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 .sponsor-strip > .hero-actions {
   display: flex;

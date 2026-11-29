@@ -12,7 +12,8 @@
       kicker: "Comida",
       name: "Saco de pienso 15 kg",
       price: 28,
-      funds: "Cubre aproximadamente una semana de comida en una colonia de Valdezarza, Canillas o el Parque Juan Carlos I.",
+      image: "assets/ownat-saco.jpg?v=ownat-690",
+      funds: "Ownat Classic, 15 kg. Cubre aproximadamente una semana de comida en una colonia de Valdezarza, Canillas o el Parque Juan Carlos I.",
       cta: "Comprar saco de pienso"
     },
     {
@@ -63,10 +64,9 @@
     {
       id: "casitas-lote",
       group: "casitas",
-      shop: false,
       kicker: "Para empresas",
       name: "Casitas para calles y parques",
-      image: "assets/casita-real.jpg?v=casita-real-540",
+      image: "assets/casita-shoplane.jpg?v=shoplane-690",
       funds: "El logo de quien compra va en cada casa mikeli. Se colocan en aceras, solares y parques. El importe se destina a las colonias.",
       cta: "Pedir lote",
       lots: [
