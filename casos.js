@@ -10,7 +10,7 @@
   }[estado];
   var accion = {
     adopcion: ["Quiero adoptar", "contacto.html"],
-    tratamiento: ["Donar", "donar.html#donacion"]
+    tratamiento: ["Quiero ayudar", "donar.html#donacion"]
   }[estado];
 
   function crear(etiqueta, clase, texto) {
@@ -29,18 +29,70 @@
     li.append(crear("p", "", vacio[0]), boton(vacio[1], vacio[2]));
     lista.replaceChildren(li);
   }
-  function tarjeta(caso) {
-    var li = crear("li", "caso");
-    if (caso.foto) {
+  function galeria(caso, fotos) {
+    var caja = crear("div", "caso-galeria");
+    var pista = crear("div", "caso-pista");
+    fotos.forEach(function (foto, i) {
       var img = crear("img");
-      img.src = caso.foto;
-      img.alt = caso.alt || caso.nombre;
+      img.src = foto;
+      img.alt = (caso.alt || caso.nombre) + (fotos.length > 1 ? " (foto " + (i + 1) + " de " + fotos.length + ")" : "");
       img.loading = "lazy";
-      li.append(img);
+      img.hidden = i > 0;
+      pista.append(img);
+    });
+    caja.append(pista);
+    if (fotos.length < 2) return caja;
+
+    var actual = 0;
+    var puntos = crear("div", "caso-puntos");
+    function ver(n) {
+      actual = (n + fotos.length) % fotos.length;
+      pista.querySelectorAll("img").forEach(function (img, i) { img.hidden = i !== actual; });
+      Array.prototype.forEach.call(puntos.children, function (p, i) { p.setAttribute("aria-current", String(i === actual)); });
     }
+    [["caso-antes", "‹", "Foto anterior", -1], ["caso-despues", "›", "Foto siguiente", 1]].forEach(function (f) {
+      var b = crear("button", "caso-flecha " + f[0], f[1]);
+      b.type = "button";
+      b.setAttribute("aria-label", f[2] + " de " + caso.nombre);
+      b.addEventListener("click", function () { ver(actual + f[3]); });
+      pista.append(b);
+    });
+    fotos.forEach(function (_, i) {
+      var punto = crear("button", "caso-punto");
+      punto.type = "button";
+      punto.setAttribute("aria-label", "Ver foto " + (i + 1));
+      punto.addEventListener("click", function () { ver(i); });
+      puntos.append(punto);
+    });
+    caja.append(puntos);
+    ver(0);
+    return caja;
+  }
+  function tarjeta(caso, indice) {
+    var li = crear("li", "caso");
+    var fotos = caso.fotos || (caso.foto ? [caso.foto] : []);
+    if (fotos.length) li.append(galeria(caso, fotos));
     var cuerpo = crear("div", "caso-cuerpo");
-    cuerpo.append(crear("h2", "", caso.nombre), crear("p", "", caso.historia));
-    cuerpo.append(boton(accion[0], accion[1]));
+    cuerpo.append(crear("h2", "", caso.nombre));
+    if (caso.resumen) cuerpo.append(crear("p", "caso-resumen", caso.resumen));
+
+    var detalle = crear("div", "caso-detalle");
+    detalle.id = "caso-" + estado + "-" + indice;
+    detalle.hidden = true;
+    detalle.append(crear("p", "", caso.historia));
+    if (caso.coste) detalle.append(crear("p", "caso-coste", "Coste estimado del tratamiento: " + caso.coste.toLocaleString("es-ES", { useGrouping: "always" }) + " €"));
+    detalle.append(boton(accion[0] + " a " + caso.nombre, accion[1]));
+
+    var mas = crear("button", "caso-mas", "Ver más");
+    mas.type = "button";
+    mas.setAttribute("aria-expanded", "false");
+    mas.setAttribute("aria-controls", detalle.id);
+    mas.addEventListener("click", function () {
+      detalle.hidden = !detalle.hidden;
+      mas.setAttribute("aria-expanded", String(!detalle.hidden));
+      mas.textContent = detalle.hidden ? "Ver más" : "Ver menos";
+    });
+    cuerpo.append(mas, detalle);
     li.append(cuerpo);
     return li;
   }

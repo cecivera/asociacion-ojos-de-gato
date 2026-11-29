@@ -1,18 +1,23 @@
 # Publicar un gato
 
-Cada gato es un bloque en `casos.json`. La foto va en `assets/casos/`.
+Cada gato es un bloque en `casos.json`. Las fotos van en `assets/casos/`.
 
 ```json
 [
   {
-    "estado": "adopcion",
+    "estado": "tratamiento",
     "nombre": "Nombre del gato",
-    "historia": "Edad, carácter y lo que necesita.",
-    "foto": "assets/casos/nombre.jpg",
-    "alt": "Descripción corta de la foto"
+    "resumen": "Una línea que se ve siempre.",
+    "historia": "El texto que aparece al pulsar «Ver más».",
+    "coste": 300,
+    "fotos": ["assets/casos/nombre-1.jpg", "assets/casos/nombre-2.jpg"],
+    "alt": "Descripción corta del gato"
   }
 ]
 ```
 
-`estado` puede ser `adopcion` o `tratamiento`. Para retirar un caso, borra su bloque.
+- `estado`: `adopcion` o `tratamiento`.
+- `coste` es opcional, en euros y sin puntos.
+- Para retirar un caso, borra su bloque.
+
 Publica solo gatos y datos reales, y nunca datos personales de quien adopta o acoge.

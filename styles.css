@@ -2503,11 +2503,26 @@ form[data-otra-cantidad],
 .casos-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
 .casos-vacio { grid-column: 1 / -1; padding: clamp(2rem, 6vw, 3.5rem) 1.5rem; background: var(--olive-50); text-align: center; }
 .casos-vacio p { margin: 0 0 1.5rem; }
-.caso { display: flex; flex-direction: column; border: 1px solid var(--line); }
-.caso img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
-.caso-cuerpo { display: flex; flex: 1; flex-direction: column; padding: 1.5rem; }
-.caso h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
-.caso p { margin: 0 0 1.5rem; }
-.caso-boton { display: inline-flex; align-items: center; justify-content: center; align-self: stretch; min-height: 3.25rem; margin-top: auto; padding: 0 1.5rem; background: var(--olive); color: var(--olive-ink); font-weight: 700; text-decoration: none; }
-.casos-vacio .caso-boton { align-self: center; }
+.casos-lista { align-items: start; }
+.caso { display: flex; flex-direction: column; border: 1px solid var(--line); background: var(--paper); }
+.caso [hidden] { display: none !important; }
+.caso-pista { position: relative; }
+.caso-pista img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.caso-flecha { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; background: rgba(255, 255, 255, 0.9); color: var(--ink); font-size: 1.6rem; line-height: 1; cursor: pointer; }
+.caso-antes { left: 0.75rem; }
+.caso-despues { right: 0.75rem; }
+.caso-puntos { display: flex; justify-content: center; padding-top: 0.5rem; }
+.caso-punto { width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer; }
+.caso-punto::before { content: ""; display: block; width: 8px; height: 8px; margin: auto; border-radius: 50%; background: var(--line); }
+.caso-punto[aria-current="true"]::before { background: var(--olive); }
+.caso-cuerpo { display: flex; flex-direction: column; align-items: center; padding: 1.25rem 1.5rem 1.5rem; text-align: center; }
+.caso h2 { margin: 0 0 0.5rem; font-size: 1.5rem; }
+.caso-resumen { margin: 0 0 0.5rem; color: var(--muted); }
+.caso-mas { min-height: 44px; margin-top: 0.75rem; padding: 0 1.75rem; border: 1px solid var(--olive); background: var(--paper); color: var(--ink); font: 600 0.95rem var(--sans); cursor: pointer; }
+.caso-mas:hover { background: var(--olive-50); }
+.caso-detalle { align-self: stretch; margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); text-align: left; }
+.caso-detalle p { margin: 0 0 1rem; white-space: pre-line; }
+.caso-coste { font-weight: 700; }
+.caso-boton { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 3.25rem; padding: 0 1.5rem; background: var(--olive); color: var(--olive-ink); font-weight: 700; text-decoration: none; }
+.casos-vacio .caso-boton { width: auto; }
 .caso-boton:hover { background: var(--ink); }
