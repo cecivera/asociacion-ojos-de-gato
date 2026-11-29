@@ -1051,34 +1051,6 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   color: var(--olive);
   border-color: var(--olive);
 }
-.sponsor-list a.sponsor-mikeli,
-.sponsor-list a.sponsor-mikeli:hover,
-.sponsor-list a.sponsor-mikeli:focus,
-.sponsor-list a.sponsor-mikeli:focus-visible,
-.sponsor-list a.sponsor-mikeli[aria-current="page"],
-.sponsor-list a[href="sponsor-mikeli.html"],
-.sponsor-list a[href="sponsor-mikeli.html"]:hover,
-.sponsor-list a[href="sponsor-mikeli.html"]:focus,
-.sponsor-list a[href="sponsor-mikeli.html"]:focus-visible,
-.sponsor-list a[href="sponsor-mikeli.html"][aria-current="page"] {
-  border: 0 !important;
-  outline: none;
-  box-shadow: none;
-  background: #fff;
-}
-.sponsor-list a.sponsor-mikeli svg,
-.sponsor-list a.sponsor-mikeli svg rect,
-.sponsor-list a.sponsor-mikeli img {
-  border-style: none;
-  border-width: 0;
-  outline-style: none;
-  outline-width: 0;
-  box-shadow: none;
-}
-.sponsor-list a.sponsor-mikeli svg rect {
-  stroke: none;
-  stroke-width: 0;
-}
 .sponsor-slots {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1849,23 +1821,6 @@ form[data-otra-cantidad] {
   align-self: flex-end !important;
 }
 
-/* casas mikeli: fondo blanco y sin raya. Gana a la lista y al foco. El resto de sponsors no cambia. */
-.sponsor-list a.sponsor-mikeli,
-.sponsor-list a.sponsor-mikeli:hover,
-.sponsor-list a.sponsor-mikeli:focus,
-.sponsor-list a.sponsor-mikeli:focus-visible,
-.sponsor-list a.sponsor-mikeli[aria-current="page"],
-.sponsor-list a[href="sponsor-mikeli.html"],
-.sponsor-list a[href="sponsor-mikeli.html"]:hover,
-.sponsor-list a[href="sponsor-mikeli.html"]:focus,
-.sponsor-list a[href="sponsor-mikeli.html"]:focus-visible,
-.sponsor-list a[href="sponsor-mikeli.html"][aria-current="page"] {
-  border: 0 !important;
-  outline: none !important;
-  box-shadow: none !important;
-  background: #fff !important;
-}
-
 .compras .hero-actions {
   display: flex !important;
   flex-direction: row !important;
@@ -2560,3 +2515,8 @@ form[data-otra-cantidad],
 .ficha-colores input:focus-visible + span { outline: 2px solid var(--olive); outline-offset: 3px; }
 /* La casita está a la derecha de la foto: así se ve entera. */
 .tienda-cat #casita-colonia .casa-photo img { object-position: 82% center; }
+
+.sponsor-marca { margin: 0 0 24px; }
+.sponsor-marca img { display: block; width: 360px; max-width: calc(100% + 43px); height: auto; margin-left: -43px; }
+.sponsor-lema { margin: 0 0 24px; font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 700; letter-spacing: -0.02em; }
+

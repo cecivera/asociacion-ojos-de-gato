@@ -16,6 +16,8 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 
 - Donde hay una casita hay selector de color (verde primero y visible por defecto; después negro, azul, rosa, naranja y amarillo): círculos pequeños y delicados, sin texto; al elegir cambia solo la foto, nada se mueve. En la tienda, el lote para empresas sale en negro (primero en su selector) para no repetir el verde de la ficha de al lado.
 
+- Logo de Mikeli: el principal en su página, con «Mikeli. Design to care.»; el horizontal en el pie, sin caja de fondo. La web es mikeli.store (sin enlace todavía y sin correo).
+
 ## Ropa
 - Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.
 - Calcetines: gatitos ilustrados con la oreja izquierda cortada y etiqueta sin la cabeza de arriba.
