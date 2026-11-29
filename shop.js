@@ -12,7 +12,7 @@
       kicker: "Ownat",
       name: "Saco de pienso 15 kg",
       price: 28,
-      image: "assets/ownat-saco.jpg?v=ownat-blanco",
+      image: "assets/ownat-saco.jpg?v=ownat-centro",
       funds: "Es la marca que compramos para los gatos a Elavet. Un saco de 15 kg cubre aproximadamente una semana en una colonia.",
       cta: "Comprar saco de pienso"
     },
