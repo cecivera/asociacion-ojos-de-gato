@@ -41,6 +41,9 @@
       group: "socio",
       kicker: "Socio",
       name: "Cuota mensual",
+      image: "assets/socios-colonia.jpg?v=carnet",
+      headline: "Invierno en la colonia.",
+      lede: "Hazte socio y que no les falte comida ni abrigo.",
       funds: "Entra en el pienso y el veterinario de las cinco colonias.",
       optionPrefix: "",
       lots: [
@@ -84,8 +87,8 @@
       kicker: "Ropa",
       name: "Camiseta Ojos de Gato",
       price: 18,
-      image: "assets/camiseta-sagrados.jpg?v=marca-izq",
-      funds: "Hasta que no hayas amado a un animal, una parte de tu alma permanece dormida. Anatole France. El importe entra en las colonias.",
+      image: "assets/camiseta-sagrados.jpg?v=sin-texto",
+      funds: "",
       cta: "Comprar"
     },
     {
@@ -95,7 +98,7 @@
       name: "Camiseta Oreja cortada",
       price: 18,
       image: "assets/camiseta-oreja.jpg?v=marca-izq",
-      funds: "La grandeza de una nación se juzga por cómo trata a sus animales. El importe entra en las colonias.",
+      funds: "",
       cta: "Comprar"
     },
     {
@@ -104,8 +107,8 @@
       kicker: "Ropa",
       name: "Sudadera Colonia",
       price: 35,
-      image: "assets/sudadera-sagrados.jpg?v=marca-izq",
-      funds: "Hasta que no hayas amado a un animal, una parte de tu alma permanece dormida. Anatole France. El importe entra en las colonias.",
+      image: "assets/sudadera-sagrados.jpg?v=sin-texto",
+      funds: "",
       cta: "Comprar"
     },
     {
@@ -114,8 +117,8 @@
       kicker: "Ropa",
       name: "Calcetines",
       price: 8,
-      image: "assets/calcetines-gatitos.jpg?v=marca-izq",
-      funds: "El icono de la asociación, con la oreja izquierda cortada. El importe entra en las colonias.",
+      image: "assets/calcetines-gatitos.jpg?v=sin-texto",
+      funds: "",
       cta: "Comprar"
     }
   ];
@@ -239,6 +242,10 @@
 
   function productImage(p) {
     if (!p.image) return '<figure class="casa-photo casa-photo-vacia" aria-hidden="true"></figure>';
+    if (p.headline) {
+      return '<figure class="casa-photo socio-cartel"><img src="' + p.image + '" width="1045" height="1400" alt="">' +
+        '<figcaption><strong>' + p.headline + "</strong><span>" + p.lede + "</span></figcaption></figure>";
+    }
     return '<figure class="casa-photo"><img src="' + p.image + '" width="480" height="360" alt=""></figure>';
   }
 
@@ -284,7 +291,7 @@
         productImage(p) +
         '<div class="casa-body">' +
         '<div class="ficha-head"><h3>' + p.name + '</h3><p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p></div>" +
-        '<p class="casa-story">' + p.funds + "</p>" +
+        (p.funds ? '<p class="casa-story">' + p.funds + "</p>" : "") +
         chipsHtml(p) +
         buyRow(
           '<label class="qty-pick"><span>Cantidad</span><select data-lote>' + options + "</select></label>",
@@ -301,13 +308,20 @@
       productImage(p) +
       '<div class="casa-body">' +
       '<div class="ficha-head"><h3>' + p.name + '</h3><p class="casa-price">' + money(p.price) + "</p></div>" +
-      '<p class="casa-story">' + p.funds + "</p>" +
+      (p.funds ? '<p class="casa-story">' + p.funds + "</p>" : "") +
       chipsHtml(p) +
       (p.soldOut
         ? '<p class="casa-sold-note">Ya no hay</p>' + sold
         : buyRow(qtySelect(), sold)) +
       "</div></article>"
     );
+  }
+
+  function carnetHtml() {
+    return '<a class="carnet-banner" href="#socio">' +
+      "<p>¿Te gustan los gatos?<br>Únete al club.</p>" +
+      '<span class="carnet" aria-hidden="true"><img src="assets/mark.svg" width="64" height="64" alt="">' +
+      "<span><strong>Ojos de Gato</strong>Club de socios</span></span></a>";
   }
 
   function renderCatalog() {
@@ -322,6 +336,7 @@
       return (
         '<section class="tienda-cat" id="cat-' + group.id + '" aria-labelledby="cat-' + group.id + '-title">' +
         '<h3 id="cat-' + group.id + '-title">' + group.title + "</h3>" +
+        (group.id === "socio" ? carnetHtml() : "") +
         body +
         "</section>"
       );
