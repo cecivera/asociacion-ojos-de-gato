@@ -17,6 +17,16 @@
       cta: "Comprar saco de pienso"
     },
     {
+      id: "latas",
+      group: "comida",
+      kicker: "Leonardo",
+      name: "Latas Pura ave, 24 × 400 g",
+      price: 52,
+      image: "assets/leonardo-lata.jpg?v=1",
+      funds: "Comida húmeda sin cereales para los gatos de las colonias.",
+      cta: "Comprar latas"
+    },
+    {
       id: "veterinario",
       group: "veterinario",
       kicker: "Veterinario",

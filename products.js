@@ -1,6 +1,7 @@
 /** Server-side catalog. Prices in euros; Checkout converts to cents. Never trust the browser. */
 export const PRODUCTS = {
   pienso: { name: "Saco de pienso 15 kg", price: 28, kind: "Comida" },
+  latas: { name: "Latas Pura ave, 24 × 400 g", price: 52, kind: "Comida" },
   clinica: { name: "Tests, antibióticos y vacunas", price: 70, kind: "Veterinario" },
   donacion: {
     name: "Quiero colaborar con otra cantidad",
