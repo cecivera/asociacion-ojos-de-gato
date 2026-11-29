@@ -20,6 +20,13 @@
     });
   }
 
+  // El primer color de la lista es el que se ve al abrir la ficha.
+  function primero(nombre, colores) {
+    var sufijo = nombre === "-negro" ? "" : nombre;
+    return colores.filter(function (c) { return c.sufijo === sufijo; })
+      .concat(colores.filter(function (c) { return c.sufijo !== sufijo; }));
+  }
+
   var PRODUCTS = [
     {
       id: "pienso",
@@ -109,7 +116,8 @@
       kicker: "Para empresas",
       name: "Casitas para calles y parques",
       image: "assets/casita-shoplane.jpg?v=tejado",
-      colors: casitaColors("assets/casita-shoplane.jpg?v=tejado", "assets/casita-shoplane-"),
+      // En la tienda sale en negro, para no repetir el verde de la ficha de al lado.
+      colors: primero("-negro", casitaColors("assets/casita-shoplane.jpg?v=tejado", "assets/casita-shoplane-")),
       funds: "El logo de quien compra va en cada casa mikeli. Se colocan en aceras, solares y parques. El importe se destina a las colonias.",
       cta: "Pedir lote",
       lots: [
@@ -366,7 +374,7 @@
     var card = document.querySelector(".pack-catalog #casitas-lote");
     var product = PRODUCTS.filter(function (p) { return p.id === "casitas-lote"; })[0];
     var row = card && card.querySelector(".compra-row");
-    if (row && product) row.insertAdjacentHTML("beforebegin", colorHtml(product));
+    if (row && product) row.insertAdjacentHTML("beforebegin", colorHtml({ id: product.id, colors: primero("-verde", product.colors) }));
   }
 
   function cardHtml(p) {

@@ -14,7 +14,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - No se repite la misma foto en varias páginas.
 - El logo de una empresa va integrado en el material: en el tejado de la casita, grabado. En blanco sobre las casitas negra y azul; en negro sobre verde, rosa, naranja y amarillo.
 
-- Donde hay una casita hay selector de color (verde primero y visible por defecto; después negro, azul, rosa, naranja y amarillo): círculos pequeños y delicados, sin texto; al elegir cambia solo la foto, nada se mueve.
+- Donde hay una casita hay selector de color (verde primero y visible por defecto; después negro, azul, rosa, naranja y amarillo): círculos pequeños y delicados, sin texto; al elegir cambia solo la foto, nada se mueve. En la tienda, el lote para empresas sale en negro (primero en su selector) para no repetir el verde de la ficha de al lado.
 
 ## Ropa
 - Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.

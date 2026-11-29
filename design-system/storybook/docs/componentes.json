@@ -1,119 +1,337 @@
 {
   "boton": {
-    "figma": "Botón", "titulo": "Componentes/Botón", "archivo": "boton.stories.js",
+    "figma": "Botón",
+    "titulo": "Componentes/Botón",
+    "archivo": "boton.stories.js",
     "resumen": "Acciones de la web: comprar, hacerse socio, ver la cesta.",
-    "uso": ["Principal: la acción más importante de la zona.", "Contorno: la acción secundaria.", "Texto corto, siempre en una línea."],
-    "variantes": ["Variante: Principal o Contorno.", "Tamaño: Normal o Comprar.", "Estado: Normal o Deshabilitado."],
-    "comportamiento": ["El principal pasa de tinta a oliva al pasar el ratón.", "Dentro de una ficha de la tienda, «Comprar» es oliva y pasa a tinta.", "Esquinas rectas."],
-    "accesibilidad": ["Altura mínima de 44 px.", "Usa el elemento button o un enlace, según la acción."],
-    "codigo": ["styles.css"]
+    "uso": [
+      "Principal: la acción más importante de la zona.",
+      "Contorno: la acción secundaria.",
+      "Texto corto, siempre en una línea."
+    ],
+    "variantes": [
+      "Variante: Principal o Contorno.",
+      "Tamaño: Normal o Comprar.",
+      "Estado: Normal o Deshabilitado."
+    ],
+    "comportamiento": [
+      "El principal pasa de tinta a oliva al pasar el ratón.",
+      "Dentro de una ficha de la tienda, «Comprar» es oliva y pasa a tinta.",
+      "Esquinas rectas."
+    ],
+    "accesibilidad": [
+      "Altura mínima de 44 px.",
+      "Usa el elemento button o un enlace, según la acción."
+    ],
+    "codigo": [
+      "styles.css"
+    ]
   },
   "ficha-producto": {
-    "figma": "Ficha de producto", "titulo": "Componentes/Ficha de producto", "archivo": "ficha-producto.stories.js",
+    "figma": "Ficha de producto",
+    "titulo": "Componentes/Ficha de producto",
+    "archivo": "ficha-producto.stories.js",
     "resumen": "Ficha de la tienda: foto, nombre, precio, descripción y compra.",
-    "uso": ["Comida, veterinario, apadrinamiento, ropa y carnet de socio.", "La ropa no lleva frases ni descripción.", "El producto se ve entero en la foto."],
-    "variantes": ["Tipo: Comida, Veterinario, Apadrinar, Ropa o Carnet de socio."],
-    "comportamiento": ["Al comprar, el botón muestra «Ya está» y el artículo entra en la cesta.", "En Apadrinar y en el carnet, la cuota se elige en un desplegable.", "El pago online todavía no está disponible."],
-    "accesibilidad": ["Cada desplegable tiene su etiqueta visible."],
-    "codigo": ["shop.js", "products.js", "styles.css"]
+    "uso": [
+      "Comida, veterinario, apadrinamiento, ropa y carnet de socio.",
+      "La ropa no lleva frases ni descripción.",
+      "El producto se ve entero en la foto."
+    ],
+    "variantes": [
+      "Tipo: Comida, Veterinario, Apadrinar, Ropa o Carnet de socio."
+    ],
+    "comportamiento": [
+      "Al comprar, el botón muestra «Ya está» y el artículo entra en la cesta.",
+      "En Apadrinar y en el carnet, la cuota se elige en un desplegable.",
+      "El pago online todavía no está disponible."
+    ],
+    "accesibilidad": [
+      "Cada desplegable tiene su etiqueta visible."
+    ],
+    "codigo": [
+      "shop.js",
+      "products.js",
+      "styles.css"
+    ]
   },
   "ficha-casita-colonia": {
-    "figma": "Ficha / Casita Colonia", "titulo": "Componentes/Ficha Casita Colonia", "archivo": "ficha-casita-colonia.stories.js",
+    "figma": "Ficha / Casita Colonia",
+    "titulo": "Componentes/Ficha Casita Colonia",
+    "archivo": "ficha-casita-colonia.stories.js",
     "resumen": "Casita de EPP para un gato de la calle, en seis colores.",
-    "uso": ["En la tienda, en la sección Casitas."],
-    "variantes": ["Color: Verde (por defecto), Negro, Azul, Rosa, Naranja o Amarillo."],
-    "comportamiento": ["Al elegir un color cambia solo la foto; nada se mueve.", "La cesta guarda el color elegido. El precio es el mismo."],
-    "accesibilidad": ["El selector son botones de opción con el nombre del color.", "Se puede usar con las flechas del teclado."],
-    "codigo": ["shop.js", "products.js", "styles.css"]
+    "uso": [
+      "En la tienda, en la sección Casitas."
+    ],
+    "variantes": [
+      "Color: Verde (por defecto), Negro, Azul, Rosa, Naranja o Amarillo."
+    ],
+    "comportamiento": [
+      "Al elegir un color cambia solo la foto; nada se mueve.",
+      "La cesta guarda el color elegido. El precio es el mismo."
+    ],
+    "accesibilidad": [
+      "El selector son botones de opción con el nombre del color.",
+      "Se puede usar con las flechas del teclado."
+    ],
+    "codigo": [
+      "shop.js",
+      "products.js",
+      "styles.css"
+    ]
   },
   "ficha-casitas-empresas": {
-    "figma": "Ficha / Casitas para empresas", "titulo": "Componentes/Ficha Casitas para empresas", "archivo": "ficha-casitas-empresas.stories.js",
+    "figma": "Ficha / Casitas para empresas",
+    "titulo": "Componentes/Ficha Casitas para empresas",
+    "archivo": "ficha-casitas-empresas.stories.js",
     "resumen": "Lote de casitas con el logo de la empresa grabado en el tejado.",
-    "uso": ["En la tienda y en «Para empresas».", "El logo va en blanco sobre negro y azul; en negro sobre verde, rosa, naranja y amarillo.", "Las puertas de plástico son transparentes en todos los colores."],
-    "variantes": ["Color: Verde (por defecto), Negro, Azul, Rosa, Naranja o Amarillo.", "Cantidad: 50, 75, 100, 150, 200 o 250 casitas."],
-    "comportamiento": ["La cantidad cambia el precio y el color cambia la foto.", "Shoplane es una marca de ejemplo."],
-    "accesibilidad": ["El selector son botones de opción con el nombre del color."],
-    "codigo": ["shop.js", "products.js", "empresas.html", "styles.css"]
+    "uso": [
+      "En la tienda y en «Para empresas».",
+      "El logo va en blanco sobre negro y azul; en negro sobre verde, rosa, naranja y amarillo.",
+      "Las puertas de plástico son transparentes en todos los colores."
+    ],
+    "variantes": [
+      "Color: Verde, Negro, Azul, Rosa, Naranja o Amarillo. En la tienda sale en Negro; en «Para empresas», en Verde.",
+      "Cantidad: 50, 75, 100, 150, 200 o 250 casitas."
+    ],
+    "comportamiento": [
+      "La cantidad cambia el precio y el color cambia la foto.",
+      "Shoplane es una marca de ejemplo."
+    ],
+    "accesibilidad": [
+      "El selector son botones de opción con el nombre del color."
+    ],
+    "codigo": [
+      "shop.js",
+      "products.js",
+      "empresas.html",
+      "styles.css"
+    ]
   },
   "selector-color": {
-    "figma": "Selector de color", "titulo": "Componentes/Selector de color", "archivo": "selector-color.stories.js",
+    "figma": "Selector de color",
+    "titulo": "Componentes/Selector de color",
+    "archivo": "selector-color.stories.js",
     "resumen": "Círculos pequeños para elegir el color de una casita.",
-    "uso": ["En todas las fichas donde haya una casita.", "Sin texto visible; el verde va primero."],
-    "variantes": ["Color seleccionado: Verde, Negro, Azul, Rosa, Naranja o Amarillo."],
-    "comportamiento": ["El color elegido lleva un anillo tinta."],
-    "accesibilidad": ["Círculo de 14 px dentro de una zona pulsable de 24 px.", "Cada opción tiene el nombre del color y foco visible."],
-    "codigo": ["shop.js", "styles.css"]
+    "uso": [
+      "En todas las fichas donde haya una casita.",
+      "Sin texto visible. El color que se ve por defecto va primero: verde, salvo en el lote de la tienda, que es negro."
+    ],
+    "variantes": [
+      "Color seleccionado: Verde, Negro, Azul, Rosa, Naranja o Amarillo."
+    ],
+    "comportamiento": [
+      "El color elegido lleva un anillo tinta."
+    ],
+    "accesibilidad": [
+      "Círculo de 14 px dentro de una zona pulsable de 24 px.",
+      "Cada opción tiene el nombre del color y foco visible."
+    ],
+    "codigo": [
+      "shop.js",
+      "styles.css"
+    ]
   },
   "cabecera": {
-    "figma": "Cabecera", "titulo": "Componentes/Cabecera", "archivo": "cabecera.stories.js",
+    "figma": "Cabecera",
+    "titulo": "Componentes/Cabecera",
+    "archivo": "cabecera.stories.js",
     "resumen": "Cabecera con menú hamburguesa, logo, tienda, cesta y cuenta.",
-    "uso": ["En todas las páginas."],
-    "variantes": ["Menú: Cerrado o Abierto."],
-    "comportamiento": ["El menú no lleva iconos: texto a la izquierda y flecha a la derecha en la página actual.", "Se cierra al pulsar fuera, al elegir una sección o con Escape.", "La cesta muestra el número de artículos."],
-    "accesibilidad": ["El botón del menú anuncia si está abierto.", "Cesta y cuenta tienen nombre aunque solo se vea el icono."],
-    "codigo": ["index.html", "shop.js", "styles.css"]
+    "uso": [
+      "En todas las páginas."
+    ],
+    "variantes": [
+      "Menú: Cerrado o Abierto."
+    ],
+    "comportamiento": [
+      "El menú no lleva iconos: texto a la izquierda y flecha a la derecha en la página actual.",
+      "Se cierra al pulsar fuera, al elegir una sección o con Escape.",
+      "La cesta muestra el número de artículos."
+    ],
+    "accesibilidad": [
+      "El botón del menú anuncia si está abierto.",
+      "Cesta y cuenta tienen nombre aunque solo se vea el icono."
+    ],
+    "codigo": [
+      "index.html",
+      "shop.js",
+      "styles.css"
+    ]
   },
   "pie": {
-    "figma": "Pie", "titulo": "Componentes/Pie", "archivo": "pie.stories.js",
+    "figma": "Pie",
+    "titulo": "Componentes/Pie",
+    "archivo": "pie.stories.js",
     "resumen": "Patrocinadores, llamadas a colaborar y enlaces legales.",
-    "uso": ["En todas las páginas.", "Lleva Contacto, Tienda, Teaming, Aviso legal y Privacidad."],
-    "variantes": ["Una sola."],
-    "comportamiento": ["Cada logo lleva a la página del patrocinador."],
-    "accesibilidad": ["Los enlaces del pie forman una navegación con nombre."],
-    "codigo": ["index.html", "styles.css"]
+    "uso": [
+      "En todas las páginas.",
+      "Lleva Contacto, Tienda, Teaming, Aviso legal y Privacidad."
+    ],
+    "variantes": [
+      "Una sola."
+    ],
+    "comportamiento": [
+      "Cada logo lleva a la página del patrocinador."
+    ],
+    "accesibilidad": [
+      "Los enlaces del pie forman una navegación con nombre."
+    ],
+    "codigo": [
+      "index.html",
+      "styles.css"
+    ]
   },
   "caja-socio": {
-    "figma": "Caja socio y donación", "titulo": "Componentes/Caja socio y donación", "archivo": "caja-socio.stories.js",
+    "figma": "Caja socio y donación",
+    "titulo": "Componentes/Caja socio y donación",
+    "archivo": "caja-socio.stories.js",
     "resumen": "Una sola caja para la cuota mensual y la donación única.",
-    "uso": ["En «Ayudar»."],
-    "variantes": ["Frecuencia: Cada mes o Una sola vez."],
-    "comportamiento": ["La caja mide lo mismo en las dos pestañas.", "Cuotas de 1, 5, 10, 30 y 50 €. La de 1 € va por Teaming.", "La donación única admite de 1 a 500 €."],
-    "accesibilidad": ["Las pestañas anuncian cuál está pulsada.", "Las cuotas son botones de opción con título."],
-    "codigo": ["donar.html", "donar.js", "styles.css"]
+    "uso": [
+      "En «Ayudar»."
+    ],
+    "variantes": [
+      "Frecuencia: Cada mes o Una sola vez."
+    ],
+    "comportamiento": [
+      "La caja mide lo mismo en las dos pestañas.",
+      "Cuotas de 1, 5, 10, 30 y 50 €. La de 1 € va por Teaming.",
+      "La donación única admite de 1 a 500 €."
+    ],
+    "accesibilidad": [
+      "Las pestañas anuncian cuál está pulsada.",
+      "Las cuotas son botones de opción con título."
+    ],
+    "codigo": [
+      "donar.html",
+      "donar.js",
+      "styles.css"
+    ]
   },
   "contacto": {
-    "figma": "Formulario de contacto", "titulo": "Componentes/Formulario de contacto", "archivo": "contacto.stories.js",
+    "figma": "Formulario de contacto",
+    "titulo": "Componentes/Formulario de contacto",
+    "archivo": "contacto.stories.js",
     "resumen": "Prepara un correo con el nombre, el motivo y el mensaje.",
-    "uso": ["En «Contacto»."],
-    "variantes": ["Una sola."],
-    "comportamiento": ["Abre el programa de correo de quien escribe; la web no guarda nada.", "Un enlace puede traer el motivo ya elegido."],
-    "accesibilidad": ["Todos los campos tienen etiqueta visible.", "Pide confirmar que se ha leído la política de privacidad."],
-    "codigo": ["contacto.html", "contacto.js", "styles.css"]
+    "uso": [
+      "En «Contacto»."
+    ],
+    "variantes": [
+      "Una sola."
+    ],
+    "comportamiento": [
+      "Abre el programa de correo de quien escribe; la web no guarda nada.",
+      "Un enlace puede traer el motivo ya elegido."
+    ],
+    "accesibilidad": [
+      "Todos los campos tienen etiqueta visible.",
+      "Pide confirmar que se ha leído la política de privacidad."
+    ],
+    "codigo": [
+      "contacto.html",
+      "contacto.js",
+      "styles.css"
+    ]
   },
   "acceso": {
-    "figma": "Acceso a la cuenta", "titulo": "Componentes/Acceso a la cuenta", "archivo": "acceso.stories.js",
+    "figma": "Acceso a la cuenta",
+    "titulo": "Componentes/Acceso a la cuenta",
+    "archivo": "acceso.stories.js",
     "resumen": "Inicio de sesión y alta, con redes sociales o correo.",
-    "uso": ["En «Cuenta», junto a la foto."],
-    "variantes": ["Pestaña: Iniciar sesión o Crear cuenta."],
-    "comportamiento": ["Las dos pestañas miden lo mismo.", "«Cerrar sesión» solo aparece con la sesión iniciada.", "Es una demostración: falta conectarlo a un servicio de acceso real."],
-    "accesibilidad": ["Pestañas con estado seleccionado y campos con etiqueta."],
-    "codigo": ["cuenta.html", "auth.js", "styles.css"]
+    "uso": [
+      "En «Cuenta», junto a la foto."
+    ],
+    "variantes": [
+      "Pestaña: Iniciar sesión o Crear cuenta."
+    ],
+    "comportamiento": [
+      "Las dos pestañas miden lo mismo.",
+      "«Cerrar sesión» solo aparece con la sesión iniciada.",
+      "Es una demostración: falta conectarlo a un servicio de acceso real."
+    ],
+    "accesibilidad": [
+      "Pestañas con estado seleccionado y campos con etiqueta."
+    ],
+    "codigo": [
+      "cuenta.html",
+      "auth.js",
+      "styles.css"
+    ]
   },
   "ficha-gato": {
-    "figma": "Ficha de gato", "titulo": "Componentes/Ficha de gato", "archivo": "ficha-gato.stories.js",
+    "figma": "Ficha de gato",
+    "titulo": "Componentes/Ficha de gato",
+    "archivo": "ficha-gato.stories.js",
     "resumen": "Caso de un gato en tratamiento o en adopción.",
-    "uso": ["En «En tratamiento» y «En adopción».", "Una ficha inventada se marca como «Ejemplo» y no pide dinero."],
-    "variantes": ["Estado: Cerrada, Abierta o Ejemplo."],
-    "comportamiento": ["«Ver más» despliega la historia, el coste y las acciones.", "Con varias fotos aparecen flechas y puntos.", "Los datos salen de casos.json (ver CASOS.md)."],
-    "accesibilidad": ["«Ver más» anuncia si está desplegado.", "Las flechas y los puntos tienen nombre."],
-    "codigo": ["casos.js", "casos.json", "CASOS.md", "styles.css"]
+    "uso": [
+      "En «En tratamiento» y «En adopción».",
+      "Una ficha inventada se marca como «Ejemplo» y no pide dinero."
+    ],
+    "variantes": [
+      "Estado: Cerrada, Abierta o Ejemplo."
+    ],
+    "comportamiento": [
+      "«Ver más» despliega la historia, el coste y las acciones.",
+      "Con varias fotos aparecen flechas y puntos.",
+      "Los datos salen de casos.json (ver CASOS.md)."
+    ],
+    "accesibilidad": [
+      "«Ver más» anuncia si está desplegado.",
+      "Las flechas y los puntos tienen nombre."
+    ],
+    "codigo": [
+      "casos.js",
+      "casos.json",
+      "CASOS.md",
+      "styles.css"
+    ]
   },
   "chat": {
-    "figma": "Chat de ayuda", "titulo": "Componentes/Chat de ayuda", "archivo": "chat.stories.js",
+    "figma": "Chat de ayuda",
+    "titulo": "Componentes/Chat de ayuda",
+    "archivo": "chat.stories.js",
     "resumen": "Respuestas escritas por la asociación sobre las dudas habituales.",
-    "uso": ["En todas las páginas."],
-    "variantes": ["Estado: Cerrado, Abierto o Con respuesta."],
-    "comportamiento": ["No usa inteligencia artificial ni guarda la conversación; lo dice en el propio panel.", "Ocho temas elegidos por palabras clave y cuatro preguntas sugeridas.", "Si no tiene respuesta, lleva al formulario de contacto."],
-    "accesibilidad": ["Se cierra con Escape.", "Las respuestas nuevas se anuncian."],
-    "codigo": ["chat.js", "chat.css"]
+    "uso": [
+      "En todas las páginas."
+    ],
+    "variantes": [
+      "Estado: Cerrado, Abierto o Con respuesta."
+    ],
+    "comportamiento": [
+      "No usa inteligencia artificial ni guarda la conversación; lo dice en el propio panel.",
+      "Ocho temas elegidos por palabras clave y cuatro preguntas sugeridas.",
+      "Si no tiene respuesta, lleva al formulario de contacto."
+    ],
+    "accesibilidad": [
+      "Se cierra con Escape.",
+      "Las respuestas nuevas se anuncian."
+    ],
+    "codigo": [
+      "chat.js",
+      "chat.css"
+    ]
   },
   "boton-ayuda": {
-    "figma": "Botón de ayuda", "titulo": "Componentes/Botón de ayuda", "archivo": "boton-ayuda.stories.js",
+    "figma": "Botón de ayuda",
+    "titulo": "Componentes/Botón de ayuda",
+    "archivo": "boton-ayuda.stories.js",
     "resumen": "Bocadillo oliva con el gato de la oreja cortada que abre el chat.",
-    "uso": ["Fijo abajo a la derecha."],
-    "variantes": ["Estado: Cerrado o Abierto."],
-    "comportamiento": ["Abierto muestra un aspa.", "Mide 48 × 54 px y 44 × 50 px en móvil."],
-    "accesibilidad": ["Tiene nombre aunque no lleve texto y anuncia si el chat está abierto."],
-    "codigo": ["chat.js", "chat.css", "assets/chat-gato.svg", "assets/chat-cerrar.svg"]
+    "uso": [
+      "Fijo abajo a la derecha."
+    ],
+    "variantes": [
+      "Estado: Cerrado o Abierto."
+    ],
+    "comportamiento": [
+      "Abierto muestra un aspa.",
+      "Mide 48 × 54 px y 44 × 50 px en móvil."
+    ],
+    "accesibilidad": [
+      "Tiene nombre aunque no lleve texto y anuncia si el chat está abierto."
+    ],
+    "codigo": [
+      "chat.js",
+      "chat.css",
+      "assets/chat-gato.svg",
+      "assets/chat-cerrar.svg"
+    ]
   }
 }

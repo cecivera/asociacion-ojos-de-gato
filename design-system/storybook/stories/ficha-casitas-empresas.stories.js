@@ -5,7 +5,7 @@ export default {
   title: "Componentes/Ficha Casitas para empresas",
   parameters: documentacion("ficha-casitas-empresas"),
   argTypes: { color: { control: "select", options: ["Verde", "Negro", "Azul", "Rosa", "Naranja", "Amarillo"] } },
-  args: { color: "Verde" },
+  args: { color: "Negro" },
   render: ({ color }) => elegirColor(ficha("#casitas-lote"), color)
 };
 
