@@ -2367,3 +2367,8 @@ form[data-otra-cantidad],
 .carnet-socio .compra-row { display: flex; gap: 0.75rem; align-items: flex-end; padding: 1.25rem; }
 .carnet-socio .compra-row .qty-pick { flex: 0 0 11rem; }
 .carnet-socio .compra-row .btn { flex: 1; }
+
+/* Aire entre el icono de cada sección y su nombre */
+.kicker .icon { margin-bottom: 0.75rem; }
+
+.bar.is-open .nav-toggle { position: relative; z-index: 20; }
