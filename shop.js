@@ -76,7 +76,7 @@
       group: "casitas",
       kicker: "Para empresas",
       name: "Casitas para calles y parques",
-      image: "assets/casita-shoplane.jpg?v=logo-integrado",
+      image: "assets/casita-shoplane.jpg?v=grabado",
       funds: "El logo de quien compra va en cada casa mikeli. Se colocan en aceras, solares y parques. El importe se destina a las colonias.",
       cta: "Pedir lote",
       lots: [
