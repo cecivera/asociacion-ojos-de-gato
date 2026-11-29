@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "storybook": "storybook dev -p 6006",
-    "build": "storybook build -o dist"
+    "build": "storybook build -o dist && node preparar.js",
+    "publicar": "npm run build && npx wrangler deploy --config wrangler.jsonc"
   },
   "devDependencies": {
     "@storybook/addon-a11y": "^10.6.9",

@@ -1,0 +1,9 @@
+{
+  // El Storybook se publica aparte de la web. Tiene que ser .jsonc: si no, wrangler
+  // prefiere cualquier wrangler.jsonc de una carpeta superior.
+  "name": "ojos-de-gato-storybook",
+  "compatibility_date": "2025-04-01",
+  "workers_dev": true,
+  "routes": [{ "pattern": "storybook.asociacionojosdegato.com", "custom_domain": true }],
+  "assets": { "directory": "./dist" }
+}
