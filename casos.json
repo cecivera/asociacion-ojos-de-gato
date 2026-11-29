@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "estado": "tratamiento",
+    "nombre": "Mini",
+    "resumen": "Ingresada en Vetnobis. No puede volver a la calle.",
+    "historia": "Mini está ingresada en Vetnobis. Calculamos que todo su tratamiento costará unos 1.000 €.\nNo puede volver a la calle.",
+    "coste": 1000,
+    "fotos": [
+      "assets/casos/mini-1.jpg"
+    ],
+    "alt": "Mini, gata negra y blanca, tumbada en la clínica con una pata vendada y un cuenco de comida",
+    "boton": {
+      "texto": "Ayudar con 1 € al mes en Teaming",
+      "enlace": "https://www.teaming.net/asociacion-ojosdegato-"
+    }
+  }
+]

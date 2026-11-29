@@ -18,6 +18,7 @@ Cada gato es un bloque en `casos.json`. Las fotos van en `assets/casos/`.
 
 - `estado`: `adopcion` o `tratamiento`.
 - `coste` es opcional, en euros y sin puntos.
+- `boton` es opcional: `{"texto": "…", "enlace": "https://…"}` sustituye al botón de la página.
 - Para retirar un caso, borra su bloque.
 
 Publica solo gatos y datos reales, y nunca datos personales de quien adopta o acoge.

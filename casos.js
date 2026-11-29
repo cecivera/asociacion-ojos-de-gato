@@ -81,7 +81,8 @@
     detalle.hidden = true;
     detalle.append(crear("p", "", caso.historia));
     if (caso.coste) detalle.append(crear("p", "caso-coste", "Coste estimado del tratamiento: " + caso.coste.toLocaleString("es-ES", { useGrouping: "always" }) + " €"));
-    detalle.append(boton(accion[0] + " a " + caso.nombre, accion[1]));
+    var propio = caso.boton && /^https:\/\//.test(caso.boton.enlace);
+    detalle.append(propio ? boton(caso.boton.texto, caso.boton.enlace) : boton(accion[0] + " a " + caso.nombre, accion[1]));
 
     var mas = crear("button", "caso-mas", "Ver más");
     mas.type = "button";
