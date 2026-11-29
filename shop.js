@@ -61,6 +61,7 @@
     {
       id: "casitas-lote",
       group: "casitas",
+      shop: false,
       kicker: "Para empresas",
       name: "Casitas para calles y parques",
       image: "assets/casita-real.jpg?v=casita-real-540",
@@ -311,7 +312,7 @@
     var root = document.getElementById("catalogo");
     if (!root) return;
     root.innerHTML = CATALOG_GROUPS.map(function (group) {
-      var items = PRODUCTS.filter(function (p) { return p.group === group.id; });
+      var items = PRODUCTS.filter(function (p) { return p.group === group.id && p.shop !== false; });
       if (!items.length && group.id !== "ropa") return "";
       var body = items.length
         ? '<div class="catalog">' + items.map(cardHtml).join("") + "</div>"
@@ -414,38 +415,8 @@
       });
   }
 
-  function startCheckout(items, button) {
-    if (payBusy) return;
-    if (!items.length) {
-      setPayError("La cesta está vacía.");
-      return;
-    }
+  function startCheckout() {
     setPayError("");
-    payBusy = true;
-    if (button) button.disabled = true;
-    fetch("/api/checkout", {
-      method: "POST",
-      headers: { "content-type": "application/json" },
-      body: JSON.stringify({ items: items })
-    })
-      .then(function (res) {
-        return readJson(res).then(function (data) {
-          return { ok: res.ok, data: data };
-        });
-      })
-      .then(function (result) {
-        if (!result.ok || !result.data.url) {
-          throw new Error((result.data && result.data.error) || "");
-        }
-        window.location.href = result.data.url;
-      })
-      .catch(function (err) {
-        payBusy = false;
-        if (button) button.disabled = false;
-        var message = err && err.message;
-        if (!message || /json|stripe|secret|unexpected/i.test(message)) message = "";
-        setPayError(message);
-      });
   }
 
   function firstName(name) {
