@@ -38,12 +38,13 @@
       "El producto se ve entero en la foto."
     ],
     "variantes": [
-      "Tipo: Comida, Veterinario, Apadrinar, Ropa o Carnet de socio."
+      "Tipo: Comida, Veterinario, Apadrinar, Apadrinar abierta, Ropa o Carnet de socio."
     ],
     "comportamiento": [
       "Al comprar, el botón muestra «Ya está» y el artículo entra en la cesta.",
       "En Apadrinar y en el carnet, la cuota se elige en un desplegable.",
-      "El pago online todavía no está disponible."
+      "El pago online todavía no está disponible.",
+      "Apadrinar es hoy un ejemplo (Trufa): «Ver más» despliega la historia hacia abajo y el botón está desactivado."
     ],
     "accesibilidad": [
       "Cada desplegable tiene su etiqueta visible."
@@ -270,6 +271,8 @@
     ],
     "comportamiento": [
       "«Ver más» despliega la historia, el coste y las acciones.",
+      "En tratamiento: se elige un importe e «Ir a la cesta» lleva la donación puesta.",
+      "La etiqueta «Ejemplo» va sobre la foto.",
       "Con varias fotos aparecen flechas y puntos.",
       "Los datos salen de casos.json (ver CASOS.md)."
     ],
@@ -332,6 +335,57 @@
       "chat.css",
       "assets/chat-gato.svg",
       "assets/chat-cerrar.svg"
+    ]
+  },
+  "selector-importe": {
+    "figma": "Selector de importe",
+    "titulo": "Componentes/Selector de importe",
+    "archivo": "selector-importe.stories.js",
+    "resumen": "Importe de la donación, elegido en la ficha de un caso.",
+    "uso": [
+      "En las fichas de «En tratamiento», encima de «Ir a la cesta».",
+      "Una ficha de ejemplo no lo lleva."
+    ],
+    "variantes": [
+      "Elegido: 5 €, 25 €, 50 € u Otra."
+    ],
+    "comportamiento": [
+      "25 € viene marcado.",
+      "«Otra» admite un importe entero de 1 a 500 €.",
+      "El importe llega puesto a la cesta."
+    ],
+    "accesibilidad": [
+      "Las cuotas son botones de opción con título.",
+      "El campo «Otra» tiene nombre y avisa si el importe no vale."
+    ],
+    "codigo": [
+      "casos.js",
+      "styles.css"
+    ]
+  },
+  "linea-donacion": {
+    "figma": "Cesta / Línea de donación",
+    "titulo": "Componentes/Línea de donación",
+    "archivo": "linea-donacion.stories.js",
+    "resumen": "La donación dentro de la cesta, con su importe.",
+    "uso": [
+      "En la cesta de la tienda."
+    ],
+    "variantes": [
+      "Una sola."
+    ],
+    "comportamiento": [
+      "− y + cambian el importe de 5 en 5 €, entre 5 y 500 €.",
+      "«Quitar» la saca de la cesta.",
+      "El pago online todavía no está disponible."
+    ],
+    "accesibilidad": [
+      "Los botones − y + tienen nombre."
+    ],
+    "codigo": [
+      "shop.js",
+      "tienda.html",
+      "styles.css"
     ]
   }
 }
