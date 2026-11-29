@@ -73,6 +73,7 @@
     var fotos = caso.fotos || (caso.foto ? [caso.foto] : []);
     if (fotos.length) li.append(galeria(caso, fotos));
     var cuerpo = crear("div", "caso-cuerpo");
+    if (caso.ejemplo) cuerpo.append(crear("span", "caso-etiqueta", "Ejemplo"));
     cuerpo.append(crear("h2", "", caso.nombre));
     if (caso.resumen) cuerpo.append(crear("p", "caso-resumen", caso.resumen));
 
@@ -81,8 +82,13 @@
     detalle.hidden = true;
     detalle.append(crear("p", "", caso.historia));
     if (caso.coste) detalle.append(crear("p", "caso-coste", "Coste estimado del tratamiento: " + caso.coste.toLocaleString("es-ES", { useGrouping: "always" }) + " €"));
-    var propio = caso.boton && /^https:\/\//.test(caso.boton.enlace);
-    detalle.append(propio ? boton(caso.boton.texto, caso.boton.enlace) : boton(accion[0] + " a " + caso.nombre, accion[1]));
+    // Las fichas de ejemplo no piden nada; un caso puede traer sus propios botones.
+    var acciones = caso.ejemplo ? [] : (caso.botones || [{ texto: accion[0], enlace: accion[1] }]);
+    acciones.filter(function (x) { return /^(https:\/\/|[a-z-]+\.html)/.test(x.enlace); }).forEach(function (x, i) {
+      var enlace = boton(x.texto, x.enlace);
+      if (i > 0) enlace.classList.add("caso-boton-linea");
+      detalle.append(enlace);
+    });
 
     var mas = crear("button", "caso-mas", "Ver más");
     mas.type = "button";

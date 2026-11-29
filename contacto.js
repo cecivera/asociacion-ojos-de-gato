@@ -2,6 +2,11 @@
 (function () {
   var form = document.getElementById("form-contacto");
   if (!form) return;
+  // Los botones de las fichas llegan con el motivo ya elegido.
+  var motivo = new URLSearchParams(location.search).get("motivo");
+  if (motivo && Array.prototype.some.call(form.elements.motivo.options, function (o) { return o.text === motivo; })) {
+    form.elements.motivo.value = motivo;
+  }
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     var d = form.elements;

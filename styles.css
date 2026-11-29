@@ -2526,3 +2526,17 @@ form[data-otra-cantidad],
 .caso-boton { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 3.25rem; padding: 0 1.5rem; background: var(--olive); color: var(--olive-ink); font-weight: 700; text-decoration: none; }
 .casos-vacio .caso-boton { width: auto; }
 .caso-boton:hover { background: var(--ink); }
+
+/* Botones: una sola línea y texto corto */
+.btn, .caso-boton, .caso-mas, .dona-boton { white-space: nowrap; }
+.caso-boton { font-size: 0.95rem; padding: 0 0.75rem; }
+.caso-boton + .caso-boton { margin-top: 0.75rem; }
+.caso-boton-linea { border: 1px solid var(--olive); background: var(--paper); color: var(--ink); }
+.caso-boton-linea:hover { color: #fff; }
+.caso-etiqueta { margin-bottom: 0.5rem; padding: 0.15rem 0.6rem; background: var(--olive-50); color: var(--muted); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+/* Puntos sobre la foto: las fichas con galería miden igual que las demás */
+.caso-galeria { position: relative; }
+.caso-puntos { position: absolute; left: 50%; bottom: auto; top: 0; width: 100%; aspect-ratio: 1; transform: translateX(-50%); align-items: flex-end; padding: 0 0 0.5rem; pointer-events: none; }
+.caso-punto { pointer-events: auto; }
+.caso-punto::before { background: rgba(255, 255, 255, 0.65); box-shadow: 0 0 3px rgba(0, 0, 0, 0.5); }
+.caso-punto[aria-current="true"]::before { background: #fff; width: 10px; height: 10px; }

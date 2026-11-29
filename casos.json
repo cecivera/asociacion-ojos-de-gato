@@ -2,16 +2,57 @@
   {
     "estado": "tratamiento",
     "nombre": "Mini",
-    "resumen": "Ingresada en Vetnobis. No puede volver a la calle.",
-    "historia": "Mini está ingresada en Vetnobis. Calculamos que todo su tratamiento costará unos 1.000 €.\nNo puede volver a la calle.",
+    "resumen": "Va mejorando día a día en Vetnobis.",
+    "historia": "Tiene 5 años. Hay que operarla de la boca y quitarle casi todas las piezas porque tiene una infección.\nSe está recuperando en la clínica Vetnobis porque estaba deshidratada, entre otras cosas. Va mejorando día a día y necesita ayuda para pagar sus facturas.\nNo puede volver a la calle.",
     "coste": 1000,
     "fotos": [
       "assets/casos/mini-1.jpg"
     ],
     "alt": "Mini, gata negra y blanca, tumbada en la clínica con una pata vendada y un cuenco de comida",
-    "boton": {
-      "texto": "Ayudar con 1 € al mes en Teaming",
-      "enlace": "https://www.teaming.net/asociacion-ojosdegato-"
-    }
+    "botones": [
+      {
+        "texto": "Apadrinar a Mini",
+        "enlace": "contacto.html?motivo=Apadrinar"
+      },
+      {
+        "texto": "Gastos veterinarios",
+        "enlace": "donar.html#donacion"
+      }
+    ]
+  },
+  {
+    "estado": "adopcion",
+    "ejemplo": true,
+    "nombre": "Nube",
+    "resumen": "Ficha de ejemplo. No está en adopción.",
+    "historia": "Así se verá la ficha de un gato en adopción. La foto es de archivo; pronto publicaremos nuestros gatos.",
+    "fotos": [
+      "assets/casos/nube-1.jpg"
+    ],
+    "alt": "Gata de ojos azules"
+  },
+  {
+    "estado": "adopcion",
+    "ejemplo": true,
+    "nombre": "Canela",
+    "resumen": "Ficha de ejemplo. No está en adopción.",
+    "historia": "Así se verá la ficha de un gato en adopción. La foto es de archivo; pronto publicaremos nuestros gatos.",
+    "fotos": [
+      "assets/casos/canela-1.jpg"
+    ],
+    "alt": "Gata atigrada parda sentada"
+  },
+  {
+    "estado": "adopcion",
+    "ejemplo": true,
+    "nombre": "Pipo",
+    "resumen": "Ficha de ejemplo. No está en adopción.",
+    "historia": "Así se verá la ficha de un gato en adopción. La foto es de archivo; pronto publicaremos nuestros gatos.",
+    "fotos": [
+      "assets/casos/pipo-1.jpg",
+      "assets/casos/pipo-2.jpg",
+      "assets/casos/pipo-3.jpg"
+    ],
+    "alt": "Gato joven atigrado y blanco"
   }
 ]

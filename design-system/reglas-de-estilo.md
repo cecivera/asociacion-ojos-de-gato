@@ -1,0 +1,39 @@
+# Reglas de estilo
+
+Decisiones de la asociación sobre la web. Valen para el código y para Figma. Si cambia una, se actualiza aquí.
+
+## Marca
+- El corte va en la **oreja izquierda del gato** (a la derecha de quien mira). Todo gato dibujado la lleva cortada.
+- Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
+- Oliva `#867f4a`, tinta `#2a2218`, texto secundario `#574c3a`, línea `#ddd4c4`, fondo blanco. Plus Jakarta Sans.
+- Esquinas rectas en tarjetas, botones y campos.
+
+## Imágenes
+- Fotos reales. Sin maquetas dibujadas ni carteles ilustrados.
+- Los productos se ven **enteros**, nunca recortados.
+- No se repite la misma foto en varias páginas.
+- El logo de una empresa va integrado en el material: en el tejado de la casita, grabado y en blanco.
+
+## Ropa
+- Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.
+- Calcetines: gatitos ilustrados con la oreja izquierda cortada y etiqueta sin la cabeza de arriba.
+
+## Texto
+- Pocas palabras y hechos concretos. Sin lemas ni citas.
+- No se inventan datos. Una ficha inventada se marca como «Ejemplo» y no pide dinero.
+
+## Botones
+- Texto corto, siempre en **una línea**.
+- Principal: relleno. Secundario: contorno.
+
+## Composición
+- Con aire: separación en múltiplos de 8 px; los iconos no se pegan al texto.
+- Al cambiar de pestaña u opción **nada se mueve**: misma altura y misma posición.
+- Las opciones relacionadas van juntas en una sola caja (cuota mensual y donación única).
+- Una caja lateral se alinea arriba con las mayúsculas del título.
+- En móvil no hay desplazamiento horizontal.
+
+## Navegación
+- Menú sin iconos, texto a la izquierda y flecha a la derecha en la página actual.
+- El pie lleva Contacto, Aviso legal y Privacidad.
+- «Cerrar sesión» solo aparece con la sesión iniciada.
