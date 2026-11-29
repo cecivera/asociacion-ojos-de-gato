@@ -2550,3 +2550,22 @@ form[data-otra-cantidad],
 #apadrina .compra-row .qty-pick { flex: none; min-width: 0; width: 100%; }
 #apadrina .compra-row .btn { width: 100%; min-height: 3rem; flex: none; }
 #apadrina .compra-row .btn { width: 100% !important; max-width: none !important; align-self: stretch !important; margin: 0 !important; }
+
+.ficha-colores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+}
+.ficha-colores legend { margin-bottom: 8px; padding: 0; font-size: 0.8125rem; color: var(--muted); }
+.ficha-colores label { position: relative; display: block; width: 32px; height: 32px; cursor: pointer; }
+.ficha-colores input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+.ficha-colores span { display: block; width: 100%; height: 100%; border: 3px solid var(--paper); outline: 1px solid var(--line); outline-offset: -1px; pointer-events: none; }
+.ficha-colores input:checked + span { outline: 2px solid var(--ink); outline-offset: 0; }
+.ficha-colores input:focus-visible + span { box-shadow: 0 0 0 3px var(--olive); }
+
+.ficha-colores legend span { display: inline; width: auto; height: auto; padding: 0; border: 0; outline: 0; font: inherit; color: var(--ink); }
+/* La casita está a la derecha de la foto: así se ve entera. */
+.tienda-cat #casita-colonia .casa-photo img { object-position: 82% center; }

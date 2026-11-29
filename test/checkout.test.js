@@ -275,3 +275,10 @@ test("POST lotes de 50 a 250 casitas en demo", async () => {
     assert.match(data.url, /exito\.html\?demo=1/);
   }
 });
+
+test("cada color de la casita se puede pedir a 25 €", () => {
+  for (const color of ["azul", "rosa", "naranja", "amarillo", "verde"]) {
+    assert.equal(PRODUCTS["casita-colonia-" + color].price, 25);
+  }
+});
+

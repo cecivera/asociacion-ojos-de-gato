@@ -12,6 +12,11 @@ export const PRODUCTS = {
     openAmount: true
   },
   "casita-colonia": { name: "Casita Colonia", price: 25, kind: "Casita" },
+  "casita-colonia-azul": { name: "Casita Colonia, azul", price: 25, kind: "Casita" },
+  "casita-colonia-rosa": { name: "Casita Colonia, rosa", price: 25, kind: "Casita" },
+  "casita-colonia-naranja": { name: "Casita Colonia, naranja", price: 25, kind: "Casita" },
+  "casita-colonia-amarillo": { name: "Casita Colonia, amarillo", price: 25, kind: "Casita" },
+  "casita-colonia-verde": { name: "Casita Colonia, verde", price: 25, kind: "Casita" },
   veterinario: { name: "Cura veterinaria", price: 55, kind: "Veterinario" },
   "socio-5": { name: "Socio, 5 € al mes", price: 5, kind: "Socio" },
   "socio-10": { name: "Socio, 10 € al mes", price: 10, kind: "Socio" },

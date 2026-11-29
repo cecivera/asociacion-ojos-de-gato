@@ -14,6 +14,8 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - No se repite la misma foto en varias páginas.
 - El logo de una empresa va integrado en el material: en el tejado de la casita, grabado y en blanco.
 
+- Casita en seis colores (negro, azul, rosa, naranja, amarillo y verde): selector de cuadrados en la ficha; al elegir cambia solo la foto y el nombre del color, nada se mueve.
+
 ## Ropa
 - Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.
 - Calcetines: gatitos ilustrados con la oreja izquierda cortada y etiqueta sin la cabeza de arriba.

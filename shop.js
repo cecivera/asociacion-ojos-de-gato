@@ -84,6 +84,14 @@
       price: 25,
       image: "assets/casita-real.jpg?v=casita-real-540",
       chips: ["Resistente", "Muy ligera", "Fácil de armar"],
+      colors: [
+        { id: "casita-colonia", label: "Negro", hex: "#3a3836", image: "assets/casita-real.jpg?v=casita-real-540" },
+        { id: "casita-colonia-azul", label: "Azul", hex: "#17415f", image: "assets/casita-color-azul.jpg?v=1" },
+        { id: "casita-colonia-rosa", label: "Rosa", hex: "#d3245c", image: "assets/casita-color-rosa.jpg?v=1" },
+        { id: "casita-colonia-naranja", label: "Naranja", hex: "#f0652a", image: "assets/casita-color-naranja.jpg?v=1" },
+        { id: "casita-colonia-amarillo", label: "Amarillo", hex: "#f5bf2a", image: "assets/casita-color-amarilla.jpg?v=1" },
+        { id: "casita-colonia-verde", label: "Verde", hex: "#46ac45", image: "assets/casita-color-verde.jpg?v=1" }
+      ],
       funds: "Un techo seco y abrigado para un gato de la calle.",
       cta: "Comprar casita"
     },
@@ -171,6 +179,11 @@
       return;
     }
     byId[p.id] = p;
+    // Cada color va a la cesta como un artículo propio, al mismo precio.
+    (p.colors || []).forEach(function (color) {
+      if (color.id === p.id) return;
+      byId[color.id] = { id: color.id, name: p.name + ", " + color.label.toLowerCase(), price: p.price, kicker: p.kicker, funds: p.funds };
+    });
   });
 
   var CATALOG_GROUPS = [
@@ -300,6 +313,26 @@
     });
   }
 
+  function colorHtml(p) {
+    if (!p.colors) return "";
+    return '<fieldset class="ficha-colores"><legend>Color: <span data-color-nombre>' + p.colors[0].label + "</span></legend>" +
+      p.colors.map(function (color, i) {
+        return '<label title="' + color.label + '"><input type="radio" name="color-' + p.id + '" value="' + color.id + '"' +
+          (i === 0 ? " checked" : "") + ' aria-label="' + color.label + '"><span style="background:' + color.hex + '"></span></label>';
+      }).join("") + "</fieldset>";
+  }
+
+  function pickColor(input) {
+    var card = input.closest("article");
+    var product = card && byId[card.id];
+    var color = product && (product.colors || []).filter(function (c) { return c.id === input.value; })[0];
+    if (!color) return;
+    var img = card.querySelector(".casa-photo img");
+    if (img) img.src = color.image;
+    card.querySelector("[data-color-nombre]").textContent = color.label;
+    card.querySelector("[data-add]").setAttribute("data-add", color.id);
+  }
+
   function cardHtml(p) {
     if (p.lots) {
       var options = p.lots.map(function (lot, i) {
@@ -330,6 +363,7 @@
       '<div class="ficha-head"><h3>' + p.name + '</h3><p class="casa-price">' + money(p.price) + "</p></div>" +
       (p.funds ? '<p class="casa-story">' + p.funds + "</p>" : "") +
       chipsHtml(p) +
+      colorHtml(p) +
       (p.soldOut
         ? '<p class="casa-sold-note">Ya no hay</p>' + sold
         : buyRow(qtySelect(), sold)) +
@@ -546,6 +580,11 @@
     document.addEventListener("odg-session", loadMe);
 
     document.addEventListener("change", function (event) {
+      var color = event.target.closest(".ficha-colores input");
+      if (color) {
+        pickColor(color);
+        return;
+      }
       var select = event.target.closest("select[data-lote]");
       if (!select) return;
       var lot = lotById[select.value];

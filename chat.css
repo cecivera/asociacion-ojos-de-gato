@@ -117,3 +117,8 @@
   cursor: pointer;
 }
 .chat .chat-nota { padding: 0 16px 16px; color: var(--muted); font-size: 0.75rem; }
+
+@media (max-width: 600px) {
+  .chat-boton { width: 48px; height: 54px; }
+  .chat { bottom: 80px; height: calc(100vh - 96px); height: calc(100dvh - 96px); }
+}
