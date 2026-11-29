@@ -11,7 +11,7 @@ Cada gato es un bloque en `casos.json`. Las fotos van en `assets/casos/` (cuadra
   "coste": 300,
   "fotos": ["assets/casos/nombre-1.jpg"],
   "alt": "Descripción corta del gato",
-  "botones": [{ "texto": "Apadrinar", "enlace": "contacto.html?motivo=Apadrinar" }]
+  "botones": [{ "texto": "Apadrinar", "enlace": "tienda.html#apadrina" }]
 }
 ```
 

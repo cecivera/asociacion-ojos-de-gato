@@ -61,6 +61,22 @@
       ]
     },
     {
+      id: "apadrina",
+      group: "apadrina",
+      kicker: "Apadrinar",
+      name: "Apadrinar a Mini",
+      image: "assets/casos/mini-1.jpg?v=1",
+      funds: "Para sus facturas en Vetnobis.",
+      selectLabel: "Cuota",
+      button: "Apadrinar",
+      optionPrefix: "",
+      lots: [
+        { id: "mini-5", label: "5 € al mes", name: "Apadrinar a Mini, 5 € al mes", price: 5 },
+        { id: "mini-10", label: "10 € al mes", name: "Apadrinar a Mini, 10 € al mes", price: 10 },
+        { id: "mini-30", label: "30 € al mes", name: "Apadrinar a Mini, 30 € al mes", price: 30 }
+      ]
+    },
+    {
       id: "casita-colonia",
       group: "casitas",
       kicker: "mikeli",
@@ -158,6 +174,7 @@
   });
 
   var CATALOG_GROUPS = [
+    { id: "apadrina", title: "Apadrina" },
     { id: "comida", title: "Comida" },
     { id: "veterinario", title: "Veterinario" },
     { id: "casitas", title: "Casitas" },
@@ -297,8 +314,8 @@
         (p.funds ? '<p class="casa-story">' + p.funds + "</p>" : "") +
         chipsHtml(p) +
         buyRow(
-          '<label class="qty-pick"><span>Cantidad</span><select data-lote>' + options + "</select></label>",
-          '<button class="btn btn-solid btn-comprar" type="button" data-add-lote>Comprar</button>'
+          '<label class="qty-pick"><span>' + (p.selectLabel || "Cantidad") + '</span><select data-lote>' + options + "</select></label>",
+          '<button class="btn btn-solid btn-comprar" type="button" data-add-lote>' + (p.button || "Comprar") + "</button>"
         ) +
         "</div></article>"
       );
@@ -353,6 +370,9 @@
         "</section>"
       );
     }).join("");
+    // Las fichas se pintan después de cargar: hay que ir al ancla ahora.
+    var destino = location.hash && document.getElementById(location.hash.slice(1));
+    if (destino && root.contains(destino)) destino.scrollIntoView();
   }
 
   function renderCart() {

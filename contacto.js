@@ -12,6 +12,6 @@
     var d = form.elements;
     var asunto = "Web: " + d.motivo.value;
     var cuerpo = d.mensaje.value + "\n\n" + d.nombre.value + "\n" + d.correo.value;
-    location.href = "mailto:hola@asociacionojosdegato.com?subject=" + encodeURIComponent(asunto) + "&body=" + encodeURIComponent(cuerpo);
+    location.href = "mailto:" + ["hola", "asociacionojosdegato.com"].join("\u0040") + "?subject=" + encodeURIComponent(asunto) + "&body=" + encodeURIComponent(cuerpo);
   });
 })();

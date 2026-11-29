@@ -12,7 +12,7 @@
     "botones": [
       {
         "texto": "Apadrinar a Mini",
-        "enlace": "contacto.html?motivo=Apadrinar"
+        "enlace": "tienda.html#apadrina"
       },
       {
         "texto": "Gastos veterinarios",
