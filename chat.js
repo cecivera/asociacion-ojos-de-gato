@@ -15,9 +15,9 @@
     },
     {
       pregunta: "¿Cómo apadrino?", motivo: "Apadrinar",
-      claves: ["apadrin", "padrin", "madrin", "mini"],
-      respuesta: "Puedes apadrinar a Mini, que está en tratamiento, con una cuota desde la tienda.",
-      enlaces: [["Apadrinar a Mini", "tienda.html#apadrina"], ["En tratamiento", "tratamiento.html"]]
+      claves: ["apadrin", "padrin", "madrin", "mini", "trufa"],
+      respuesta: "Ahora no hay apadrinamientos abiertos: la ficha de la tienda es un ejemplo. Puedes donar para el veterinario.",
+      enlaces: [["Donar", "donar.html#donacion"], ["En tratamiento", "tratamiento.html"]]
     },
     {
       pregunta: "¿Qué es la oreja cortada?",

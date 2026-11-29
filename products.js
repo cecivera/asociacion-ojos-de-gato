@@ -1,9 +1,6 @@
 /** Server-side catalog. Prices in euros; Checkout converts to cents. Never trust the browser. */
 export const PRODUCTS = {
   pienso: { name: "Saco de pienso 15 kg", price: 28, kind: "Comida" },
-  "mini-5": { name: "Apadrinar a Mini, 5 € al mes", price: 5, kind: "Apadrinar" },
-  "mini-10": { name: "Apadrinar a Mini, 10 € al mes", price: 10, kind: "Apadrinar" },
-  "mini-30": { name: "Apadrinar a Mini, 30 € al mes", price: 30, kind: "Apadrinar" },
   latas: { name: "Latas Pura ave, 24 × 400 g", price: 52, kind: "Comida" },
   clinica: { name: "Tests, antibióticos y vacunas", price: 70, kind: "Veterinario" },
   donacion: {

@@ -85,17 +85,19 @@
     {
       id: "apadrina",
       group: "apadrina",
+      // Gato inventado: la ficha se ve, pero no cobra.
+      ejemplo: true,
       kicker: "Apadrinar",
-      name: "Apadrinar a Mini",
-      image: "assets/casos/mini-1.jpg?v=1",
+      name: "Apadrinar a Trufa",
+      image: "assets/casos/trufa-1.jpg",
       funds: "Para sus facturas en Vetnobis.",
       selectLabel: "Cuota",
       button: "Apadrinar",
       optionPrefix: "",
       lots: [
-        { id: "mini-5", label: "5 € al mes", name: "Apadrinar a Mini, 5 € al mes", price: 5 },
-        { id: "mini-10", label: "10 € al mes", name: "Apadrinar a Mini, 10 € al mes", price: 10 },
-        { id: "mini-30", label: "30 € al mes", name: "Apadrinar a Mini, 30 € al mes", price: 30 }
+        { id: "trufa-5", label: "5 € al mes", name: "Apadrinar a Trufa, 5 € al mes", price: 5 },
+        { id: "trufa-10", label: "10 € al mes", name: "Apadrinar a Trufa, 10 € al mes", price: 10 },
+        { id: "trufa-30", label: "30 € al mes", name: "Apadrinar a Trufa, 30 € al mes", price: 30 }
       ]
     },
     {
@@ -197,8 +199,9 @@
           kicker: p.kicker,
           funds: p.funds
         };
-        byId[lot.id] = item;
         lotById[lot.id] = lot;
+        if (p.ejemplo) return;
+        byId[lot.id] = item;
         addColors(p, item);
       });
       return;
@@ -387,13 +390,14 @@
         '<article class="casa product" id="' + p.id + '">' +
         productImage(p) +
         '<div class="casa-body">' +
+        (p.ejemplo ? '<span class="caso-etiqueta">Ejemplo</span>' : "") +
         '<div class="ficha-head"><h3>' + p.name + '</h3><p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p></div>" +
         (p.funds ? '<p class="casa-story">' + p.funds + "</p>" : "") +
         chipsHtml(p) +
         colorHtml(p) +
         buyRow(
           '<label class="qty-pick"><span>' + (p.selectLabel || "Cantidad") + '</span><select data-lote>' + options + "</select></label>",
-          '<button class="btn btn-solid btn-comprar" type="button" data-add-lote>' + (p.button || "Comprar") + "</button>"
+          '<button class="btn btn-solid btn-comprar" type="button" data-add-lote' + (p.ejemplo ? " disabled" : "") + ">" + (p.button || "Comprar") + "</button>"
         ) +
         "</div></article>"
       );

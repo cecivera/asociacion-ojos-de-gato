@@ -20,6 +20,8 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 
 - Orden de la tienda: casitas, ropa, comida, veterinario, socios y, al final, apadrinar.
 
+- Apadrinar: ficha de ejemplo (Trufa, inventado) con la etiqueta «Ejemplo» y el botón desactivado, con los mismos textos. Mini se pide ayudar desde «En tratamiento», con donación para el veterinario.
+
 ## Ropa
 - Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.
 - Calcetines: gatitos ilustrados con la oreja izquierda cortada y etiqueta sin la cabeza de arriba.

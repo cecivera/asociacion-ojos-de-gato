@@ -11,10 +11,6 @@
     "alt": "Mini, gata negra y blanca, tumbada en la clínica con una pata vendada y un cuenco de comida",
     "botones": [
       {
-        "texto": "Apadrinar a Mini",
-        "enlace": "tienda.html#apadrina"
-      },
-      {
         "texto": "Gastos veterinarios",
         "enlace": "donar.html#donacion"
       }

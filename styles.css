@@ -2530,3 +2530,4 @@ form[data-otra-cantidad],
   row-gap: 16px;
 }
 .site-footer .sponsor-strip .sponsor-list li { width: 9.5rem; }
+#apadrina .caso-etiqueta { align-self: flex-start; }
