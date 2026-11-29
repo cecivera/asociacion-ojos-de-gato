@@ -3,7 +3,7 @@
     "estado": "tratamiento",
     "nombre": "Mini",
     "resumen": "Va mejorando día a día en Vetnobis.",
-    "historia": "Tiene 5 años. Hay que operarla de la boca y quitarle casi todas las piezas porque tiene una infección.\nSe está recuperando en la clínica Vetnobis porque estaba deshidratada, entre otras cosas. Va mejorando día a día y necesita ayuda para pagar sus facturas.\nNo puede volver a la calle.",
+    "historia": "Tiene 5 años y una infección en la boca: hay que operarla y quitarle casi todos los dientes.\nTambién estaba deshidratada, entre otras cosas, y se recupera en la clínica.\nNo puede volver a la calle. ¿Nos ayudas con sus facturas?",
     "coste": 1000,
     "fotos": [
       "assets/casos/mini-1.jpg"

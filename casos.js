@@ -29,6 +29,24 @@
     li.append(crear("p", "", vacio[0]), boton(vacio[1], vacio[2]));
     lista.replaceChildren(li);
   }
+  // Importes para donar desde la ficha: el elegido llega puesto a la cesta.
+  function importes(enlace, nombre) {
+    var caja = crear("fieldset", "dona-cuotas caso-importes");
+    caja.append(crear("legend", "", "Elige un importe"));
+    [5, 10, 30, 50].forEach(function (euros) {
+      var etiqueta = crear("label");
+      var opcion = crear("input");
+      opcion.type = "radio";
+      opcion.name = nombre;
+      opcion.checked = euros === 10;
+      opcion.addEventListener("change", function () {
+        enlace.href = "tienda.html?donar=" + euros + "#cesta";
+      });
+      etiqueta.append(opcion, crear("span", "", euros + " €"));
+      caja.append(etiqueta);
+    });
+    return caja;
+  }
   function galeria(caso, fotos) {
     var caja = crear("div", "caso-galeria");
     var pista = crear("div", "caso-pista");
@@ -87,6 +105,7 @@
     acciones.filter(function (x) { return /^(https:\/\/|[a-z-]+\.html)/.test(x.enlace); }).forEach(function (x, i) {
       var enlace = boton(x.texto, x.enlace);
       if (i > 0) enlace.classList.add("caso-boton-linea");
+      if (x.enlace.indexOf("?donar=") > -1) detalle.append(importes(enlace, detalle.id + "-importe"));
       detalle.append(enlace);
     });
 

@@ -2533,3 +2533,5 @@ form[data-otra-cantidad],
 #apadrina .caso-etiqueta { align-self: flex-start; }
 #apadrina .caso-mas { width: 100%; margin: 0 0 1rem; }
 #apadrina .caso-detalle { margin: 0 0 0.25rem; padding-top: 1rem; }
+.caso-importes { grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: left; }
+.caso-importes span { min-height: 3rem; }

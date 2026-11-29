@@ -50,7 +50,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - «Cerrar sesión» solo aparece con la sesión iniciada.
 
 ## Contacto y ayuda
-- «Gastos veterinarios» de un caso lleva directo a la cesta, con 10 € ya puestos y botones − y + para cambiar el importe. Sin páginas intermedias.
+- «Gastos veterinarios» de un caso lleva directo a la cesta, con el importe elegido en la propia ficha (5, 10, 30 o 50 €; 10 marcado) y botones − y + para cambiar el importe. Sin páginas intermedias.
 - La dirección de correo no se escribe en el HTML: se usa el formulario (`correo.js` la muestra solo al pulsar).
 - «Apadrinar» lleva a la tienda, no a un formulario.
 - Chat de ayuda: botón abajo a la derecha, un bocadillo oliva con el gato de la oreja cortada (sin texto), panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.

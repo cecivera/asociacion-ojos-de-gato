@@ -640,7 +640,7 @@
     if (!pedido || !cesta) return;
     var euros = Number(pedido[1]);
     var cart = readCart();
-    if (!cart.donacion && euros >= 1 && euros <= 500) {
+    if (euros >= 1 && euros <= 500) {
       cart.donacion = euros;
       writeCart(cart);
     }
