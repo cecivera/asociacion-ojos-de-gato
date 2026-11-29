@@ -2496,3 +2496,18 @@ form[data-otra-cantidad],
 @media (max-width: 560px) { .dona .dona-cuotas { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.35rem; } .dona-cuotas span { font-size: 0.875rem; } }
 /* La caja arranca a la altura de las mayúsculas del título */
 @media (min-width: 900px) { .ayuda .dona { margin-top: 135px; } }
+
+/* Casos: adopción y tratamiento */
+.casos { width: min(var(--measure), 100%); margin: 0 auto; padding: clamp(1.75rem, 5vw, 3rem) var(--pad); }
+.casos-intro { margin: 0 0 2rem; max-width: 38rem; }
+.casos-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+.casos-vacio { grid-column: 1 / -1; padding: clamp(2rem, 6vw, 3.5rem) 1.5rem; background: var(--olive-50); text-align: center; }
+.casos-vacio p { margin: 0 0 1.5rem; }
+.caso { display: flex; flex-direction: column; border: 1px solid var(--line); }
+.caso img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.caso-cuerpo { display: flex; flex: 1; flex-direction: column; padding: 1.5rem; }
+.caso h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+.caso p { margin: 0 0 1.5rem; }
+.caso-boton { display: inline-flex; align-items: center; justify-content: center; align-self: stretch; min-height: 3.25rem; margin-top: auto; padding: 0 1.5rem; background: var(--olive); color: var(--olive-ink); font-weight: 700; text-decoration: none; }
+.casos-vacio .caso-boton { align-self: center; }
+.caso-boton:hover { background: var(--ink); }
