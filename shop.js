@@ -9,11 +9,11 @@
     {
       id: "pienso",
       group: "comida",
-      kicker: "Comida",
+      kicker: "Ownat",
       name: "Saco de pienso 15 kg",
       price: 28,
-      image: "assets/ownat-saco.jpg?v=ownat-690",
-      funds: "Ownat Classic, 15 kg. Cubre aproximadamente una semana de comida en una colonia de Valdezarza, Canillas o el Parque Juan Carlos I.",
+      image: "assets/ownat-saco.jpg?v=ownat-blanco",
+      funds: "Es la marca que compramos para los gatos a Elavet. Un saco de 15 kg cubre aproximadamente una semana en una colonia.",
       cta: "Comprar saco de pienso"
     },
     {

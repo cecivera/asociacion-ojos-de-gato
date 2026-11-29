@@ -663,8 +663,8 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .donar .beat { margin-top: 1.35rem; }
 .donar .beat + .beat {
   margin-top: 1.75rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line);
+  padding-top: 0;
+  border-top: 0;
 }
 .donar a:not(.btn),
 .contacto a {
@@ -709,7 +709,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
   grid-template-columns: 1fr;
   gap: 1.25rem;
 }
-.vias li { border-top: 2px solid var(--ink); padding-top: 0.85rem; }
+.vias li { border: 0; padding-top: 0; }
 .vias span { display: block; margin-bottom: 0.4rem; font-weight: 600; }
 .vias p { margin: 0; color: var(--muted); }
 
@@ -2134,14 +2134,8 @@ form[data-otra-cantidad],
 }
 .tienda-cat .casa.product .casa-story,
 .pack-catalog .casa.pack .casa-story {
-  flex: 1 1 auto;
-  min-height: 4.2em;
-  max-height: 4.2em;
   margin: 0 0 0.9rem;
-  overflow: hidden;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
+  overflow: visible;
 }
 .qty-pick {
   display: block;
