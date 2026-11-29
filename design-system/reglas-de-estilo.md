@@ -41,3 +41,4 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 ## Contacto y ayuda
 - La dirección de correo no se escribe en el HTML: se usa el formulario (`correo.js` la muestra solo al pulsar).
 - «Apadrinar» lleva a la tienda, no a un formulario.
+- Chat de ayuda: botón «Ayuda» abajo a la derecha, panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.
