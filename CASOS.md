@@ -22,6 +22,6 @@ Cada gato es un bloque en `casos.json`. Las fotos van en `assets/casos/` (cuadra
 
 ## Fichas de ejemplo
 
-Nube, Canela y Pipo son ejemplos con fotos CC0 de Wikimedia Commons. Bórralas cuando haya gatos reales.
+Mango, Nube, Canela y Pipo son ejemplos con fotos CC0 de Wikimedia Commons. Bórralas cuando haya gatos reales.
 
 Publica como reales solo gatos y datos reales, y nunca datos personales de quien adopta o acoge.
