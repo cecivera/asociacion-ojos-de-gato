@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ayudar — Asociación Ojos de Gato</title>
 <meta name="description" content="Voluntariado y donaciones para las colonias de Ojos de Gato en Madrid. Teaming 1 € al mes. Tienda con pienso, veterinario y casitas mikeli.">
-<link rel="stylesheet" href="styles.css?v=publicar-4">
+<link rel="stylesheet" href="styles.css?v=publicar-12">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -34,6 +34,7 @@
   </nav>
 </header>
 <main id="contenido">
+  <div class="ayuda">
   <section class="donar" aria-labelledby="donar-title">
     <p class="kicker"><img class="icon" src="assets/icons/hand-heart.svg" width="24" height="24" alt="">Ayudar</p>
     <h1 id="donar-title">Hacen falta manos y fondos.</h1>
@@ -43,11 +44,7 @@
     </div>
     <div class="beat">
       <h2>Donaciones</h2>
-      <p>Además del pienso está, cada mes, el veterinario. Entre las cinco colonias sumamos unos 3.000 € al mes. En la <a href="tienda.html">tienda</a> puedes pedir un saco, una cura o una casa mikeli. También puedes dejar 1 € al mes en Teaming.</p>
-      <div class="hero-actions">
-        <a class="btn btn-solid" href="https://www.teaming.net/asociacion-ojosdegato-" target="_blank" rel="noopener noreferrer">1 € al mes</a>
-        <a class="btn btn-line" href="tienda.html">Ir a la tienda</a>
-      </div>
+      <p>Además del pienso está, cada mes, el veterinario. Entre las cinco colonias sumamos unos 3.000 € al mes. En la <a href="tienda.html">tienda</a> puedes pedir un saco, una cura o una casa mikeli.</p>
       <ol class="vias">
         <li>
           <span>Parque Juan Carlos I</span>
@@ -64,16 +61,28 @@
       </ol>
     </div>
   </section>
-  <section class="socio" id="socio" aria-labelledby="socio-title">
-    <h2 id="socio-title">Quiero ser socio</h2>
-    <div class="hero-actions">
-      <a class="btn btn-solid" href="tienda.html#socio" data-add="socio-5">5 € al mes</a>
-      <a class="btn btn-solid" href="tienda.html#socio" data-add="socio-10">10 € al mes</a>
-      <a class="btn btn-solid" href="tienda.html#socio" data-add="socio-30">30 € al mes</a>
-      <a class="btn btn-solid" href="tienda.html#socio" data-add="socio-50">50 € al mes</a>
-      <a class="btn btn-line" href="index.html#donacion">Donar una sola vez</a>
+  <section class="dona" id="socio" aria-labelledby="socio-title">
+    <h2 id="socio-title">Hazte socio o dona</h2>
+    <div class="dona-modos" role="group" aria-label="Frecuencia">
+      <button type="button" data-modo="mes" aria-pressed="true">Cada mes</button>
+      <button type="button" data-modo="una" aria-pressed="false">Una sola vez</button>
     </div>
+    <div data-panel="mes">
+      <fieldset class="dona-cuotas"><legend>Elige tu cuota al mes</legend><label><input type="radio" name="cuota" value="1"><span>1&nbsp;€</span></label><label><input type="radio" name="cuota" value="5" checked><span>5&nbsp;€</span></label><label><input type="radio" name="cuota" value="10"><span>10&nbsp;€</span></label><label><input type="radio" name="cuota" value="30"><span>30&nbsp;€</span></label><label><input type="radio" name="cuota" value="50"><span>50&nbsp;€</span></label></fieldset>
+      <button class="dona-boton" type="button" data-add="socio-5" data-socio>Hacerme socio</button>
+      <a class="dona-boton" data-teaming href="https://www.teaming.net/asociacion-ojosdegato-" target="_blank" rel="noopener noreferrer" hidden>Dar 1 € al mes en Teaming</a>
+    </div>
+    <div data-panel="una" hidden>
+      <form data-otra-cantidad id="donacion">
+        <label class="dona-importe">Importe en euros
+          <input type="number" name="euros" inputmode="numeric" min="1" max="500" step="1" required placeholder="De 1 a 500">
+        </label>
+        <button class="dona-boton" type="submit">Añadir a la cesta</button>
+      </form>
+    </div>
+    <p class="dona-cesta"><a href="tienda.html#cesta">Ver la cesta</a></p>
   </section>
+  </div>
 </main>
 <footer class="site-footer">
   <div class="sponsor-strip" id="sponsors">
@@ -99,6 +108,7 @@
     <p class="footer-copy">Asociación Ojos de Gato, 2026. Todos los derechos reservados.</p>
   </div>
 </footer>
-<script src="shop.js?v=24"></script>
+<script src="shop.js?v=publicar-12"></script>
+<script src="donar.js?v=1"></script>
 </body>
 </html>
