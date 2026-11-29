@@ -178,7 +178,7 @@
     donacion: {
       id: "donacion",
       kicker: "Colaboración",
-      name: "Quiero colaborar con otra cantidad",
+      name: "Donación",
       openAmount: true
     }
   };
@@ -495,8 +495,12 @@
       li.className = "cesta-linea";
       if (id === "donacion") {
         li.innerHTML =
-          '<div class="cesta-info"><strong>' + p.name + "</strong><span>" +
-          money(qty) + "</span></div>" +
+          '<div class="cesta-info"><strong>' + p.name + "</strong><span>" + p.kicker + "</span></div>" +
+          '<div class="qty">' +
+          '<button type="button" data-donar-paso="-5" aria-label="Donar 5 € menos">−</button>' +
+          '<span aria-live="polite">' + money(qty) + "</span>" +
+          '<button type="button" data-donar-paso="5" aria-label="Donar 5 € más">+</button>' +
+          "</div>" +
           '<p class="cesta-linea-total">' + money(qty) + "</p>" +
           '<button class="cesta-quitar" type="button" data-remove="' + id + '">Quitar</button>';
       } else {
@@ -629,9 +633,26 @@
     renderCart();
   }
 
+  // «tienda.html?donar=10#cesta» llega con la donación ya puesta en la cesta.
+  function donarDesdeEnlace() {
+    var pedido = /[?&]donar=(\d{1,3})(&|$)/.exec(location.search);
+    var cesta = document.getElementById("cesta");
+    if (!pedido || !cesta) return;
+    var euros = Number(pedido[1]);
+    var cart = readCart();
+    if (!cart.donacion && euros >= 1 && euros <= 500) {
+      cart.donacion = euros;
+      writeCart(cart);
+    }
+    // Se quita de la dirección: recargar no vuelve a añadirla.
+    history.replaceState(null, "", location.pathname + "#cesta");
+    window.setTimeout(function () { cesta.scrollIntoView(); }, 0);
+  }
+
   function onReady() {
     renderCatalog();
     addStaticColors();
+    donarDesdeEnlace();
     renderAll();
     paintPayMode();
     loadPayStatus();
@@ -686,6 +707,13 @@
         window.setTimeout(function () {
           if (add.isConnected) add.textContent = original;
         }, 1400);
+        return;
+      }
+      var paso = event.target.closest("[data-donar-paso]");
+      if (paso) {
+        var donado = readCart();
+        donado.donacion = Math.min(500, Math.max(5, (donado.donacion || 0) + Number(paso.getAttribute("data-donar-paso"))));
+        writeCart(donado);
         return;
       }
       var inc = event.target.closest("[data-inc]");

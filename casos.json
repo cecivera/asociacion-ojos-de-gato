@@ -12,7 +12,7 @@
     "botones": [
       {
         "texto": "Gastos veterinarios",
-        "enlace": "donar.html#donacion"
+        "enlace": "tienda.html?donar=10#cesta"
       }
     ]
   },

@@ -10,7 +10,7 @@
   }[estado];
   var accion = {
     adopcion: ["Quiero adoptar", "contacto.html"],
-    tratamiento: ["Quiero ayudar", "donar.html#donacion"]
+    tratamiento: ["Quiero ayudar", "tienda.html?donar=10#cesta"]
   }[estado];
 
   function crear(etiqueta, clase, texto) {
