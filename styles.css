@@ -2254,6 +2254,93 @@ form[data-otra-cantidad],
 .tienda-cat .casa.product,
 .qty-pick select,
 .lote-cantidad select,
-.folleto img {
+.folleto img,
+.ficha-chips li,
+.btn-comprar {
   border-radius: 0 !important;
+}
+.ficha-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 0.45rem;
+}
+.ficha-head h2,
+.ficha-head h3 {
+  min-height: 0 !important;
+  margin: 0 !important;
+  flex: 1 1 auto;
+}
+.ficha-head .casa-price {
+  margin: 0 !important;
+  font-size: 1.35rem;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.ficha-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0 0 0.9rem;
+  padding: 0;
+  list-style: none;
+}
+.ficha-chips li {
+  border: 1px solid #e4dccf;
+  padding: 0.28rem 0.55rem;
+  font-size: 0.78rem;
+  line-height: 1.2;
+  color: var(--muted);
+  background: #fff;
+}
+.compra-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6rem;
+  margin-top: auto;
+}
+.compra-row .qty-pick {
+  margin: 0 !important;
+  flex: 0 0 7.25rem;
+}
+.compra-row .qty-pick span {
+  display: block;
+  margin: 0 0 0.25rem;
+  font-size: 0.72rem;
+  line-height: 1.2;
+  color: var(--muted);
+}
+.compra-row .qty-pick select {
+  min-height: 2.75rem;
+}
+.compra-row .btn-comprar {
+  flex: 1 1 auto;
+  align-self: flex-end;
+  width: auto !important;
+  height: 2.75rem !important;
+  min-height: 2.75rem !important;
+  max-height: 2.75rem !important;
+  margin: 0 !important;
+  padding: 0 1rem !important;
+  background: var(--olive);
+  border-color: var(--olive);
+  color: #fff;
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
+}
+.compra-row .btn-comprar:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+.pack-catalog .casa.pack {
+  padding: 0 0 1.15rem;
+}
+.pack-catalog .casa.pack .casa-photo {
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+.pack-catalog .casa.pack .casa-body {
+  padding: 0.5rem 1.5rem 0;
 }

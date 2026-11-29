@@ -54,7 +54,8 @@
       name: "Casita Colonia",
       price: 25,
       image: "assets/casita-real.jpg?v=casita-real-540",
-      funds: "Dos estancias, para dormir y para el comedero. Confirmamos el plazo; el pago va con tarjeta en euros.",
+      chips: ["Resistente", "Muy ligera", "Fácil de armar"],
+      funds: "Un techo seco y abrigado para un gato de la calle.",
       cta: "Comprar casita"
     },
     {
@@ -239,10 +240,21 @@
   }
 
   function qtySelect() {
-    var html = '<label class="qty-pick"><span class="visually-hidden">Cantidad</span><select data-qty>';
+    var html = '<label class="qty-pick"><span>Cantidad</span><select data-qty>';
     var i;
-    for (i = 1; i <= 10; i++) html += '<option value="' + i + '">Cantidad: ' + i + "</option>";
+    for (i = 1; i <= 10; i++) html += '<option value="' + i + '">' + i + "</option>";
     return html + "</select></label>";
+  }
+
+  function chipsHtml(p) {
+    if (!p.chips || !p.chips.length) return "";
+    return '<ul class="ficha-chips">' + p.chips.map(function (chip) {
+      return "<li>" + chip + "</li>";
+    }).join("") + "</ul>";
+  }
+
+  function buyRow(selectHtml, buttonHtml) {
+    return '<div class="compra-row">' + selectHtml + buttonHtml + "</div>";
   }
 
   function renderCounts() {
@@ -261,35 +273,36 @@
   function cardHtml(p) {
     if (p.lots) {
       var options = p.lots.map(function (lot, i) {
-        var prefix = p.optionPrefix != null ? p.optionPrefix : "Cantidad: ";
+        var prefix = p.optionPrefix != null ? p.optionPrefix : "";
         return '<option value="' + lot.id + '"' + (i === 0 ? " selected" : "") + ">" + prefix + lot.label + "</option>";
       }).join("");
       return (
         '<article class="casa product" id="' + p.id + '">' +
         productImage(p) +
         '<div class="casa-body">' +
-        '<p class="casa-status">' + p.kicker + "</p>" +
-        "<h3>" + p.name + "</h3>" +
-        '<p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p>" +
+        '<div class="ficha-head"><h3>' + p.name + '</h3><p class="casa-price" data-lote-precio>' + money(p.lots[0].price) + "</p></div>" +
         '<p class="casa-story">' + p.funds + "</p>" +
-        '<label class="qty-pick"><span class="visually-hidden">Cantidad</span><select data-lote>' + options + "</select></label>" +
-        '<button class="btn btn-solid btn-sm" type="button" data-add-lote>Comprar</button>' +
+        chipsHtml(p) +
+        buyRow(
+          '<label class="qty-pick"><span>Cantidad</span><select data-lote>' + options + "</select></label>",
+          '<button class="btn btn-solid btn-comprar" type="button" data-add-lote>Comprar</button>'
+        ) +
         "</div></article>"
       );
     }
     var sold = p.soldOut
-      ? '<p class="casa-sold-note">Ya no hay</p><button class="btn btn-line" type="button" disabled>Ya no hay</button>'
-      : '<button class="btn btn-solid btn-sm" type="button" data-add="' + p.id + '">Comprar</button>';
+      ? '<button class="btn btn-line btn-comprar" type="button" disabled>Ya no hay</button>'
+      : '<button class="btn btn-solid btn-comprar" type="button" data-add="' + p.id + '">Comprar</button>';
     return (
       '<article class="casa product' + (p.soldOut ? " is-sold" : "") + '" id="' + p.id + '">' +
       productImage(p) +
       '<div class="casa-body">' +
-      '<p class="casa-status">' + (p.soldOut ? "Ya no hay" : p.kicker) + "</p>" +
-      "<h3>" + p.name + "</h3>" +
-      '<p class="casa-price">' + money(p.price) + "</p>" +
+      '<div class="ficha-head"><h3>' + p.name + '</h3><p class="casa-price">' + money(p.price) + "</p></div>" +
       '<p class="casa-story">' + p.funds + "</p>" +
-      (p.soldOut ? "" : qtySelect()) +
-      sold +
+      chipsHtml(p) +
+      (p.soldOut
+        ? '<p class="casa-sold-note">Ya no hay</p>' + sold
+        : buyRow(qtySelect(), sold)) +
       "</div></article>"
     );
   }
