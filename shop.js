@@ -138,7 +138,7 @@
       kicker: "Ropa",
       name: "Camiseta Ojos de Gato",
       price: 18,
-      image: "assets/camiseta-sagrados.jpg?v=sin-texto",
+      image: "assets/camiseta-logo.jpg",
       funds: "",
       cta: "Comprar"
     },
@@ -148,7 +148,7 @@
       kicker: "Ropa",
       name: "Camiseta Oreja cortada",
       price: 18,
-      image: "assets/camiseta-oreja.jpg?v=estampada-beige",
+      image: "assets/camiseta-logo-estampada.jpg",
       funds: "",
       cta: "Comprar"
     },
@@ -158,7 +158,7 @@
       kicker: "Ropa",
       name: "Sudadera Colonia",
       price: 35,
-      image: "assets/sudadera-sagrados.jpg?v=sin-texto",
+      image: "assets/sudadera-logo.jpg",
       funds: "",
       cta: "Comprar"
     },
