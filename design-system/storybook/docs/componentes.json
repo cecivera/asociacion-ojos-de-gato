@@ -388,5 +388,31 @@
       "tienda.html",
       "styles.css"
     ]
+  },
+  "comprar": {
+    "figma": "Comprar / Elegir y añadir",
+    "titulo": "Componentes/Comprar",
+    "archivo": "comprar.stories.js",
+    "resumen": "Botones de importe de la portada: primero se elige y después se añade a la cesta.",
+    "uso": [
+      "En la portada, bajo «Comprar»."
+    ],
+    "variantes": [
+      "Opción: Sin elegir, Elegida u Otra cantidad."
+    ],
+    "comportamiento": [
+      "Sin bordes; la opción elegida se rellena en azul.",
+      "«Añadir a la cesta» no cambia de página.",
+      "En móvil, las opciones van de dos en dos."
+    ],
+    "accesibilidad": [
+      "Son botones de opción dentro de un grupo con título.",
+      "«Otra cantidad» tiene nombre y admite de 1 a 500 €."
+    ],
+    "codigo": [
+      "index.html",
+      "shop.js",
+      "styles.css"
+    ]
   }
 }
