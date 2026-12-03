@@ -9,6 +9,8 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos y las casitas. Plus Jakarta Sans.
 - Esquinas rectas en tarjetas, botones y campos. Las muestras de color son redondas.
 
+- Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
+
 ## Imágenes
 - Fotos reales. Sin maquetas dibujadas ni carteles ilustrados.
 - Los productos se ven **enteros**, nunca recortados.

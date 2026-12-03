@@ -33,7 +33,7 @@ Archivos: `tokens.css`, `tokens.json`.
 
 ## Iconos
 
-Trazo negro `#000000`, set Lucide recortado a lo que usa la asociación (colonias, donar, veterinario, oreja):
+Trazo negro `#000000` de 1,5 px (en `icons/trazo-1/` y `icons/trazo-2/`, los otros grosores), set Lucide recortado a lo que usa la asociación (colonias, donar, veterinario, oreja):
 
 - `cat.svg`
 - `check.svg`
