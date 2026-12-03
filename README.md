@@ -87,7 +87,7 @@ Shop checkout is **Stripe Checkout in euros** (Visa, Mastercard, Apple Pay, Goog
 
 ### Brand
 
-The association is **Ojos de Gato**. **mikeli** (lowercase) is only the cat-house brand. Black and white, Plus Jakarta Sans. Mark: two-cat yin-yang.
+The association is **Ojos de Gato**. **mikeli** (lowercase) is only the cat-house brand. Black and white with blue accent `#0057B8`, Plus Jakarta Sans. Mark: one-cat yin-yang in blue.
 
 | What | Where |
 | --- | --- |

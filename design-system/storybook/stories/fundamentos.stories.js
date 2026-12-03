@@ -34,7 +34,7 @@ export const Tipografia = () =>
   [400, 500, 600, 700].map((p) => `<p style="font-weight:${p};font-size:2rem;margin:0 0 16px">Plus Jakarta Sans ${p}: la oreja cortada</p>`).join("");
 Tipografia.storyName = "Tipografía";
 
-const ICONOS = "cat cat-oreja check circle-alert ear euro external-link hand-heart heart-handshake heart house mail map-pin paw-print scissors shopping-bag stethoscope".split(" ");
+const ICONOS = "building casita cat cat-oreja check circle-alert ear euro external-link hand-heart heart-handshake heart house mail map-pin paw-print scissors shopping-bag stethoscope".split(" ");
 export const Iconos = () =>
   `<div style="display:flex;flex-wrap:wrap;gap:16px">${ICONOS.map((n) => `<div style="width:120px;text-align:center"><img src="assets/icons/${n}.svg" width="24" height="24" alt=""><p style="font-size:.75rem">${n}</p></div>`).join("")}</div>`;
 

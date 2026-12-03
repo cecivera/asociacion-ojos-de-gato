@@ -2388,14 +2388,14 @@ form[data-otra-cantidad],
 .dona h2 { margin: 0 0 1.25rem; font-size: 1.5rem; }
 .dona-modos { display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 1.25rem; }
 .dona-modos button { min-height: 3rem; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); font: 600 0.95rem var(--sans); cursor: pointer; }
-.dona-modos button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.dona-modos button[aria-pressed="true"] { background: var(--accent); color: var(--paper); }
 .dona-cuotas { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.4rem; margin: 0 0 1rem; padding: 0; border: 0; }
 .dona-cuotas legend { margin-bottom: 0.5rem; padding: 0; font-size: 0.8125rem; font-weight: 600; }
 .dona-cuotas label { position: relative; }
 .dona-cuotas input { position: absolute; opacity: 0; }
 .dona-cuotas span { display: grid; place-items: center; min-height: 3.5rem; border: 1px solid var(--line); background: var(--paper); font-weight: 700; cursor: pointer; }
-.dona-cuotas input:checked + span { border-color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); color: var(--ink); }
-.dona-cuotas input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 2px; }
+.dona-cuotas input:checked + span { border-color: var(--accent); background: var(--accent); color: var(--paper); }
+.dona-cuotas input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
 .dona-importe { display: grid; gap: 0.5rem; margin-bottom: 1rem; font-size: 0.8125rem; font-weight: 600; }
 .dona-importe input { min-height: 3.5rem; padding: 0 0.85rem; border: 1px solid var(--line); background: var(--paper); font: 400 1rem var(--sans); }
 .dona-boton { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 3.25rem; border: 0; background: var(--ink); color: #fff; font: 700 1rem var(--sans); text-decoration: none; cursor: pointer; }
@@ -2430,7 +2430,7 @@ form[data-otra-cantidad],
 .dona h2 { margin-bottom: 2rem; }
 .dona-modos { gap: 0.5rem; margin-bottom: 2rem; }
 .dona-modos button { min-height: 3.5rem; border-color: var(--line); }
-.dona-modos button[aria-pressed="true"] { border-color: var(--ink); }
+.dona-modos button[aria-pressed="true"] { border-color: var(--accent); }
 .dona-modos button:focus { outline: none; }
 .dona-modos button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .dona-cuotas { gap: 0.5rem; margin-bottom: 2rem; }
@@ -2538,7 +2538,7 @@ form[data-otra-cantidad],
 .caso-importes span { min-height: 3rem; }
 .caso-importes .caso-otra { position: static; opacity: 1; width: 100%; min-width: 0; min-height: 3rem; padding: 0 0.25rem; border: 1px solid var(--line); border-radius: 0; background: var(--paper); color: var(--ink); font: 700 0.875rem var(--sans); text-align: center; appearance: textfield; -moz-appearance: textfield; }
 .caso-otra::-webkit-inner-spin-button, .caso-otra::-webkit-outer-spin-button { -webkit-appearance: none; }
-.caso-importes .caso-otra:not(:placeholder-shown) { border-color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.caso-importes .caso-otra:not(:placeholder-shown) { border-color: var(--accent); background: var(--accent); color: var(--paper); }
 /* La etiqueta va sobre la foto: nombres y botones quedan a la misma altura */
 .casos .caso { position: relative; }
 .casos .caso .caso-etiqueta { position: absolute; top: 0.75rem; left: 0.75rem; z-index: 1; margin: 0; }

@@ -28,7 +28,7 @@ Archivos: `tokens.css`, `tokens.json`.
 
 ## Marca
 
-- `marca/mark.svg` — isotipo (yin-yang de dos gatos)
+- `marca/mark.svg` — isotipo (yin-yang con un gato, en azul de acento)
 - `marca/logo.svg` — lockup horizontal
 - `marca/casita-*.svg` — pictogramas de colonia / invierno / oreja
 
@@ -36,6 +36,8 @@ Archivos: `tokens.css`, `tokens.json`.
 
 Trazo negro `#000000` de 1,5 px (en `icons/trazo-1/` y `icons/trazo-2/`, los otros grosores), set Lucide recortado a lo que usa la asociación (colonias, donar, veterinario, oreja):
 
+- `building.svg` (para empresas)
+- `casita.svg` (nuestra casita, en Colonias)
 - `cat.svg`
 - `check.svg`
 - `circle-alert.svg`
