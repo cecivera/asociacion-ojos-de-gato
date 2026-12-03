@@ -57,4 +57,4 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - El botón de un caso en tratamiento se llama «Ir a la cesta» y lleva directo allí, con el importe elegido en la propia ficha (5, 25, 50 € u otra cantidad, escrita en la cuarta casilla; 25 marcado) y botones − y + para cambiar el importe. Sin páginas intermedias.
 - La dirección de correo no se escribe en el HTML: se usa el formulario (`correo.js` la muestra solo al pulsar).
 - «Apadrinar» lleva a la tienda, no a un formulario.
-- Chat de ayuda: botón abajo a la derecha, un bocadillo negro con el gato de la oreja cortada (sin texto), panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.
+- Chat de ayuda: botón abajo a la derecha, un bocadillo negro con el gato de la oreja cortada, sin nariz e inclinado a la izquierda (sin texto), panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.
