@@ -13,7 +13,8 @@ Iconos, marca, fuentes y tokens de color de la asociación. Extraídos de la web
 
 | Token | Hex | Uso |
 | --- | --- | --- |
-| `--ink` | `#000000` | Texto, marca y botones |
+| `--ink` | `#000000` | Texto, marca y botones «Comprar» |
+| `--accent` | `#0057B8` | Toques: acción principal, cifras, contador, pestaña activa. El logo nunca va en azul |
 | `--muted` | `#5f5f5f` | Texto secundario y hover |
 | `--line` | `#e5e5e5` | Bordes |
 | `--soft` | `#f5f5f5` | Fondos suaves |

@@ -30,6 +30,7 @@
 :root {
   --paper: #ffffff;
   --ink: #000000;
+  --accent: #0057B8;
   --muted: #5f5f5f;
   --line: #e5e5e5;
   --soft: #f5f5f5;
@@ -398,6 +399,9 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .btn-solid { background: var(--ink); color: var(--paper); }
 .btn-solid:hover { background: var(--muted); border-color: var(--muted); }
 .btn-line:hover { background: #f5f5f5; }
+/* Azul de acento: solo la acción principal; los «Comprar» de las fichas siguen en negro */
+.btn-solid:not(.btn-comprar) { background: var(--accent); border-color: var(--accent); }
+.btn-solid:not(.btn-comprar):hover { background: #00468f; border-color: #00468f; }
 
 .notes, .steps { list-style: none; margin: 1.5rem 0 0; padding: 0; }
 .notes li {
@@ -754,7 +758,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1.05;
-  color: var(--ink);
+  color: var(--accent);
 }
 .cifras span {
   display: block;
@@ -1108,7 +1112,7 @@ footer p { margin: 0; overflow-wrap: anywhere; }
   margin-left: 0.3rem;
   padding: 0 0.28rem;
   border-radius: 999px;
-  background: var(--ink);
+  background: var(--accent);
   color: var(--paper);
   font-size: 0.68rem;
   font-weight: 700;
@@ -2329,13 +2333,13 @@ form[data-otra-cantidad],
 .acceso { display: grid; width: min(62rem, 100%); margin: 0 auto; padding: clamp(1.25rem, 5vw, 3rem) var(--pad); }
 .acceso [hidden] { display: none !important; }
 .acceso-foto { margin: 0; min-height: 11rem; max-height: 14rem; overflow: hidden; }
-.acceso-foto img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 34%; }
+.acceso-foto img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .acceso-panel { padding: clamp(1.5rem, 5vw, 3rem); background: var(--soft); }
 .acceso h1 { margin: 0 0 1.5rem; font-size: clamp(1.75rem, 4vw, 2.25rem); }
 .acceso-modos { display: grid; grid-template-columns: 1fr 1fr; margin: 0 0 1.5rem; border-bottom: 1px solid var(--line); }
 .acceso .acceso-tab { min-height: 44px; margin: 0 0 -1px; padding: 0.5rem; border: 0; border-bottom: 3px solid transparent;
   background: none; color: var(--muted); font: 600 0.95rem var(--sans); cursor: pointer; }
-.acceso .acceso-tab[aria-selected="true"] { border-bottom-color: var(--ink); color: var(--ink); }
+.acceso .acceso-tab[aria-selected="true"] { border-bottom-color: var(--accent); color: var(--ink); }
 .acceso-social { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
 .acceso-red { display: flex; flex-direction: column; align-items: center; gap: 0.4rem; padding: 0.8rem 0.25rem;
   border: 1px solid var(--line); background: var(--paper); color: var(--ink); font: 500 0.8125rem var(--sans); cursor: pointer; }
@@ -2348,8 +2352,8 @@ form[data-otra-cantidad],
 .acceso .consulta-form input { width: 100%; min-height: 3rem; margin: 0; padding: 0 0.85rem; border: 1px solid var(--line);
   background: var(--paper); color: var(--ink); font: 400 1rem var(--sans); }
 .acceso .consulta-form input:focus { border-color: var(--ink); outline: 2px solid var(--ink); outline-offset: 0; }
-.acceso .consulta-form .btn { justify-self: stretch; min-height: 3rem; margin-top: 0.5rem; border-color: var(--ink); background: var(--ink); color: var(--paper); }
-.acceso .consulta-form .btn:hover { border-color: var(--ink); background: var(--ink); }
+.acceso .consulta-form .btn { justify-self: stretch; min-height: 3rem; margin-top: 0.5rem; border-color: var(--accent); background: var(--accent); color: var(--paper); }
+.acceso .consulta-form .btn:hover { border-color: #00468f; background: #00468f; }
 .acceso-dentro { display: grid; gap: 1.5rem; }
 .acceso-saludo { margin: 0; font-size: 1.25rem; }
 .acceso-atajos { display: grid; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
@@ -2540,3 +2544,13 @@ form[data-otra-cantidad],
 .casos .caso .caso-etiqueta { position: absolute; top: 0.75rem; left: 0.75rem; z-index: 1; margin: 0; }
 button.caso-boton { border: 0; font-family: var(--sans); }
 button.caso-boton:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* Acento en la acción principal de contacto, donar y fichas de casos */
+button.dona-boton,
+a.caso-boton:not(.caso-boton-linea),
+button.caso-boton:not(.caso-boton-linea),
+main form.formulario button[type="submit"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+button.dona-boton:hover,
+a.caso-boton:not(.caso-boton-linea):hover,
+button.caso-boton:not(.caso-boton-linea):hover,
+main form.formulario button[type="submit"]:hover { background: #00468f; border-color: #00468f; }

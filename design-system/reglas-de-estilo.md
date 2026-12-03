@@ -6,7 +6,8 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, blanco y negro, con **borde fino negro**, sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
 - El corte va en la **oreja izquierda del gato** (a la derecha de quien mira). Todo gato dibujado la lleva cortada.
 - Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
-- Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos y las casitas. Plus Jakarta Sans.
+- Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos, las casitas y el acento. Plus Jakarta Sans.
+- **Azul de acento `#0057B8`**, solo en toques: botón principal de cada página (hover `#00468f`), cifras de la portada, contador de la cesta, pestaña activa y fondo de la foto de la cuenta. Los «Comprar» de las fichas siguen en negro. El logo nunca va en azul.
 - Esquinas rectas en tarjetas, botones y campos. Las muestras de color son redondas.
 
 - Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
