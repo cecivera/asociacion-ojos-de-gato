@@ -3,7 +3,7 @@
 Decisiones de la asociación sobre la web. Valen para el código y para Figma. Si cambia una, se actualiza aquí.
 
 ## Marca
-- El logo es el yin-yang de dos gatos, blanco y negro, plano, con ojos y nariz y sin orejas (`marca/mark.svg`). Es la única excepción a la oreja cortada.
+- El logo es el yin-yang de dos gatos (`marca/mark.svg`): plano, blanco y negro, **sin aro y sin narices**. La gata blanca lleva las orejas dentro, macizas; las del gato negro salen de su cabeza sobre la mitad blanca y la de la izquierda (según se mira) está cortada. Ojos del negro: blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. El logo es la única excepción a la regla del lado del corte que viene debajo. La versión anterior está en `marca/anterior-yinyang/`.
 - El corte va en la **oreja izquierda del gato** (a la derecha de quien mira). Todo gato dibujado la lleva cortada.
 - Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
 - Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos y las casitas. Plus Jakarta Sans.
@@ -58,3 +58,4 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - La dirección de correo no se escribe en el HTML: se usa el formulario (`correo.js` la muestra solo al pulsar).
 - «Apadrinar» lleva a la tienda, no a un formulario.
 - Chat de ayuda: botón abajo a la derecha, un bocadillo negro con el gato de la oreja cortada, sin nariz e inclinado a la izquierda (sin texto), panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.
+- Firma de correo: todo el texto en negro `#000000`, sin grises, y la línea separadora en negro.
