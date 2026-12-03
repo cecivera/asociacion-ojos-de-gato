@@ -6,20 +6,18 @@ Iconos, marca, fuentes y tokens de color de la asociación. Extraídos de la web
 
 | Archivo | Contenido | En el repositorio |
 | --- | --- | --- |
-| [OG — icons](https://www.figma.com/design/4bW9ViPmg7yKE36xjoZrnP/OG-%E2%80%94-icons?node-id=1-7) | 16 iconos Lucide, 24 × 24, trazo oliva | `icons/` y `../assets/icons/` |
+| [OG — icons](https://www.figma.com/design/4bW9ViPmg7yKE36xjoZrnP/OG-%E2%80%94-icons?node-id=1-7) | 16 iconos Lucide, 24 × 24, trazo negro | `icons/` y `../assets/icons/` |
 | [Ojos de Gato — Componentes](https://www.figma.com/design/3M5BNWBGlBxlj3wG83nrfR/Ojos-de-Gato-%E2%80%94-Componentes?node-id=0-1) | Fundamentos, iconos y componentes con las mismas variantes que el Storybook | `storybook/stories/` |
 
 ## Color
 
 | Token | Hex | Uso |
 | --- | --- | --- |
-| `--olive` / ojo | `#867f4a` | Acento, kickers, marca |
+| `--ink` | `#000000` | Texto, marca y botones |
+| `--muted` | `#5f5f5f` | Texto secundario y hover |
+| `--line` | `#e5e5e5` | Bordes |
+| `--soft` | `#f5f5f5` | Fondos suaves |
 | `--paper` | `#ffffff` | Fondo |
-| `--paper-warm` | `#f5f1eb` | Ojos del isotipo, papel cálido |
-| `--ink` | `#2a2218` | Texto y botones sólidos |
-| `--muted` | `#574c3a` | Texto secundario |
-| `--line` | `#ddd4c4` | Bordes |
-| `--brick` | `#6a322c` | Muro / terracota de la foto |
 
 Archivos: `tokens.css`, `tokens.json`.
 
@@ -29,13 +27,13 @@ Archivos: `tokens.css`, `tokens.json`.
 
 ## Marca
 
-- `marca/mark.svg` — isotipo (oreja izquierda cortada)
+- `marca/mark.svg` — isotipo (yin-yang de dos gatos)
 - `marca/logo.svg` — lockup horizontal
 - `marca/casita-*.svg` — pictogramas de colonia / invierno / oreja
 
 ## Iconos
 
-Trazo oliva `#867f4a`, set Lucide recortado a lo que usa la asociación (colonias, donar, veterinario, oreja):
+Trazo negro `#000000`, set Lucide recortado a lo que usa la asociación (colonias, donar, veterinario, oreja):
 
 - `cat.svg`
 - `check.svg`

@@ -19,7 +19,7 @@ El pago de la tienda es **Stripe Checkout en euros** (Visa, Mastercard, Apple Pa
 
 ### Marca
 
-La asociación es **Ojos de Gato**. **mikeli** (minúsculas) es solo la marca de las casitas. Oliva `#867f4a`, fondo blanco, Plus Jakarta Sans. Isotipo de gato con oreja cortada, ojos almendrados e inclinación a la izquierda.
+La asociación es **Ojos de Gato**. **mikeli** (minúsculas) es solo la marca de las casitas. Blanco y negro, Plus Jakarta Sans. Isotipo: yin-yang de dos gatos.
 
 | Qué | Dónde |
 | --- | --- |
@@ -87,7 +87,7 @@ Shop checkout is **Stripe Checkout in euros** (Visa, Mastercard, Apple Pay, Goog
 
 ### Brand
 
-The association is **Ojos de Gato**. **mikeli** (lowercase) is only the cat-house brand. Olive `#867f4a`, white page, Plus Jakarta Sans. Cat mark with a clipped ear, almond eyes, slight tilt to the left.
+The association is **Ojos de Gato**. **mikeli** (lowercase) is only the cat-house brand. Black and white, Plus Jakarta Sans. Mark: two-cat yin-yang.
 
 | What | Where |
 | --- | --- |

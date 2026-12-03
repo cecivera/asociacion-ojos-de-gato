@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="oreja-title">
   <title id="oreja-title">Casita Oreja, dibujo de un refugio pequeño de una plaza</title>
-  <rect width="480" height="360" fill="#efe8de"/>
-  <rect x="0" y="292" width="480" height="68" fill="#ddd4c4"/>
-  <polygon points="96,176 240,78 384,176" fill="#867f4a"/>
+  <rect width="480" height="360" fill="#f5f5f5"/>
+  <rect x="0" y="292" width="480" height="68" fill="#e5e5e5"/>
+  <polygon points="96,176 240,78 384,176" fill="#000000"/>
   <polygon points="240,78 384,176 360,176 240,100" fill="#6f6940"/>
-  <rect x="118" y="176" width="244" height="128" fill="#f5f1eb"/>
-  <rect x="118" y="176" width="244" height="8" fill="#867f4a"/>
-  <rect x="118" y="296" width="244" height="10" fill="#2a2218"/>
-  <circle cx="240" cy="248" r="28" fill="#2a2218"/>
-  <circle cx="240" cy="248" r="22" fill="#efe8de"/>
-  <rect x="168" y="198" width="36" height="28" fill="#867f4a"/>
-  <rect x="276" y="198" width="36" height="28" fill="#867f4a"/>
+  <rect x="118" y="176" width="244" height="128" fill="#ffffff"/>
+  <rect x="118" y="176" width="244" height="8" fill="#000000"/>
+  <rect x="118" y="296" width="244" height="10" fill="#000000"/>
+  <circle cx="240" cy="248" r="28" fill="#000000"/>
+  <circle cx="240" cy="248" r="22" fill="#f5f5f5"/>
+  <rect x="168" y="198" width="36" height="28" fill="#000000"/>
+  <rect x="276" y="198" width="36" height="28" fill="#000000"/>
 </svg>

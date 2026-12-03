@@ -15,8 +15,8 @@
       "Estado: Normal o Deshabilitado."
     ],
     "comportamiento": [
-      "El principal pasa de tinta a oliva al pasar el ratón.",
-      "Dentro de una ficha de la tienda, «Comprar» es oliva y pasa a tinta.",
+      "El principal pasa de tinta a gris al pasar el ratón.",
+      "Dentro de una ficha de la tienda, «Comprar» es tinta y pasa a gris.",
       "Esquinas rectas."
     ],
     "accesibilidad": [
@@ -317,7 +317,7 @@
     "figma": "Botón de ayuda",
     "titulo": "Componentes/Botón de ayuda",
     "archivo": "boton-ayuda.stories.js",
-    "resumen": "Bocadillo oliva con el gato de la oreja cortada que abre el chat.",
+    "resumen": "Bocadillo negro con el gato de la oreja cortada que abre el chat.",
     "uso": [
       "Fijo abajo a la derecha."
     ],

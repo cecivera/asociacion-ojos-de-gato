@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="c-oreja-title">
   <title id="c-oreja-title">Camiseta Oreja cortada</title>
-  <rect width="480" height="360" fill="#efe8de"/>
-  <path fill="#f5f1eb" d="M156 92 L198 118 L198 292 L282 292 L282 118 L324 92 L348 128 L318 158 L318 308 L162 308 L162 158 L132 128 Z"/>
-  <path fill="#867f4a" d="M210 96 L240 78 L270 96 L270 118 L240 108 L210 118 Z"/>
-  <circle cx="228" cy="186" r="10" fill="#2a2218"/>
-  <path fill="#2a2218" d="M248 176 L268 186 L248 196 Z"/>
+  <rect width="480" height="360" fill="#f5f5f5"/>
+  <path fill="#ffffff" d="M156 92 L198 118 L198 292 L282 292 L282 118 L324 92 L348 128 L318 158 L318 308 L162 308 L162 158 L132 128 Z"/>
+  <path fill="#000000" d="M210 96 L240 78 L270 96 L270 118 L240 108 L210 118 Z"/>
+  <circle cx="228" cy="186" r="10" fill="#000000"/>
+  <path fill="#000000" d="M248 176 L268 186 L248 196 Z"/>
 </svg>

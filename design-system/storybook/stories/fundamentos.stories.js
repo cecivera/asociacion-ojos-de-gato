@@ -4,20 +4,18 @@ export default {
     docs: {
       description: {
         component:
-          "Color, tipografía, iconos y marca de la asociación. Esquinas rectas; solo las muestras de color son redondas. El gato dibujado lleva siempre la oreja izquierda cortada. [Reglas de estilo](https://github.com/cecivera/asociacion-ojos-de-gato/blob/main/design-system/reglas-de-estilo.md) · [Archivo en GitHub](https://github.com/cecivera/asociacion-ojos-de-gato/blob/main/design-system/storybook/stories/fundamentos.stories.js)"
+          "Color, tipografía, iconos y marca de la asociación. Esquinas rectas; solo las muestras de color son redondas. El gato dibujado lleva la oreja izquierda cortada, salvo en el logo. [Reglas de estilo](https://github.com/cecivera/asociacion-ojos-de-gato/blob/main/design-system/reglas-de-estilo.md) · [Archivo en GitHub](https://github.com/cecivera/asociacion-ojos-de-gato/blob/main/design-system/storybook/stories/fundamentos.stories.js)"
       }
     }
   }
 };
 
 const COLORES = [
-  ["--ink", "Tinta", "texto y bordes principales"],
-  ["--muted", "Apagado", "texto secundario"],
-  ["--olive", "Oliva", "marca y acción"],
-  ["--olive-50", "Oliva 50", "fondos suaves"],
+  ["--ink", "Tinta", "texto, marca y acción"],
+  ["--muted", "Apagado", "texto secundario y hover"],
   ["--line", "Línea", "separadores"],
-  ["--paper", "Papel", "fondo"],
-  ["--brick", "Muro", "acento de la foto"]
+  ["--soft", "Suave", "fondos suaves"],
+  ["--paper", "Papel", "fondo"]
 ];
 
 export const Color = () => {

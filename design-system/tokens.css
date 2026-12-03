@@ -30,13 +30,10 @@
 
 :root {
   --paper: #ffffff;
-  --paper-warm: #f5f1eb;
-  --ink: #2a2218;
-  --muted: #574c3a;
-  --line: #ddd4c4;
-  --olive: #867f4a;
-  --olive-ink: #ffffff;
-  --brick: #6a322c;
+  --soft: #f5f5f5;
+  --ink: #000000;
+  --muted: #5f5f5f;
+  --line: #e5e5e5;
   --pad: clamp(1rem, 4vw, 1.75rem);
   --measure: 70rem;
   --sans: "Plus Jakarta Sans", system-ui, sans-serif;

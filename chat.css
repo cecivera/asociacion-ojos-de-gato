@@ -9,7 +9,7 @@
   border: 0;
   background: url("assets/chat-gato.svg") center / contain no-repeat;
   cursor: pointer;
-  filter: drop-shadow(0 4px 8px rgb(42 34 24 / 0.2));
+  filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.2));
   transition: transform 0.15s;
 }
 .chat-boton:hover { transform: translateY(-4px); }
@@ -27,7 +27,7 @@
   height: min(560px, calc(100dvh - 104px));
   border: 1px solid var(--line);
   background: var(--paper);
-  box-shadow: 0 16px 48px rgb(42 34 24 / 0.18);
+  box-shadow: 0 16px 48px rgb(0 0 0 / 0.18);
   font-size: 0.9375rem;
   line-height: 1.5;
 }
@@ -76,7 +76,7 @@
 }
 .chat-mensajes { display: flex; flex-direction: column; gap: 16px; }
 .chat-suyo, .chat-mio { padding: 16px; overflow-wrap: anywhere; }
-.chat-suyo { margin-right: 24px; background: var(--olive-50); }
+.chat-suyo { margin-right: 24px; background: var(--soft); }
 .chat-mio { align-self: flex-end; max-width: 85%; background: var(--ink); color: #ffffff; }
 .chat .chat-enlaces { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .chat-enlaces a {
@@ -101,7 +101,7 @@
   white-space: nowrap;
   cursor: pointer;
 }
-.chat-sugeridas button:hover, .chat-enlaces a:hover { border-color: var(--olive); background: var(--olive-50); }
+.chat-sugeridas button:hover, .chat-enlaces a:hover { border-color: var(--ink); background: var(--soft); }
 
 .chat-form {
   display: flex;
