@@ -7,13 +7,13 @@
   height: 54px;
   padding: 0;
   border: 0;
-  background: url("assets/chat-gato-icono.svg") center / contain no-repeat;
+  background: url("assets/chat-gato-icono.svg?v=azul") center / contain no-repeat;
   cursor: pointer;
   filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.2));
   transition: transform 0.15s;
 }
 .chat-boton:hover { transform: translateY(-4px); }
-.chat-boton[aria-expanded="true"] { background-image: url("assets/chat-cerrar.svg"); }
+.chat-boton[aria-expanded="true"] { background-image: url("assets/chat-cerrar.svg?v=azul"); }
 @media (prefers-reduced-motion: reduce) { .chat-boton { transition: none; } }
 .chat {
   position: fixed;
@@ -77,11 +77,11 @@
 .chat-mensajes { display: flex; flex-direction: column; gap: 16px; }
 .chat-suyo, .chat-mio { padding: 16px; overflow-wrap: anywhere; }
 .chat-suyo { margin-right: 24px; background: var(--soft); }
-.chat-mio { align-self: flex-end; max-width: 85%; background: var(--ink); color: #ffffff; }
+.chat-mio { align-self: flex-end; max-width: 85%; background: var(--accent); color: #ffffff; }
 .chat .chat-enlaces { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .chat-enlaces a {
   padding: 8px 16px;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--accent);
   color: var(--ink);
   font-weight: 600;
   font-size: 0.875rem;
@@ -101,7 +101,7 @@
   white-space: nowrap;
   cursor: pointer;
 }
-.chat-sugeridas button:hover, .chat-enlaces a:hover { border-color: var(--ink); background: var(--soft); }
+.chat-sugeridas button:hover, .chat-enlaces a:hover { border-color: var(--accent); background: var(--soft); }
 
 .chat-form {
   display: flex;
@@ -122,13 +122,14 @@
 .chat-form button {
   width: 48px;
   height: 48px;
-  border: 1px solid var(--ink);
+  border: 1px solid var(--accent);
   border-radius: 0;
-  background: var(--ink);
+  background: var(--accent);
   color: #ffffff;
   font: 600 1.25rem var(--sans);
   cursor: pointer;
 }
+.chat-form button:hover { background: #00468f; border-color: #00468f; }
 .chat .chat-nota { padding: 0 16px 16px; color: var(--muted); font-size: 0.75rem; }
 
 @media (max-width: 600px) {

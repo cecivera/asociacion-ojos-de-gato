@@ -3,11 +3,11 @@
 Decisiones de la asociación sobre la web. Valen para el código y para Figma. Si cambia una, se actualiza aquí.
 
 ## Marca
-- El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, blanco y negro, con **borde fino negro**, sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
+- El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, en **azul de acento y blanco**, con borde fino azul, sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
 - El corte va en la **oreja izquierda del gato** (a la derecha de quien mira). Todo gato dibujado la lleva cortada.
 - Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
 - Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos, las casitas y el acento. Plus Jakarta Sans.
-- **Azul de acento `#0057B8`**: botones principales, «Comprar» incluido (hover `#00468f`), cifras de la portada, contador de la cesta, pestaña activa y fondo de la foto de la cuenta. El logo nunca va en azul.
+- **Azul de acento `#0057B8`**: botones principales, «Comprar» incluido (hover `#00468f`), cifras de la portada, contador de la cesta, pestaña activa, fondo de la foto de la cuenta (gato recortado sin fondo, el azul lo pone la web), el gato del logo (el nombre sigue en negro) y el chat de ayuda (botón, enviar y tus mensajes).
 - Esquinas rectas en tarjetas, botones y campos. Las muestras de color son redondas.
 
 - Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
@@ -58,5 +58,5 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - El botón de un caso en tratamiento se llama «Ir a la cesta» y lleva directo allí, con el importe elegido en la propia ficha (5, 25, 50 € u otra cantidad, escrita en la cuarta casilla; 25 marcado) y botones − y + para cambiar el importe. Sin páginas intermedias.
 - La dirección de correo no se escribe en el HTML: se usa el formulario (`correo.js` la muestra solo al pulsar).
 - «Apadrinar» lleva a la tienda, no a un formulario.
-- Chat de ayuda: botón abajo a la derecha, un bocadillo negro con el gato de la oreja cortada, sin nariz e inclinado a la izquierda (sin texto), panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.
+- Chat de ayuda: botón abajo a la derecha, un bocadillo azul con el gato de la oreja cortada, sin nariz e inclinado a la izquierda (sin texto), panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.
 - Firma de correo: todo el texto en negro `#000000`, sin grises, y la línea separadora en negro.
