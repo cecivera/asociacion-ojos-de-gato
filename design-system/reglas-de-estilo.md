@@ -3,7 +3,7 @@
 Decisiones de la asociación sobre la web. Valen para el código y para Figma. Si cambia una, se actualiza aquí.
 
 ## Marca
-- El logo es el yin-yang de dos gatos (`marca/mark.svg`): plano, blanco y negro, **sin aro y sin narices**. La gata blanca lleva las orejas dentro, macizas; las del gato negro salen de su cabeza sobre la mitad blanca y la de la izquierda (según se mira) está cortada. Ojos del negro: blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. El logo es la única excepción a la regla del lado del corte que viene debajo. La versión anterior está en `marca/anterior-yinyang/`.
+- El logo es el yin-yang de dos gatos (`marca/mark.svg`): plano, blanco y negro, **sin aro y sin narices**, en perspectiva: el gato negro delante y más grande, la gata blanca detrás y más pequeña. Ella lleva las orejas dentro del círculo, macizas; las del negro salen de su cabeza sobre la mitad blanca y la de la derecha (según se mira) está cortada. Ojos del negro: blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`. Es provisional: puede cambiar.
 - El corte va en la **oreja izquierda del gato** (a la derecha de quien mira). Todo gato dibujado la lleva cortada.
 - Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
 - Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos y las casitas. Plus Jakarta Sans.
