@@ -399,9 +399,9 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .btn-solid { background: var(--ink); color: var(--paper); }
 .btn-solid:hover { background: var(--muted); border-color: var(--muted); }
 .btn-line:hover { background: #f5f5f5; }
-/* Azul de acento: solo la acción principal; los «Comprar» de las fichas siguen en negro */
-.btn-solid:not(.btn-comprar) { background: var(--accent); border-color: var(--accent); }
-.btn-solid:not(.btn-comprar):hover { background: #00468f; border-color: #00468f; }
+/* Azul de acento en los botones principales, «Comprar» incluido */
+.btn.btn-solid { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+.btn.btn-solid:hover { background: #00468f; border-color: #00468f; }
 
 .notes, .steps { list-style: none; margin: 1.5rem 0 0; padding: 0; }
 .notes li {
@@ -2287,15 +2287,15 @@ form[data-otra-cantidad],
   max-height: 2.75rem !important;
   margin: 0 !important;
   padding: 0 1rem !important;
-  background: var(--ink);
-  border-color: var(--ink);
+  background: var(--accent);
+  border-color: var(--accent);
   color: #fff;
   font-size: 0.95rem !important;
   font-weight: 600 !important;
 }
 .compra-row .btn-comprar:hover {
-  background: var(--muted);
-  border-color: var(--muted);
+  background: #00468f;
+  border-color: #00468f;
 }
 .pack-catalog .casa.pack {
   padding: 0 0 1.15rem;
