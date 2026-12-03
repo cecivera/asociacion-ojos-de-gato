@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asociación Ojos de Gato — Esa oreja cortada es buena noticia</title>
 <meta name="description" content="Asociación Ojos de Gato. Cuidamos colonias de gatos de la calle en Madrid. El corte de una oreja quiere decir que el gato ya está esterilizado: en nuestras colonias, izquierda las hembras y derecha los machos. Las casitas van con marca mikeli.">
-<link rel="stylesheet" href="styles.css?v=publicar-37">
+<link rel="stylesheet" href="styles.css?v=publicar-39">
 <link rel="icon" href="assets/mark.svg?v=azul" type="image/svg+xml">
 <style>
 .opening,.hero-photo,.hero-photo img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center top!important;overflow:visible!important}
@@ -69,15 +69,17 @@
 
   <section class="compras" aria-labelledby="compras-title">
     <h2 id="compras-title">Comprar</h2>
-    <div class="hero-actions">
-      <a class="btn btn-solid" href="tienda.html#pienso">Comprar saco de pienso, 28 €</a>
-      <a class="btn btn-line" href="tienda.html#veterinario">Cura veterinaria, 55 €</a>
-      <a class="btn btn-line" href="tienda.html#clinica">Tests, antibióticos y vacunas, 70 €</a>
-      <form data-otra-cantidad id="donacion" class="consulta-inline">
-        <p class="cantidad-label">Quiero colaborar con otra cantidad</p>
-        <div class="cantidad-row"><input id="euros-portada" type="number" name="euros" inputmode="numeric" min="1" max="500" step="1" required aria-label="Quiero colaborar con otra cantidad"><button class="btn btn-line" type="submit">Añadir</button></div>
-      </form>
-    </div>
+    <form class="elige" id="donacion" data-elige novalidate>
+      <fieldset class="dona-cuotas elige-opciones">
+        <legend class="visually-hidden">Elige una opción</legend>
+        <label><input type="radio" name="opcion" value="pienso"><span>Saco de pienso<b>28 €</b></span></label>
+        <label><input type="radio" name="opcion" value="veterinario"><span>Cura veterinaria<b>55 €</b></span></label>
+        <label><input type="radio" name="opcion" value="clinica"><span>Tests, antibióticos y vacunas<b>70 €</b></span></label>
+        <input class="elige-otra" type="number" name="euros" inputmode="numeric" min="1" max="500" step="1" placeholder="Otra cantidad (€)" aria-label="Otra cantidad en euros, de 1 a 500">
+      </fieldset>
+      <button class="btn btn-solid" type="submit">Añadir a la cesta</button>
+      <p class="elige-aviso" role="status"></p>
+    </form>
   </section>
 
   <section class="atajos" aria-label="Secciones">
@@ -124,7 +126,7 @@
     <p class="footer-copy">Asociación Ojos de Gato, 2026. Todos los derechos reservados.</p>
   </div>
 </footer>
-<script src="shop.js?v=trufa-5"></script>
+<script src="shop.js?v=elige-1"></script>
 <script src="chat.js?v=4"></script>
 </body>
 </html>

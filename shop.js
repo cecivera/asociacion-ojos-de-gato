@@ -771,6 +771,40 @@
     var teaming = document.getElementById("pedido-teaming");
     if (teaming) teaming.href = TEAMING;
 
+    // Primero se elige (producto u otra cantidad) y después se añade a la cesta.
+    document.querySelectorAll("form[data-elige]").forEach(function (form) {
+      var otra = form.elements.namedItem("euros");
+      var button = form.querySelector("button[type=submit]");
+      var aviso = form.querySelector(".elige-aviso");
+      var opciones = form.querySelectorAll("input[type=radio]");
+      form.addEventListener("input", function (event) {
+        aviso.textContent = "";
+        if (event.target === otra) opciones.forEach(function (o) { o.checked = false; });
+        else otra.value = "";
+      });
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var elegida = form.querySelector("input[type=radio]:checked");
+        var raw = String(otra.value || "").trim();
+        if (elegida) {
+          addItem(elegida.value, 1);
+        } else if (raw || otra.validity.badInput) {
+          var n = /^\d+$/.test(raw) ? parseInt(raw, 10) : NaN;
+          if (!n || n < 1 || n > 500) {
+            aviso.textContent = "Escribe un importe entero entre 1 y 500 €.";
+            return;
+          }
+          var cart = readCart();
+          cart.donacion = n;
+          writeCart(cart);
+        } else {
+          aviso.textContent = "Elige primero una opción.";
+          return;
+        }
+        aviso.innerHTML = 'Añadido. <a href="tienda.html#cesta">Ver la cesta</a>';
+      });
+    });
+
     document.querySelectorAll("form[data-otra-cantidad]").forEach(function (form) {
       var input = form.elements.namedItem("euros");
       if (input) {
