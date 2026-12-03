@@ -3,15 +3,17 @@
 Decisiones de la asociación sobre la web. Valen para el código y para Figma. Si cambia una, se actualiza aquí.
 
 ## Marca
-- El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, en **azul de acento y blanco**, con borde fino azul, sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
+- El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, **en blanco y negro**, con **borde fino negro** (la versión azul se probó y se descartó; está en `marca/anterior-azul/`), sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
 - El corte va en la **oreja izquierda del gato** (a la derecha de quien mira). Todo gato dibujado la lleva cortada.
 - Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
 - Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos, las casitas y el acento. Plus Jakarta Sans.
-- **Azul de acento `#0057B8`**: botones principales, «Comprar» incluido (hover `#00468f`), cifras de la portada, contador de la cesta, pestaña activa, fondo de la foto de la cuenta (gato recortado sin fondo, el azul lo pone la web), el gato del logo (el nombre sigue en negro) y el chat de ayuda (botón, enviar y tus mensajes).
+- **Azul de acento `#0057B8`**: botones principales, «Comprar» incluido (hover `#00468f`), cifras de la portada, contador de la cesta, pestaña activa, fondo de la foto de la cuenta (gato recortado sin fondo, el azul lo pone la web), y el chat de ayuda (botón, enviar y tus mensajes).
 - Esquinas rectas en tarjetas, botones y campos. Las muestras de color son redondas.
 
 - Opción elegida (Cada mes / Una sola vez, cuota o importe): **rellena en azul**, texto blanco, sin borde negro.
 - Comprar en la portada: primero se marca una opción (o se escribe otra cantidad) y después «Añadir a la cesta». Sin saltos a otra página.
+- **Rosa `#F7A3D0`, segundo color de la marca** (junto al azul): solo fondos (portada, franja de cifras), con texto negro o azul. Nunca botones ni letras en rosa.
+- Portada: foto comprada en Shutterstock (n.º 1010736142), gato atigrado con la oreja izquierda cortada, recortado sobre rosa. No se voltea (el corte cambiaría de oreja). La anterior está en `marca/anterior-portada/`.
 - **Sin bordes**: cajas y opciones se separan por el color de fondo (gris suave sobre blanco, blanco sobre gris); la elegida, en azul.
 - **Todos los rótulos de sección con icono** (El corte, Colonias, En adopción, En tratamiento, Para empresas, Tienda, Ayudar): texto en azul de acento, icono en negro.
 - «Para empresas» lleva un edificio (`icons/building.svg`), no una casa, con el rótulo en azul de acento y **el icono en negro**. Igual «Colonias» y, en «En tratamiento», el estetoscopio con «Veterinario». «En adopción» lleva el corazón con «Adopta». «Colonias» usa nuestra casita (`icons/casita.svg`: una línea inclinada de tejado, puerta redonda y una sola línea de base, sin asa), no una chincheta.

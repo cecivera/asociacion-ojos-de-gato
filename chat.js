@@ -90,7 +90,7 @@
 
   var cabecera = crear("header", "chat-cabecera");
   var logo = crear("img");
-  logo.src = "assets/mark.svg?v=azul";
+  logo.src = "assets/mark.svg?v=negro";
   logo.alt = "";
   logo.width = 40;
   logo.height = 40;
