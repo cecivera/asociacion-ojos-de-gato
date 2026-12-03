@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Asociación Ojos de Gato</title>
+  <g transform="translate(4 4) scale(0.125)"><path fill="#000" d="M256 12 A244 244 0 0 1 256 500 A144 144 0 0 1 256 212 A100 100 0 0 0 256 12 Z"/><path fill="#fff" d="M256 12 A100 100 0 0 1 256 212 A144 144 0 0 0 256 500 A244 244 0 0 1 256 12 Z"/><g transform="translate(256 500) scale(1.180) translate(-256 -500)"><path d="M218 263 Q196 244 166 236 Q160 266 166 297 Q190 276 218 263Z" fill="#000" stroke="#000" stroke-width="4" stroke-linejoin="round"/><path d="M284 253 Q282 232 287 215 L303 207 Q320 217 332 231 Q310 245 284 253Z" fill="#000" stroke="#000" stroke-width="4" stroke-linejoin="round"/><circle cx="228" cy="338" r="22" fill="#fff"/><circle cx="235" cy="331" r="5" fill="#000"/><circle cx="309" cy="317" r="22" fill="#fff"/><circle cx="316" cy="310" r="5" fill="#000"/></g></g>
+  <text x="84" y="30" font-family="system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#000000">ASOCIACIÓN</text>
+  <text x="84" y="56" font-family="Georgia, 'Iowan Old Style', Times, serif" font-size="26" fill="#000000">Ojos de Gato</text>
+</svg>

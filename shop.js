@@ -168,7 +168,7 @@
       kicker: "Ropa",
       name: "Calcetines",
       price: 8,
-      image: "assets/calcetines-gatitos.jpg?v=un-gato",
+      image: "assets/calcetines-gatitos.jpg?v=borde-fino",
       funds: "",
       cta: "Comprar"
     }
