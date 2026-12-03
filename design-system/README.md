@@ -15,7 +15,7 @@ Iconos, marca, fuentes y tokens de color de la asociación. Extraídos de la web
 | --- | --- | --- |
 | `--ink` | `#000000` | Texto y marca |
 | `--accent` | `#0057B8` | Botones principales y «Comprar», cifras, contador, pestaña activa. El logo nunca va en azul |
-| `--pink` | `#F7A3D0` | Segundo color de la marca: fondos (portada y cifras). Texto encima en negro o azul, nunca botones ni letras rosas |
+| `--pink` | `#F7A3D0` | Segundo color de la marca: fondos (franja de cifras). Texto encima en negro o azul, nunca botones ni letras rosas |
 | `--muted` | `#5f5f5f` | Texto secundario y hover |
 | `--line` | `#e5e5e5` | Bordes |
 | `--soft` | `#f5f5f5` | Fondos suaves |

@@ -9,8 +9,8 @@ No cambies el archivo, el recorte ni el tamaño de la foto de portada salvo que 
 
 No menciones a quien fabrica las casas. mikeli es solo la marca. Ningún nombre propio.
 
-`index.html` usa `assets/gato-cara.jpg`. Se ve el gato al entrar: las dos orejas enteras, los ojos, el hocico y la barbilla, con un poco de fondo rosa por encima de las puntas.
+`index.html` usa `assets/gato-cara.jpg`. Se ve el gato al entrar: las dos orejas enteras, los ojos, el hocico y la barbilla, con un poco de pared por encima de las puntas.
 
-La foto actual es la comprada en Shutterstock (n.º 1010736142), recortada sobre el rosa de marca `#F7A3D0`. No la voltees.
+La foto actual es la original del gato atigrado de la calle, con su fondo. No la voltees.
 
 En el hero, el CSS sigue siendo `width: 100%`, `height: auto`, `object-fit: contain`. Nada de `object-fit: cover`, `100vh` ni `overflow: hidden` que vuelva a cortar orejas o cara.
