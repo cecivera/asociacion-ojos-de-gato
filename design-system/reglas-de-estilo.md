@@ -11,7 +11,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - Esquinas rectas en tarjetas, botones y campos. Las muestras de color son redondas.
 
 - **Todos los rótulos de sección con icono** (El corte, Colonias, En adopción, En tratamiento, Para empresas, Tienda, Ayudar): texto en azul de acento, icono en negro.
-- «Para empresas» lleva un edificio (`icons/building.svg`), no una casa, con el rótulo en azul de acento y **el icono en negro**. Igual «Colonias» y, en «En tratamiento», el estetoscopio con «Veterinario». «En adopción» lleva el corazón con «Adopta». «Colonias» usa nuestra casita (`icons/casita.svg`: tejado inclinado, asa, puerta redonda y base), no una chincheta.
+- «Para empresas» lleva un edificio (`icons/building.svg`), no una casa, con el rótulo en azul de acento y **el icono en negro**. Igual «Colonias» y, en «En tratamiento», el estetoscopio con «Veterinario». «En adopción» lleva el corazón con «Adopta». «Colonias» usa nuestra casita (`icons/casita.svg`: una línea inclinada de tejado, puerta redonda y una sola línea de base, sin asa), no una chincheta.
 - Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
 
 ## Imágenes
