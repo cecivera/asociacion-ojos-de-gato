@@ -2554,3 +2554,5 @@ button.dona-boton:hover,
 a.caso-boton:not(.caso-boton-linea):hover,
 button.caso-boton:not(.caso-boton-linea):hover,
 main form.formulario button[type="submit"]:hover { background: #00468f; border-color: #00468f; }
+
+.kicker.kicker-azul { color: var(--accent); }

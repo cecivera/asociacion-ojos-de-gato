@@ -10,6 +10,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - **Azul de acento `#0057B8`**: botones principales, «Comprar» incluido (hover `#00468f`), cifras de la portada, contador de la cesta, pestaña activa, fondo de la foto de la cuenta (gato recortado sin fondo, el azul lo pone la web), el gato del logo (el nombre sigue en negro) y el chat de ayuda (botón, enviar y tus mensajes).
 - Esquinas rectas en tarjetas, botones y campos. Las muestras de color son redondas.
 
+- «Para empresas» lleva un edificio (`icons/building.svg`), no una casa, con el rótulo en azul de acento y **el icono en negro**. Igual «Colonias» y, en «En tratamiento», el estetoscopio con «Veterinario».
 - Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
 
 ## Imágenes
