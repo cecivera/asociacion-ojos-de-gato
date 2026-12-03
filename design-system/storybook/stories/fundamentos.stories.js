@@ -16,8 +16,7 @@ const COLORES = [
   ["--line", "Línea", "separadores"],
   ["--soft", "Suave", "fondos suaves"],
   ["--paper", "Papel", "fondo"],
-  ["--accent", "Azul", "botones, opción elegida, rótulos y logo"],
-  ["--pink", "Rosa", "fondos: franja de cifras"]
+  ["--accent", "Azul", "botones, opción elegida, rótulos y logo"]
 ];
 
 export const Color = () => {
