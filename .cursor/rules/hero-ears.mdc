@@ -9,4 +9,4 @@ No cambies las fotos, el recorte ni los colores de la portada salvo que lo pidan
 
 No menciones a quien fabrica las casas. mikeli es solo la marca. Ningún nombre propio.
 
-La portada de `index.html` son dos mitades: `assets/gato-socio.webp` sobre `--pink` y `assets/gato-recortado.webp` sobre `--blue-bright`. De los dos gatos se ven las orejas enteras, los ojos, el hocico y la barbilla. No los voltees (el corte cambiaría de oreja). Nada de `object-fit: cover` que corte orejas o cara.
+La portada de `index.html` son dos mitades: `assets/gato-socio.webp` sobre `--pink` y `assets/gato-macho.webp` sobre `--blue-bright`. De los dos gatos se ven las orejas enteras, los ojos, el hocico y la barbilla. No los voltees (el corte cambiaría de oreja). Nada de `object-fit: cover` que corte orejas o cara.

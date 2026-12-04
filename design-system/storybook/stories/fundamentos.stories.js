@@ -34,7 +34,8 @@ export const Casitas = () =>
 Casitas.storyName = "Color de casitas";
 
 export const Tipografia = () =>
-  [400, 500, 600, 700].map((p) => `<p style="font-weight:${p};font-size:2rem;margin:0 0 16px">Plus Jakarta Sans ${p}: la oreja cortada</p>`).join("");
+  [400, 500, 600, 700].map((p) => `<p style="font-weight:${p};font-size:2rem;margin:0 0 16px">Plus Jakarta Sans ${p}: la oreja cortada</p>`).join("") +
+  `<p style="font-family:'Bricolage Grotesque';font-weight:800;font-size:2rem;margin:0">Ojos de Gato</p><p>Bricolage Grotesque 800, solo para el nombre de la cabecera</p>`;
 Tipografia.storyName = "Tipografía";
 
 const ICONOS = "building casita cat cat-oreja check circle-alert ear euro external-link hand-heart heart-handshake heart house mail map-pin paw-print scissors shopping-bag stethoscope".split(" ");

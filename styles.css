@@ -1,4 +1,11 @@
 @font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("assets/fonts/bricolage-grotesque-800.woff2") format("woff2");
+}
+@font-face {
   font-family: "Plus Jakarta Sans";
   font-style: normal;
   font-weight: 400;
@@ -2614,3 +2621,15 @@ main .dona, .dona #donacion { border: 0; }
 /* Página «Hazte socio»: solo la cuota al mes */
 main .dona.socio-solo { box-sizing: border-box; width: 100%; max-width: 36rem; margin: 64px auto 96px; padding-inline: var(--pad); background: var(--paper); }
 .socio-solo h1 { margin: 0 0 24px; }
+
+/* Cabecera: solo «Ojos de Gato», pequeño y centrado, sin línea; «Tienda» va en el menú de tres rayas */
+.bar { height: 72px; box-sizing: border-box; padding-top: 0; padding-bottom: 0; border-bottom: 0; }
+.bar .wordmark { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; }
+.bar .org, .bar .datos .bar-shop { display: none; }
+.bar .name { font-family: "Bricolage Grotesque", var(--sans); font-size: 1.9rem; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
+.bar .nav-toggle { color: var(--ink); }
+.bar .burger { width: 22px; }
+.bar .bar-bag .cart-count { background: var(--ink); }
+@media (max-width: 799px) { .bar .name { font-size: 1.4rem; } }
+@media (max-width: 359px) { .bar .name { font-size: 1.1rem; } }
+

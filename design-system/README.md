@@ -28,6 +28,8 @@ Archivos: `tokens.css`, `tokens.json`.
 
 **Plus Jakarta Sans** 400 / 500 / 600 / 700 (woff2 en `fonts/`). Fallback: `system-ui, sans-serif`.
 
+**Bricolage Grotesque** 800, solo para el nombre «Ojos de Gato» de la cabecera.
+
 ## Marca
 
 - `marca/mark.svg` — isotipo (yin-yang con un gato, en blanco y negro)
