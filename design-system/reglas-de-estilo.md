@@ -6,6 +6,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, **en blanco y negro**, con **borde fino negro** (la versión azul se probó y se descartó; está en `marca/anterior-azul/`), sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
 - En la cabecera, va solo el nombre, «Asociación / Ojos de Gato»: **sin el dibujo del gato y sin «Madrid»**. El dibujo se conserva (icono de la pestaña, carnet de socio, ayuda).
 - En móvil (menos de 800 px) la barra de arriba **no lleva el enlace «Tienda»**, solo la bolsa. En ordenador sí.
+- El icono del menú son tres rayas iguales de **1 px**, en posiciones enteras (0, 6 y 12 px).
 - El corte va en la **oreja izquierda del gato** (a la derecha de quien mira). Todo gato dibujado la lleva cortada.
 - Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
 - Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos, las casitas y el acento. Plus Jakarta Sans.
