@@ -81,3 +81,4 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - En la portada el botón del chat **no se ve al entrar**: aparece al bajar, para no pisar los colores.
 - Chat de ayuda: botón abajo a la derecha, un bocadillo negro con el gato de la oreja cortada, sin nariz e inclinado a la izquierda (sin texto), panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.
 - Firma de correo: todo el texto en negro `#000000`, sin grises, y la línea separadora en negro.
+- **Portada, los gatos:** grandes y **centrados** en su mitad (`assets/gata-portada.webp`, `assets/gato-portada.webp`). Los textos siguen a izquierda y derecha y los botones no se mueven.
