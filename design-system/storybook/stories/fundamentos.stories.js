@@ -47,4 +47,4 @@ export const IconoDePestana = () =>
   `<img src="assets/favicon-og-180.png" width="128" height="128" alt="Icono OG">
    <p><strong>Tipografía:</strong> Bricolage Grotesque 800 (ExtraBold), licencia libre SIL OFL.</p>
    <p style="max-width:32rem">«OG» son las iniciales de Ojos de Gato, en la misma letra que el nombre de la cabecera. Blanco sobre cuadrado negro para que se lea a 16 píxeles; un dibujo de línea fina desaparece a ese tamaño.</p>`;
-IconoDePestana.storyName = "Icono de pestaña";
+IconoDePestana.storyName = "Icono de pestaña y sello";

@@ -2681,3 +2681,6 @@ main .dona.socio-solo { box-sizing: border-box; width: 100%; max-width: 36rem; m
 /* Logos de patrocinadores: siempre en blanco, negro y gris */
 img[src^="assets/vetnobis."], img[src^="assets/elavet."], img[src^="assets/mikeli-horizontal"], img[src^="assets/mikeli-logo"], img[src^="assets/ownat."] { filter: grayscale(1); }
 img[src^="assets/elavet."] { filter: grayscale(1) brightness(0.65); }
+
+/* Sello de la asociación en el pie, junto al copyright */
+.footer-copy::before { content: ""; display: inline-block; width: 32px; height: 32px; margin-right: 12px; vertical-align: middle; background: url("assets/sello-og.svg") center / contain no-repeat; }
