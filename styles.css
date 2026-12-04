@@ -2324,7 +2324,7 @@ form[data-otra-cantidad],
 .carnet { flex: none; display: flex; flex-direction: column; justify-content: space-between; width: clamp(8.5rem, 32vw, 15rem);
   aspect-ratio: 1.586; padding: 0.9rem; border-radius: 0.75rem; transform: rotate(-12deg);
   background: linear-gradient(145deg, #ffffff 0 38%, #e5e5e5 38% 100%); box-shadow: 0 0.9rem 1.8rem rgba(0, 0, 0, 0.4); color: #000000; }
-.carnet img { align-self: flex-end; width: 38%; height: auto; }
+.carnet img { align-self: flex-end; width: 24%; height: auto; }
 .carnet span { display: block; font-size: 0.75rem; color: #5f5f5f; }
 .carnet strong { display: block; font-size: clamp(0.9rem, 2.4vw, 1.35rem); color: #000000; }
 .tienda-cat .carnet-socio .carnet-banner p { color: #fff; }

@@ -37,11 +37,12 @@ export const Tipografia = () =>
   `<p style="font-family:'Bricolage Grotesque';font-weight:800;font-size:2rem;margin:0">Ojos de Gato</p><p>Bricolage Grotesque 800, solo para el nombre de la cabecera</p>`;
 Tipografia.storyName = "Tipografía";
 
-const ICONOS = "building casita cat cat-oreja check circle-alert ear euro external-link hand-heart heart-handshake heart house mail map-pin paw-print scissors shopping-bag stethoscope".split(" ");
+const ICONOS = "building casita cat cat-oreja check circle-alert ear euro external-link hand-heart heart-handshake heart house instagram mail map-pin paw-print scissors shopping-bag stethoscope".split(" ");
 export const Iconos = () =>
   `<div style="display:flex;flex-wrap:wrap;gap:16px">${ICONOS.map((n) => `<div style="width:120px;text-align:center"><img src="assets/icons/${n}.svg" width="24" height="24" alt=""><p style="font-size:.75rem">${n}</p></div>`).join("")}</div>`;
 
-export const Marca = () => `<img src="assets/mark.svg" width="128" height="128" alt="Isotipo de la asociación">`;
+export const Marca = () =>
+  `<img src="assets/sello-og.svg" width="128" height="128" alt="Sello OG"><p style="font-family:'Bricolage Grotesque';font-weight:800;font-size:2rem;margin:16px 0 0">Ojos de Gato</p>`;
 
 export const IconoDePestana = () =>
   `<img src="assets/favicon-og-180.png" width="128" height="128" alt="Icono OG">

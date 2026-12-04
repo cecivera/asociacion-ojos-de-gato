@@ -436,7 +436,7 @@
     }).join("");
     return '<article class="casa product carnet-socio" id="socio">' +
       '<div class="carnet-banner"><p>¿Te gustan los gatos?<br>Únete al club.</p>' +
-      '<span class="carnet" aria-hidden="true"><img src="assets/mark.svg?v=negro" width="64" height="64" alt="">' +
+      '<span class="carnet" aria-hidden="true"><img src="assets/sello-og.svg" width="64" height="64" alt="">' +
       "<span><strong>Ojos de Gato</strong>Club de socios</span></span></div>" +
       buyRow(
         '<label class="qty-pick"><span>Cuota</span><select data-lote>' + options + "</select></label>",
