@@ -2684,11 +2684,3 @@ img[src^="assets/elavet."] { filter: grayscale(1) brightness(0.65); }
 
 /* Sello de la asociación en el pie, junto al copyright */
 .footer-copy::before { content: ""; display: inline-block; width: 20px; height: 20px; margin-right: 8px; vertical-align: middle; background: url("assets/sello-og.svg") center / contain no-repeat; }
-
-/* Portada: gatos más grandes y centrados; textos y botones no se mueven */
-@media (min-width: 800px) {
-  .portada a { position: relative; }
-  .portada .portada-texto { position: relative; z-index: 1; }
-  .portada img, .portada .portada-pienso img { position: absolute; bottom: 0; left: 0; width: 100%; height: calc(100% - 262px); flex: none; margin: 0; object-fit: contain; object-position: center bottom; }
-}
-@media (max-width: 799px) { .portada img, .portada .portada-pienso img { object-position: center bottom; } }
