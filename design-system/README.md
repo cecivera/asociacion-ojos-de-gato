@@ -15,6 +15,8 @@ Iconos, marca, fuentes y tokens de color de la asociación. Extraídos de la web
 | --- | --- | --- |
 | `--ink` | `#000000` | Texto y marca |
 | `--accent` | `#0057B8` | Botones principales y «Comprar», cifras, contador, pestaña activa. El logo nunca va en azul |
+| `--pink` | `#FD7CD2` | Fondo de «Hazte socio» en la portada, texto negro. Nunca botones ni letras rosas |
+| `--blue-bright` | `#2E6AF6` | Fondo de «Adopta» en la portada, texto blanco |
 | `--muted` | `#5f5f5f` | Texto secundario y hover |
 | `--line` | `#e5e5e5` | Bordes |
 | `--soft` | `#f5f5f5` | Fondos suaves |

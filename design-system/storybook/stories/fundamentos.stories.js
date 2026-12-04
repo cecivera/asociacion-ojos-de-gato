@@ -16,7 +16,9 @@ const COLORES = [
   ["--line", "Línea", "separadores"],
   ["--soft", "Suave", "fondos suaves"],
   ["--paper", "Papel", "fondo"],
-  ["--accent", "Azul", "botones, opción elegida, rótulos y logo"]
+  ["--accent", "Azul", "botones, opción elegida, rótulos y logo"],
+  ["--pink", "Rosa", "portada: Hazte socio"],
+  ["--blue-bright", "Azul vivo", "portada: Adopta"]
 ];
 
 export const Color = () => {

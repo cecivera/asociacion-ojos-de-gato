@@ -15,8 +15,9 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 
 - Opción elegida (Cada mes / Una sola vez, cuota o importe): **rellena en azul**, texto blanco, sin borde negro.
 - Comprar en la portada: primero se marca una opción (o se escribe otra cantidad) y después «Añadir a la cesta». Sin saltos a otra página.
-- **Sin rosa en la web** (se probó como segundo color y se quitó). Solo queda como color de una de las casitas.
-- Portada: la foto original, el gato atigrado de la calle que mira de frente, con su fondo (sin rosa). La comprada en Shutterstock (n.º 1010736142) sobre rosa está guardada en `marca/anterior-portada-rosa/`, para cuando se retome el diseño.
+- **Rosa `#FD7CD2`** y **azul vivo `#2E6AF6`**: solo como fondo de las dos mitades de la portada (con la misma intensidad en OKLCH). Texto negro sobre rosa y blanco sobre azul. Nunca botones ni letras rosas.
+- Portada: dos mitades, «Hazte socio» (gato atigrado comprado en Shutterstock n.º 1010736142, sobre rosa) y «Adopta» (gato naranja, sobre azul vivo). En móvil, una encima de otra. Los gatos no se voltean. La foto anterior está en `marca/anterior-portada/`.
+- La página «Tu cuenta» va sin foto, con el formulario centrado (el naranja ya está en la portada).
 - **Sin bordes**: cajas y opciones se separan por el color de fondo (gris suave sobre blanco, blanco sobre gris); la elegida, en azul.
 - **Todos los rótulos de sección con icono** (El corte, Colonias, En adopción, En tratamiento, Para empresas, Tienda, Ayudar): texto en azul de acento, icono en negro.
 - «Para empresas» lleva un edificio (`icons/building.svg`), no una casa, con el rótulo en azul de acento y **el icono en negro**. Igual «Colonias» y, en «En tratamiento», el estetoscopio con «Veterinario». «En adopción» lleva el corazón con «Adopta». «Colonias» usa nuestra casita (`icons/casita.svg`: una línea inclinada de tejado, puerta redonda y una sola línea de base, sin asa), no una chincheta.

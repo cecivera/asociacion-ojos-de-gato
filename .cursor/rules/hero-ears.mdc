@@ -3,14 +3,10 @@ description: La portada muestra al gato con aire arriba y abajo
 alwaysApply: true
 ---
 
-# Foto de portada
+# Portada
 
-No cambies el archivo, el recorte ni el tamaño de la foto de portada salvo que lo pidan en ese mensaje. `assets/gato-cara.jpg` se queda como está.
+No cambies las fotos, el recorte ni los colores de la portada salvo que lo pidan en ese mensaje.
 
 No menciones a quien fabrica las casas. mikeli es solo la marca. Ningún nombre propio.
 
-`index.html` usa `assets/gato-cara.jpg`. Se ve el gato al entrar: las dos orejas enteras, los ojos, el hocico y la barbilla, con un poco de pared por encima de las puntas.
-
-La foto actual es la original del gato atigrado de la calle, con su fondo. No la voltees.
-
-En el hero, el CSS sigue siendo `width: 100%`, `height: auto`, `object-fit: contain`. Nada de `object-fit: cover`, `100vh` ni `overflow: hidden` que vuelva a cortar orejas o cara.
+La portada de `index.html` son dos mitades: `assets/gato-socio.webp` sobre `--pink` y `assets/gato-recortado.webp` sobre `--blue-bright`. De los dos gatos se ven las orejas enteras, los ojos, el hocico y la barbilla. No los voltees (el corte cambiaría de oreja). Nada de `object-fit: cover` que corte orejas o cara.
