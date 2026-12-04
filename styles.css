@@ -2688,3 +2688,8 @@ img[src^="assets/elavet."] { filter: grayscale(1) brightness(0.65); }
 .caso-boton + .caso-importes { margin-top: 1.5rem; }
 
 .footer-links a[href*="instagram.com"]::before { content: ""; display: inline-block; width: 18px; height: 18px; margin-right: 6px; vertical-align: -3px; background: url("assets/icons/instagram.svg") center / contain no-repeat; }
+
+@media (min-width: 800px) {
+  .cifras ul { grid-template-columns: minmax(0, 1fr) max-content repeat(3, minmax(0, 1fr)); }
+  .cifras strong { white-space: nowrap; }
+}
