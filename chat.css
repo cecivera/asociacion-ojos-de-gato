@@ -12,6 +12,7 @@
   filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.2));
   transition: transform 0.15s;
 }
+.chat-boton[hidden] { display: none; }
 .chat-boton:hover { transform: translateY(-4px); }
 .chat-boton[aria-expanded="true"] { background-image: url("assets/chat-cerrar.svg?v=negro"); }
 @media (prefers-reduced-motion: reduce) { .chat-boton { transition: none; } }

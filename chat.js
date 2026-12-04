@@ -171,4 +171,15 @@
   });
 
   document.body.append(panel, boton);
+
+  // En la portada de colores el botón no se ve al entrar: sale al bajar, cuando ya no la pisa.
+  var portada = document.querySelector(".portada");
+  if (portada) {
+    var asomar = function () {
+      boton.hidden = panel.hidden && portada.getBoundingClientRect().bottom > window.innerHeight - 80;
+    };
+    window.addEventListener("scroll", asomar, { passive: true });
+    window.addEventListener("resize", asomar);
+    asomar();
+  }
 })();
