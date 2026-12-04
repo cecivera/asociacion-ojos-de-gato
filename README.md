@@ -12,7 +12,7 @@ También incluye:
 
 - **Tienda** (`tienda.html`): pienso, veterinario, tests y casas **mikeli**. Lotes de **50, 75, 100, 150, 200 y 250 casitas** para calles y parques, con el logo de quien las compra. Ropa: camiseta Ojos de Gato y camiseta Oreja cortada (18 €), sudadera Colonia (35 €) y calcetines (8 €).
 - **Para empresas**: lotes de casitas a 25 € la unidad (100, 200 o 500) y el logo de quien las financia.
-- **Donaciones**: Teaming (1 € al mes), comida, traslados y veterinario (~4.000–5.000 € al mes entre cinco colonias).
+- **Donaciones**: Teaming (1 € al mes), comida, traslados y veterinario (~33 € por gato al mes, en cinco colonias).
 - **Voluntariado**: si vives cerca (Parque Juan Carlos I, Carretera de Canillas, Valdezarza), tienes tiempo y constancia.
 
 El pago de la tienda es **Stripe Checkout en euros** (Visa, Mastercard, Apple Pay, Google Pay). Bizum no está aún. No hay PayPal en la cabecera ni formulario de tarjeta en la página: **Pagar** abre Stripe.
