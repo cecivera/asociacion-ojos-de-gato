@@ -49,6 +49,10 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - Pocas palabras y hechos concretos. Sin lemas ni citas.
 - No se inventan datos. Una ficha inventada se marca como «Ejemplo» y no pide dinero.
 
+## Compra
+- La cesta vive en su propia página (`cesta.html`), **sin nada que distraiga**: arriba solo «Seguir comprando» y el nombre; sin menú, sponsors, productos, Teaming ni chat. Pie mínimo (contacto y legales).
+- En la tienda no hay cesta al lado: al añadir algo aparece una barra abajo con el total y «Ver la cesta».
+
 ## Botones
 - Texto corto, siempre en **una línea**.
 - Principal: relleno. Secundario: contorno.

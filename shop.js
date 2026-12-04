@@ -187,7 +187,7 @@
   function addColors(product, item) {
     (product.colors || []).forEach(function (color) {
       if (!color.sufijo) return;
-      byId[item.id + color.sufijo] = { id: item.id + color.sufijo, name: item.name + ", " + color.label.toLowerCase(), price: item.price, kicker: item.kicker, funds: item.funds };
+      byId[item.id + color.sufijo] = { id: item.id + color.sufijo, image: color.image, name: item.name + ", " + color.label.toLowerCase(), price: item.price, kicker: item.kicker, funds: item.funds };
     });
   }
   PRODUCTS.forEach(function (p) {
@@ -198,7 +198,8 @@
           name: lot.name || (lot.label + " casitas para calles y parques"),
           price: lot.price,
           kicker: p.kicker,
-          funds: p.funds
+          funds: p.funds,
+          image: p.image
         };
         lotById[lot.id] = lot;
         if (p.ejemplo) return;
@@ -469,9 +470,9 @@
 
   function renderCart() {
     var list = document.getElementById("cesta-lista");
+    var body = document.getElementById("cesta-cuerpo");
     var empty = document.getElementById("cesta-vacia");
     var totalEl = document.getElementById("cesta-total");
-    var checkout = document.getElementById("pedido");
     if (!list) return;
 
     var cart = readCart();
@@ -481,20 +482,27 @@
     if (!ids.length) {
       if (empty) empty.hidden = false;
       if (totalEl) totalEl.textContent = money(0);
-      if (checkout) checkout.hidden = true;
+      if (body) body.hidden = true;
       return;
     }
 
     if (empty) empty.hidden = true;
-    if (checkout) checkout.hidden = false;
+    if (body) body.hidden = false;
+    // La cuota mensual no se puede pagar junto a otras cosas.
+    var aviso = document.querySelector("[data-aviso-socio]");
+    var cuota = ids.filter(function (id) { return id.indexOf("socio-") === 0; }).length;
+    if (aviso) aviso.hidden = !(cuota && cuota < ids.length);
 
     ids.forEach(function (id) {
       var p = byId[id];
       var qty = cart[id];
       var li = document.createElement("li");
       li.className = "cesta-linea";
+      var color = p.colors && p.colors[0];
+      var src = color ? color.image : p.image;
+      var foto = src ? '<img class="cesta-foto" src="' + src + '" width="96" height="96" alt="">' : '<span class="cesta-foto" aria-hidden="true"></span>';
       if (id === "donacion") {
-        li.innerHTML =
+        li.innerHTML = foto +
           '<div class="cesta-info"><strong>' + p.name + "</strong><span>" + p.kicker + "</span></div>" +
           '<div class="qty">' +
           '<button type="button" data-donar-paso="-5" aria-label="Donar 5 € menos">−</button>' +
@@ -504,7 +512,7 @@
           '<p class="cesta-linea-total">' + money(qty) + "</p>" +
           '<button class="cesta-quitar" type="button" data-remove="' + id + '">Quitar</button>';
       } else {
-        li.innerHTML =
+        li.innerHTML = foto +
           '<div class="cesta-info"><strong>' + p.name + "</strong><span>" +
           money(p.price) + " · " + p.kicker + "</span></div>" +
           '<div class="qty">' +
@@ -628,16 +636,26 @@
     return Promise.resolve();
   }
 
+  function renderBar() {
+    var bar = document.querySelector("[data-barra-cesta]");
+    if (!bar) return;
+    var cart = readCart();
+    var n = countItems(cart);
+    bar.hidden = !n;
+    document.body.classList.toggle("con-barra", n > 0);
+    if (n) bar.querySelector("[data-barra-texto]").textContent = n + (n === 1 ? " artículo · " : " artículos · ") + money(cartTotal(cart));
+  }
+
   function renderAll() {
+    renderBar();
     renderCounts();
     renderCart();
   }
 
-  // «tienda.html?donar=10#cesta» llega con la donación ya puesta en la cesta.
+  // «cesta.html?donar=10» llega con la donación ya puesta en la cesta.
   function donarDesdeEnlace() {
     var pedido = /[?&]donar=(\d{1,3})(&|$)/.exec(location.search);
-    var cesta = document.getElementById("cesta");
-    if (!pedido || !cesta) return;
+    if (!pedido || !document.getElementById("cesta-lista")) return;
     var euros = Number(pedido[1]);
     var cart = readCart();
     if (euros >= 1 && euros <= 500) {
@@ -645,19 +663,16 @@
       writeCart(cart);
     }
     // Se quita de la dirección: recargar no vuelve a añadirla.
-    history.replaceState(null, "", location.pathname + "#cesta");
-    window.setTimeout(function () { cesta.scrollIntoView(); }, 0);
+    history.replaceState(null, "", location.pathname);
   }
 
-  // «tienda.html?comprar=pienso#cesta» llega con el saco ya en la cesta.
+  // «cesta.html?comprar=pienso» llega con el saco ya en la cesta.
   function comprarDesdeEnlace() {
-    var cesta = document.getElementById("cesta");
-    if (!/[?&]comprar=pienso(&|$)/.test(location.search) || !cesta) return;
+    if (!/[?&]comprar=pienso(&|$)/.test(location.search) || !document.getElementById("cesta-lista")) return;
     var cart = readCart();
     cart.pienso = (cart.pienso || 0) + 1;
     writeCart(cart);
-    history.replaceState(null, "", location.pathname + "#cesta");
-    window.setTimeout(function () { cesta.scrollIntoView(); }, 0);
+    history.replaceState(null, "", location.pathname);
   }
 
   function onReady() {
@@ -813,7 +828,7 @@
           aviso.textContent = "Elige primero una opción.";
           return;
         }
-        aviso.innerHTML = 'Añadido. <a href="tienda.html#cesta">Ver la cesta</a>';
+        aviso.innerHTML = 'Añadido. <a href="cesta.html">Ver la cesta</a>';
       });
     });
 

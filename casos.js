@@ -10,7 +10,7 @@
   }[estado];
   var accion = {
     adopcion: ["Quiero adoptar", "contacto.html"],
-    tratamiento: ["Ir a la cesta", "tienda.html?donar=25#cesta"]
+    tratamiento: ["Ir a la cesta", "cesta.html?donar=25"]
   }[estado];
 
   function crear(etiqueta, clase, texto) {
@@ -41,7 +41,7 @@
     otra.step = "1";
     otra.placeholder = "Otra €";
     otra.setAttribute("aria-label", "Otra cantidad en euros, de 1 a 500");
-    function poner(euros) { enlace.href = "tienda.html?donar=" + euros + "#cesta"; }
+    function poner(euros) { enlace.href = "cesta.html?donar=" + euros; }
     var opciones = [5, 25, 50].map(function (euros) {
       var etiqueta = crear("label");
       var opcion = crear("input");

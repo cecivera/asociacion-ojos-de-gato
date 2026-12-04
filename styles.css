@@ -2633,3 +2633,47 @@ main .dona.socio-solo { box-sizing: border-box; width: 100%; max-width: 36rem; m
 @media (max-width: 799px) { .bar .name { font-size: 1.4rem; } }
 @media (max-width: 359px) { .bar .name { font-size: 1.1rem; } }
 
+
+/* La cesta, en su propia página: sin menú, sin sponsors y sin chat */
+.page-cesta { display: flex; flex-direction: column; min-height: 100svh; }
+.bar-compra .compra-volver { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 0.9375rem; font-weight: 600; text-decoration: none; color: var(--ink); }
+.compra { box-sizing: border-box; width: min(var(--measure), 100%); margin: 0 auto; padding: 32px var(--pad) 64px; flex: 1; }
+.compra h1 { margin: 0 0 32px; }
+.compra [hidden], .barra-cesta[hidden] { display: none !important; }
+.compra-vacia p { margin: 0 0 24px; }
+.compra-cuerpo { display: grid; gap: 32px; align-items: start; }
+.compra .cesta-linea { grid-template-columns: 96px minmax(0, 1fr) auto; grid-template-areas: "foto info total" "foto cantidad quitar"; align-items: center; gap: 8px 16px; padding: 0 0 24px; }
+.compra .cesta-foto { grid-area: foto; align-self: start; width: 96px; height: 96px; object-fit: contain; background: var(--soft); }
+.compra .cesta-info { grid-area: info; }
+.compra .cesta-linea-total { grid-area: total; justify-self: end; align-self: start; }
+.compra .qty { grid-area: cantidad; }
+.compra .qty > span { min-width: 2.5rem; text-align: center; }
+.compra .qty button { border: 0; background: var(--soft); }
+.compra .cesta-quitar { grid-area: quitar; justify-self: end; }
+.compra-resumen { background: var(--soft); padding: 24px; }
+.compra-resumen h2 { margin: 0 0 16px; font-size: 1.25rem; }
+.compra-resumen .cesta-total-line { margin: 0 0 24px; font-size: 1.25rem; }
+.compra-resumen .btn { width: 100%; min-height: 3.5rem; }
+.compra-aviso { margin: 0 0 16px; font-weight: 600; }
+.compra-nota { margin: 16px 0 0; font-size: 0.875rem; color: var(--muted); }
+.compra-pie { box-sizing: border-box; width: min(var(--measure), 100%); margin: 0 auto; padding: 24px var(--pad) 32px; display: flex; flex-wrap: wrap; gap: 24px; font-size: 0.875rem; }
+.compra-pie a { color: var(--muted); }
+@media (min-width: 800px) {
+  .compra-cuerpo { grid-template-columns: minmax(0, 1fr) 22rem; gap: 64px; }
+  .compra-resumen { position: sticky; top: 96px; }
+}
+@media (max-width: 479px) {
+  .bar-compra .compra-volver span + span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .bar-compra .compra-volver { min-width: 44px; font-size: 1.25rem; }
+  .compra .cesta-linea { grid-template-columns: 72px minmax(0, 1fr) auto; grid-template-areas: "foto info total" "foto cantidad cantidad" "foto quitar quitar"; }
+  .compra .cesta-foto { width: 72px; height: 72px; }
+  .compra .cesta-quitar { justify-self: start; }
+}
+/* En la tienda, al añadir algo aparece abajo el paso a la cesta */
+.tienda-layout { display: block; }
+.barra-cesta { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px var(--pad) calc(12px + env(safe-area-inset-bottom)); background: var(--paper); box-shadow: 0 -4px 24px rgb(0 0 0 / 0.1); }
+.barra-cesta p { margin: 0; font-weight: 600; }
+.con-barra { padding-bottom: 80px; }
+.con-barra .chat-boton { bottom: 92px; }
+/* donación y cuota no tienen foto: un corazón */
+.compra span.cesta-foto { background: var(--soft) url("assets/icons/heart.svg") center / 32px no-repeat; }

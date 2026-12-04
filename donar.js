@@ -31,7 +31,7 @@
   // En la página de socio, elegir cuota lleva directo a la cesta.
   if (socio.hasAttribute("data-ir-cesta")) {
     socio.addEventListener("click", function () {
-      window.setTimeout(function () { location.href = "tienda.html#cesta"; }, 0);
+      window.setTimeout(function () { location.href = "cesta.html"; }, 0);
     });
   }
   if (location.hash === "#donacion") modo("una");

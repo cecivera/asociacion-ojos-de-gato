@@ -1,4 +1,4 @@
-import tiendaHtml from "../../../tienda.html?raw";
+import cestaHtml from "../../../cesta.html?raw";
 import tiendaJs from "../../../shop.js?raw";
 import { trozo, caja, conScript } from "./web.js";
 import { documentacion } from "./doc.js";
@@ -9,6 +9,6 @@ export const EnLaCesta = () => {
   // La misma clave que usa la cesta de la web.
   const clave = tiendaJs.match(/STORAGE_KEY = "([^"]+)"/)[1];
   localStorage.setItem(clave, JSON.stringify({ donacion: 25 }));
-  return conScript(caja("420px", trozo(tiendaHtml, "#cesta")), tiendaJs);
+  return conScript(caja("420px", trozo(cestaHtml, "#cesta")), tiendaJs);
 };
 EnLaCesta.storyName = "En la cesta";
