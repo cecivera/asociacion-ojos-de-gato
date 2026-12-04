@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tu cesta — Asociación Ojos de Gato</title>
+<link rel="stylesheet" href="styles.css?v=publicar-49">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-og-64.png?v=1">
+<link rel="apple-touch-icon" href="assets/favicon-og-180.png?v=1">
+</head>
+<body class="page-cesta">
+<a class="skip" href="#cesta">Saltar al contenido</a>
+<header class="bar bar-compra">
+  <a class="compra-volver" href="tienda.html"><span aria-hidden="true">←</span> <span>Seguir comprando</span></a>
+  <a class="wordmark" href="index.html"><span class="lockup"><span class="name">Ojos de Gato</span></span></a>
+</header>
+
+<main id="cesta" class="compra">
+  <h1>Tu cesta</h1>
+  <noscript><p>Para usar la cesta hace falta JavaScript.</p></noscript>
+  <div id="cesta-vacia" class="compra-vacia" tabindex="-1" hidden>
+    <p>La cesta está vacía.</p>
+    <a class="btn btn-solid" href="tienda.html">Ir a la tienda</a>
+  </div>
+  <div class="compra-cuerpo" id="cesta-cuerpo" hidden>
+    <ul id="cesta-lista" class="cesta-lista" aria-label="Artículos"></ul>
+    <section class="compra-resumen" id="pedido" aria-labelledby="resumen-title">
+      <h2 id="resumen-title">Resumen</h2>
+      <p class="cesta-total-line">Total <strong id="cesta-total">0 €</strong></p>
+      <p class="compra-aviso" data-aviso-socio hidden>La cuota mensual se paga sola. Quita los otros artículos o la cuota para seguir.</p>
+      <p class="cart-error" data-pay-error hidden></p>
+      <button class="btn btn-solid" type="button" data-cart-pay disabled>Pagar</button>
+      <p class="compra-nota">El pago online estará disponible próximamente. Tu cesta se queda guardada en este navegador.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="compra-pie">
+  <a href="contacto.html">Contacto</a>
+  <a href="aviso-legal.html">Aviso legal</a>
+  <a href="privacidad.html">Privacidad</a>
+</footer>
+<script src="shop.js?v=cesta-1"></script>
+</body>
+</html>
