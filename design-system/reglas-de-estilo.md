@@ -82,3 +82,4 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - Chat de ayuda: botón abajo a la derecha, un bocadillo negro con el gato de la oreja cortada, sin nariz e inclinado a la izquierda (sin texto), panel de esquinas rectas con la marca, preguntas sugeridas en una línea. Dice que son respuestas automáticas, solo cuenta hechos de la web y deriva al formulario.
 - Firma de correo: todo el texto en negro `#000000`, sin grises, y la línea separadora en negro.
 - **Portada, los gatos:** **no se centran**. Van cada uno pegado a su lado exterior (`gato-socio.webp` y `gato-macho.webp`). La prueba centrada se descartó.
+- **Carteles y fichas:** el gato va **recortado sobre fondo rosa `#FD7CD2` o azul `#2E6AF6`**, nunca con el fondo original de la foto.
