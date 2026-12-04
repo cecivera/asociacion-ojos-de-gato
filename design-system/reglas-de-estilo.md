@@ -24,7 +24,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - «Para empresas» lleva un edificio (`icons/building.svg`), no una casa, con el rótulo en azul de acento y **el icono en negro**. Igual «Colonias» y, en «En tratamiento», el estetoscopio con «Veterinario». «En adopción» lleva el corazón con «Adopta». «Colonias» usa nuestra casita (`icons/casita.svg`: una línea inclinada de tejado, puerta redonda y una sola línea de base, sin asa), no una chincheta.
 - Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
 
-- **«OG»** (iniciales en Bricolage Grotesque 800, blanco sobre cuadrado negro, esquinas rectas) es el **icono de pestaña** y el **sello de la asociación**. En vector en `marca/sello-og.svg`; en la web va en el pie, junto al copyright, es el avatar de la cabecera del chat de ayuda y el logo de la firma de correo (`assets/firma-og.png`). El antiguo del gato en círculo no se usa.
+- **«OG»** (iniciales en Bricolage Grotesque 800, blanco sobre cuadrado negro, esquinas rectas) es el **icono de pestaña** y el **sello de la asociación**. En vector en `marca/sello-og.svg`; en la web va en el pie, pequeño (20 px), junto al copyright, es el avatar de la cabecera del chat de ayuda y el logo de la firma de correo (`assets/firma-og.png`). El antiguo del gato en círculo no se usa.
 
 ## Imágenes
 - Fotos reales. Sin maquetas dibujadas ni carteles ilustrados.
