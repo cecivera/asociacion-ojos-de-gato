@@ -2677,3 +2677,7 @@ main .dona.socio-solo { box-sizing: border-box; width: 100%; max-width: 36rem; m
 .con-barra .chat-boton { bottom: 92px; }
 /* donación y cuota no tienen foto: un corazón */
 .compra span.cesta-foto { background: var(--soft) url("assets/icons/heart.svg") center / 32px no-repeat; }
+
+/* Logos de patrocinadores: siempre en blanco, negro y gris */
+img[src^="assets/vetnobis."], img[src^="assets/elavet."], img[src^="assets/mikeli-horizontal"], img[src^="assets/mikeli-logo"], img[src^="assets/ownat."] { filter: grayscale(1); }
+img[src^="assets/elavet."] { filter: grayscale(1) brightness(0.65); }

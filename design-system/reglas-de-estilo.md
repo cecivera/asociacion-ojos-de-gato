@@ -68,7 +68,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - Menú sin iconos, texto a la izquierda y flecha a la derecha en la página actual.
 - Bajo los sponsors solo va «¿Quieres ser sponsor?»; **sin «Quiero ser socio»**.
 - El pie lleva Contacto, Aviso legal y Privacidad.
-- Los logos de patrocinadores van centrados y con aire entre ellos.
+- Los logos de patrocinadores van centrados y con aire entre ellos, **siempre en blanco, negro y gris**, nunca a color.
 
 - «Cerrar sesión» solo aparece con la sesión iniciada.
 
