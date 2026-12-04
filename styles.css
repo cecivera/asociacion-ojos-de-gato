@@ -2609,3 +2609,4 @@ main .dona, .dona #donacion { border: 0; }
 }
 /* La cuenta, sin foto: el formulario centrado */
 .acceso.acceso-solo { grid-template-columns: minmax(0, 36rem); justify-content: center; }
+.acceso.acceso-solo, .acceso.acceso-solo .acceso-panel { background: var(--paper); }
