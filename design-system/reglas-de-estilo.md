@@ -4,7 +4,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 
 ## Marca
 - El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, **en blanco y negro**, con **borde fino negro** (la versión azul se probó y se descartó; está en `marca/anterior-azul/`), sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
-- En la cabecera va solo **«Ojos de Gato»**, pequeño y centrado, en **Bricolage Grotesque 800** (solo para ese nombre): sin «Asociación», sin el dibujo del gato, sin «Madrid» y sin línea debajo. «Asociación» se mantiene en el pie y en el título de la pestaña. El dibujo se conserva (icono de la pestaña, carnet de socio, ayuda).
+- En la cabecera va solo **«Ojos de Gato»**, pequeño y centrado, en **Bricolage Grotesque 800** (solo para ese nombre): sin «Asociación», sin el dibujo del gato, sin «Madrid» y sin línea debajo. «Asociación» se mantiene en el pie y en el título de la pestaña. El dibujo se conserva (carnet de socio, ayuda).
 - La barra de arriba **no lleva el enlace «Tienda»** en ningún tamaño: va dentro del menú de tres rayas. A la derecha, bolsa (contador en negro) y cuenta. Cabecera anterior en `marca/anterior-cabecera/`.
 - El icono del menú son tres rayas iguales de **1 px**, en posiciones enteras (0, 6 y 12 px).
 - El corte va en la **oreja izquierda** en las hembras (a la derecha de quien mira) y en la **derecha** en los machos. Todo gato dibujado lleva la izquierda cortada.
@@ -23,6 +23,8 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - **Todos los rótulos de sección con icono** (El corte, Colonias, En adopción, En tratamiento, Para empresas, Tienda, Ayudar): texto en azul de acento, icono en negro.
 - «Para empresas» lleva un edificio (`icons/building.svg`), no una casa, con el rótulo en azul de acento y **el icono en negro**. Igual «Colonias» y, en «En tratamiento», el estetoscopio con «Veterinario». «En adopción» lleva el corazón con «Adopta». «Colonias» usa nuestra casita (`icons/casita.svg`: una línea inclinada de tejado, puerta redonda y una sola línea de base, sin asa), no una chincheta.
 - Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
+
+- **Sin icono de pestaña** (favicon): el del gato en círculo se quitó. No poner otro sin pedirlo.
 
 ## Imágenes
 - Fotos reales. Sin maquetas dibujadas ni carteles ilustrados.
