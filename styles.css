@@ -2582,3 +2582,6 @@ main .dona, .dona #donacion { border: 0; }
 .elige .elige-opciones .elige-otra:not(:placeholder-shown) { border: 0; background: var(--accent); color: var(--paper); }
 .compras .elige > .btn { display: inline-flex; align-items: center; justify-content: center; border: 0; font-weight: 600; text-align: center; }
 .compras .elige { margin-top: 24px; }
+
+/* En móvil la barra no lleva «Tienda»: queda la bolsa */
+@media (max-width: 799px) { .bar .datos .bar-shop { display: none; } }
