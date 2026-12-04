@@ -649,10 +649,22 @@
     window.setTimeout(function () { cesta.scrollIntoView(); }, 0);
   }
 
+  // «tienda.html?comprar=pienso#cesta» llega con el saco ya en la cesta.
+  function comprarDesdeEnlace() {
+    var cesta = document.getElementById("cesta");
+    if (!/[?&]comprar=pienso(&|$)/.test(location.search) || !cesta) return;
+    var cart = readCart();
+    cart.pienso = (cart.pienso || 0) + 1;
+    writeCart(cart);
+    history.replaceState(null, "", location.pathname + "#cesta");
+    window.setTimeout(function () { cesta.scrollIntoView(); }, 0);
+  }
+
   function onReady() {
     renderCatalog();
     addStaticColors();
     donarDesdeEnlace();
+    comprarDesdeEnlace();
     renderAll();
     paintPayMode();
     loadPayStatus();

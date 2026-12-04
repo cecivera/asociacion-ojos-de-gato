@@ -2587,19 +2587,19 @@ main .dona, .dona #donacion { border: 0; }
 /* En móvil la barra no lleva «Tienda»: queda la bolsa */
 @media (max-width: 799px) { .bar .datos .bar-shop { display: none; } }
 
-/* Portada: dos mitades, socio sobre rosa y adopción sobre azul vivo */
+/* Portada: dos mitades, socio sobre rosa y pienso sobre azul vivo */
 .portada { display: grid; grid-template-columns: 1fr 1fr; height: calc(100svh - 72px); min-height: 560px; }
 .portada a { display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; text-decoration: none; }
 .portada .portada-socio { background: var(--pink); color: var(--ink); }
-.portada .portada-adopta { background: var(--blue-bright); color: var(--paper); }
+.portada .portada-pienso { background: var(--blue-bright); color: var(--paper); }
 .portada .portada-texto { padding: 48px 48px 0; }
-.portada .portada-adopta .portada-texto { text-align: right; }
+.portada .portada-pienso .portada-texto { text-align: right; }
 .portada h2 { margin: 0 0 12px; font-size: clamp(2.25rem, 4.6vw, 4rem); line-height: 1; letter-spacing: -0.02em; color: inherit; }
 .portada p { margin: 0 0 24px; font-size: 1.125rem; color: inherit; }
 .portada-boton { display: inline-block; padding: 16px 32px; font-weight: 600; background: var(--ink); color: var(--paper); }
-.portada .portada-adopta .portada-boton { background: var(--paper); color: var(--ink); }
+.portada .portada-pienso .portada-boton { background: var(--paper); color: var(--ink); }
 .portada img { display: block; flex: 1; width: 100%; min-height: 0; margin-top: 8px; object-fit: contain; object-position: left bottom; }
-.portada .portada-adopta img { object-position: right bottom; }
+.portada .portada-pienso img { object-position: right bottom; }
 @media (max-width: 700px) {
   .portada { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; min-height: 760px; }
   .portada .portada-texto { padding: 24px 24px 0; }
@@ -2610,3 +2610,7 @@ main .dona, .dona #donacion { border: 0; }
 /* La cuenta, sin foto: el formulario centrado */
 .acceso.acceso-solo { grid-template-columns: minmax(0, 36rem); justify-content: center; }
 .acceso.acceso-solo, .acceso.acceso-solo .acceso-panel { background: var(--paper); }
+
+/* Página «Hazte socio»: solo la cuota al mes */
+main .dona.socio-solo { box-sizing: border-box; width: 100%; max-width: 36rem; margin: 64px auto 96px; padding-inline: var(--pad); background: var(--paper); }
+.socio-solo h1 { margin: 0 0 24px; }
