@@ -10,12 +10,12 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - El corte va en la **oreja izquierda** en las hembras (a la derecha de quien mira) y en la **derecha** en los machos. Todo gato dibujado lleva la izquierda cortada.
 - Para «El corte» se usa el gato de la oreja cortada (`icons/cat-oreja.svg`). Nunca una oreja humana.
 - Blanco y negro: tinta `#000000`, texto secundario `#5f5f5f`, línea `#e5e5e5`, fondo suave `#f5f5f5`, fondo blanco. Sin oliva ni beiges. El color lo ponen las fotos, las casitas y el acento. Plus Jakarta Sans.
-- **Azul de acento `#0057B8`**: botones principales, «Comprar» incluido (hover `#00468f`), cifras de la portada, contador de la cesta (en la cabecera va en negro), pestaña activa, fondo de la foto de la cuenta (gato recortado sin fondo, el azul lo pone la web). El chat de ayuda **no** va en azul: va en negro.
+- **Un solo azul, `#2E6AF6`** (el de la portada; sustituye al `#0057B8`): botones principales, «Comprar» incluido (hover `#1F56D6`), cifras de la portada, contador de la cesta (en la cabecera va en negro), pestaña activa, fondo de la foto de la cuenta (gato recortado sin fondo, el azul lo pone la web). El chat de ayuda **no** va en azul: va en negro.
 - Esquinas rectas en tarjetas, botones y campos. Las muestras de color son redondas.
 
 - Opción elegida (Cada mes / Una sola vez, cuota o importe): **rellena en azul**, texto blanco, sin borde negro.
 - Comprar en la portada: primero se marca una opción (o se escribe otra cantidad) y después «Añadir a la cesta». Sin saltos a otra página.
-- **Rosa `#FD7CD2`** y **azul vivo `#2E6AF6`**: solo como fondo de las dos mitades de la portada (con la misma intensidad en OKLCH). Texto negro sobre rosa y blanco sobre azul. Nunca botones ni letras rosas.
+- **Rosa `#FD7CD2`**: solo como fondo de la mitad «Hazte socio» de la portada, con la misma intensidad en OKLCH que el azul. Texto negro sobre rosa y blanco sobre azul. Nunca botones ni letras rosas.
 - Portada: dos mitades, «Hazte socio» (gato atigrado comprado en Shutterstock n.º 1010736142, sobre rosa) y «Dona pienso» (gato macho atigrado y blanco, comprado, original `fotos/3ERM85K.jpg`, con el corte en su oreja derecha, sobre azul vivo; el gato naranja anterior está en `marca/anterior-portada-naranja/`). En móvil, una encima de otra. Los gatos no se voltean. La foto anterior está en `marca/anterior-portada/`.
 - Cada botón de la portada lleva a **una sola acción**: «Hacerme socio» a `socio.html` (solo elegir cuota al mes y a la cesta); «Donar un saco» a la cesta con el saco puesto. Los títulos de la portada son cortos, de dos palabras. Los ingresos van primero; la adopción queda en el menú.
 - La página «Tu cuenta» va sin foto y **sin fondo gris**: formulario centrado sobre blanco.

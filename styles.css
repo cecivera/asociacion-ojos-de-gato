@@ -37,9 +37,9 @@
 :root {
   --paper: #ffffff;
   --ink: #000000;
-  --accent: #0057B8;
+  --accent: #2E6AF6;
   --pink: #FD7CD2;
-  --blue-bright: #2E6AF6;
+  --blue-bright: var(--accent);
   --muted: #5f5f5f;
   --line: #e5e5e5;
   --soft: #f5f5f5;
@@ -409,7 +409,7 @@ h3 { margin: 0 0 1rem; font-size: clamp(1.2rem, 3vw, 1.4rem); }
 .btn-line:hover { background: #f5f5f5; }
 /* Azul de acento en los botones principales, «Comprar» incluido */
 .btn.btn-solid { background: var(--accent); border-color: var(--accent); color: var(--paper); }
-.btn.btn-solid:hover { background: #00468f; border-color: #00468f; }
+.btn.btn-solid:hover { background: #1F56D6; border-color: #1F56D6; }
 
 .notes, .steps { list-style: none; margin: 1.5rem 0 0; padding: 0; }
 .notes li {
@@ -2302,8 +2302,8 @@ form[data-otra-cantidad],
   font-weight: 600 !important;
 }
 .compra-row .btn-comprar:hover {
-  background: #00468f;
-  border-color: #00468f;
+  background: #1F56D6;
+  border-color: #1F56D6;
 }
 .pack-catalog .casa.pack {
   padding: 0 0 1.15rem;
@@ -2361,7 +2361,7 @@ form[data-otra-cantidad],
   background: var(--paper); color: var(--ink); font: 400 1rem var(--sans); }
 .acceso .consulta-form input:focus { border-color: var(--ink); outline: 2px solid var(--ink); outline-offset: 0; }
 .acceso .consulta-form .btn { justify-self: stretch; min-height: 3rem; margin-top: 0.5rem; border-color: var(--accent); background: var(--accent); color: var(--paper); }
-.acceso .consulta-form .btn:hover { border-color: #00468f; background: #00468f; }
+.acceso .consulta-form .btn:hover { border-color: #1F56D6; background: #1F56D6; }
 .acceso-dentro { display: grid; gap: 1.5rem; }
 .acceso-saludo { margin: 0; font-size: 1.25rem; }
 .acceso-atajos { display: grid; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
@@ -2561,7 +2561,7 @@ main form.formulario button[type="submit"] { background: var(--accent); border-c
 button.dona-boton:hover,
 a.caso-boton:not(.caso-boton-linea):hover,
 button.caso-boton:not(.caso-boton-linea):hover,
-main form.formulario button[type="submit"]:hover { background: #00468f; border-color: #00468f; }
+main form.formulario button[type="submit"]:hover { background: #1F56D6; border-color: #1F56D6; }
 
 .kicker.kicker-azul { color: var(--accent); }
 

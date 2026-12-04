@@ -39,9 +39,9 @@
   --paper: #ffffff;
   --soft: #f5f5f5;
   --ink: #000000;
-  --accent: #0057B8;
+  --accent: #2E6AF6;
   --pink: #FD7CD2;
-  --blue-bright: #2E6AF6;
+  --blue-bright: var(--accent);
   --muted: #5f5f5f;
   --line: #e5e5e5;
   --pad: clamp(1rem, 4vw, 1.75rem);
