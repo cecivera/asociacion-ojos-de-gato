@@ -216,7 +216,7 @@
     { id: "ropa", title: "Ropa" },
     { id: "comida", title: "Comida" },
     { id: "veterinario", title: "Veterinario" },
-    { id: "socio", title: "Socios (Patreon)" },
+    { id: "socio", title: "Socios" },
     { id: "apadrina", title: "Apadrina" }
   ];
 
