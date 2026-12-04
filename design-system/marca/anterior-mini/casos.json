@@ -1,0 +1,66 @@
+[
+  {
+    "estado": "tratamiento",
+    "nombre": "Mini",
+    "resumen": "Va mejorando día a día en Vetnobis.",
+    "historia": "Tiene 5 años y una infección en la boca: hay que operarla y quitarle casi todos los dientes.\nTambién estaba deshidratada, entre otras cosas, y se recupera en la clínica.\nNo puede volver a la calle. ¿Nos ayudas con sus facturas?",
+    "coste": 1000,
+    "fotos": [
+      "assets/casos/mini-1.jpg"
+    ],
+    "alt": "Mini, gata negra y blanca, tumbada en la clínica con una pata vendada y un cuenco de comida",
+    "botones": [
+      {
+        "texto": "Ir a la cesta",
+        "enlace": "tienda.html?donar=25#cesta"
+      }
+    ]
+  },
+  {
+    "estado": "tratamiento",
+    "ejemplo": true,
+    "nombre": "Mango",
+    "resumen": "No es un caso real.",
+    "historia": "Mango es un gato inventado: así se verá un segundo caso.\nLa foto es de archivo y el pago está desactivado.",
+    "coste": 380,
+    "fotos": [
+      "assets/casos/mango-1.jpg"
+    ],
+    "alt": "Gato naranja tumbado que mira a la cámara"
+  },
+  {
+    "estado": "adopcion",
+    "ejemplo": true,
+    "nombre": "Nube",
+    "resumen": "Ficha de ejemplo. No está en adopción.",
+    "historia": "Así se verá la ficha de un gato en adopción. La foto es de archivo; pronto publicaremos nuestros gatos.",
+    "fotos": [
+      "assets/casos/nube-1.jpg"
+    ],
+    "alt": "Gata de ojos azules"
+  },
+  {
+    "estado": "adopcion",
+    "ejemplo": true,
+    "nombre": "Canela",
+    "resumen": "Ficha de ejemplo. No está en adopción.",
+    "historia": "Así se verá la ficha de un gato en adopción. La foto es de archivo; pronto publicaremos nuestros gatos.",
+    "fotos": [
+      "assets/casos/canela-1.jpg"
+    ],
+    "alt": "Gata atigrada parda sentada"
+  },
+  {
+    "estado": "adopcion",
+    "ejemplo": true,
+    "nombre": "Pipo",
+    "resumen": "Ficha de ejemplo. No está en adopción.",
+    "historia": "Así se verá la ficha de un gato en adopción. La foto es de archivo; pronto publicaremos nuestros gatos.",
+    "fotos": [
+      "assets/casos/pipo-1.jpg",
+      "assets/casos/pipo-2.jpg",
+      "assets/casos/pipo-3.jpg"
+    ],
+    "alt": "Gato joven atigrado y blanco"
+  }
+]

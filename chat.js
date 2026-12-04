@@ -16,8 +16,8 @@
     {
       pregunta: "¿Cómo apadrino?", motivo: "Apadrinar",
       claves: ["apadrin", "padrin", "madrin", "mini", "trufa"],
-      respuesta: "Ahora no hay apadrinamientos abiertos: la ficha de la tienda es un ejemplo. Puedes donar para el veterinario.",
-      enlaces: [["Donar", "donar.html#donacion"], ["En tratamiento", "tratamiento.html"]]
+      respuesta: "Puedes apadrinar a Mini con 15 o 20 € al mes. Mira su ficha y escríbenos desde ella.",
+      enlaces: [["Ver a Mini", "tratamiento.html"], ["Escribir", "contacto.html"]]
     },
     {
       pregunta: "¿Qué es la oreja cortada?",

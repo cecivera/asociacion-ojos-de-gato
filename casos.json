@@ -2,14 +2,22 @@
   {
     "estado": "tratamiento",
     "nombre": "Mini",
-    "resumen": "Va mejorando día a día en Vetnobis.",
-    "historia": "Tiene 5 años y una infección en la boca: hay que operarla y quitarle casi todos los dientes.\nTambién estaba deshidratada, entre otras cosas, y se recupera en la clínica.\nNo puede volver a la calle. ¿Nos ayudas con sus facturas?",
+    "resumen": "Busca casa o padrinos. Apadrínala con 15 o 20 € al mes.",
+    "historia": "Mini tiene 5 años y es de las colonias de Valdezarza. Tiene el chip del Ayuntamiento.\nAcaban de operarle la boca para quitarle molares y premolares en mal estado. También llegó deshidratada.\nComo no podía limpiarse, estaba tan sucia que ni bañándola en el veterinario salió todo, y han tenido que raparla.\nHa dado negativo en leucemia e inmunodeficiencia. Tiene problemas de riñón, pero con medicación puede tener una buena vida. Por eso no puede volver a la calle.\nEs feral: todavía no se fía. Con tiempo, quizá llegue a ser sociable.\nPuede tener varios padrinos: entre todos cubrimos su medicación y sus cuidados.",
     "coste": 1000,
     "fotos": [
       "assets/casos/mini-1.jpg"
     ],
     "alt": "Mini, gata negra y blanca, tumbada en la clínica con una pata vendada y un cuenco de comida",
     "botones": [
+      {
+        "texto": "Apadrinar a Mini",
+        "enlace": "mailto:hola@asociacionojosdegato.com?subject=Quiero%20apadrinar%20a%20Mini&body=Hola%2C%20quiero%20apadrinar%20a%20Mini%20con%20__%20%E2%82%AC%20al%20mes%20%2815%20o%2020%29."
+      },
+      {
+        "texto": "Adoptar a Mini",
+        "enlace": "mailto:hola@asociacionojosdegato.com?subject=Quiero%20adoptar%20a%20Mini&body=Hola%2C%20me%20interesa%20adoptar%20a%20Mini."
+      },
       {
         "texto": "Ir a la cesta",
         "enlace": "tienda.html?donar=25#cesta"

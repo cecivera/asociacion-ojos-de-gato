@@ -129,7 +129,7 @@
     if (caso.coste) detalle.append(crear("p", "caso-coste", "Coste estimado del tratamiento: " + caso.coste.toLocaleString("es-ES", { useGrouping: "always" }) + " €"));
     // Las fichas de ejemplo no piden nada; un caso puede traer sus propios botones.
     var acciones = caso.ejemplo ? [] : (caso.botones || [{ texto: accion[0], enlace: accion[1] }]);
-    acciones.filter(function (x) { return /^(https:\/\/|[a-z-]+\.html)/.test(x.enlace); }).forEach(function (x, i) {
+    acciones.filter(function (x) { return /^(https:\/\/|mailto:|[a-z-]+\.html)/.test(x.enlace); }).forEach(function (x, i) {
       var enlace = boton(x.texto, x.enlace);
       if (i > 0) enlace.classList.add("caso-boton-linea");
       if (x.enlace.indexOf("?donar=") > -1) detalle.append(importes(enlace, detalle.id + "-importe"));
