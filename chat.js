@@ -89,11 +89,6 @@
   panel.setAttribute("aria-labelledby", "chat-titulo");
 
   var cabecera = crear("header", "chat-cabecera");
-  var logo = crear("img");
-  logo.src = "assets/sello-og-orejas.svg";
-  logo.alt = "";
-  logo.width = 40;
-  logo.height = 40;
   var titulos = crear("div");
   var titulo = crear("h2", "", "Ayuda");
   titulo.id = "chat-titulo";
@@ -101,7 +96,7 @@
   var cerrar = crear("button", "chat-cerrar");
   cerrar.type = "button";
   cerrar.setAttribute("aria-label", "Cerrar la ayuda");
-  cabecera.append(logo, titulos, cerrar);
+  cabecera.append(titulos, cerrar);
 
   var cuerpo = crear("div", "chat-cuerpo");
   var mensajes = crear("div", "chat-mensajes");
