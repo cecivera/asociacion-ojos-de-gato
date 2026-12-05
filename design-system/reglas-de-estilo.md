@@ -85,3 +85,4 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - **Carteles y fichas:** el rosa `#FD7CD2` o el azul `#2E6AF6` van en el fondo del texto. Las **fotos de nuestros gatos se ponen como vienen**, retocando solo luz y color: no se recortan. Recortados solo los dos gatos de estudio de la portada.
 - **Instagram** va en el pie, junto a Teaming, con su icono en negro (`assets/icons/instagram.svg`). Cuenta: `asociacionojosdegato`.
 - El **yin-yang ya no se usa** (ni carnet de socio, ni Storybook): la marca es «OG» y «Ojos de Gato». Los archivos antiguos se conservan.
+- **Sello con orejas** (`marca/sello-og-orejas.svg`: una oreja entera y otra con la punta cortada) en el **chat** y en el **pie**.
