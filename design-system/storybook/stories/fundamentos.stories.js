@@ -42,10 +42,11 @@ export const Iconos = () =>
   `<div style="display:flex;flex-wrap:wrap;gap:16px">${ICONOS.map((n) => `<div style="width:120px;text-align:center"><img src="assets/icons/${n}.svg" width="24" height="24" alt=""><p style="font-size:.75rem">${n}</p></div>`).join("")}</div>`;
 
 export const Marca = () =>
-  `<img src="assets/sello-og.svg" width="128" height="128" alt="Sello OG"><p style="font-family:'Bricolage Grotesque';font-weight:800;font-size:2rem;margin:16px 0 0">Ojos de Gato</p>`;
+  `<img src="assets/sello-og-orejas.svg" width="128" height="128" alt="Sello OG con orejas"><p style="font-family:'Bricolage Grotesque';font-weight:800;font-size:2rem;margin:16px 0 0">Ojos de Gato</p>`;
 
 export const IconoDePestana = () =>
   `<img src="assets/favicon-orejas-180.png" width="128" height="128" alt="Icono OG con orejas">
+   <img src="assets/favicon-orejas-64.png" width="64" height="64" alt="Icono de pestaña, sin letras" style="margin-left:16px">
    <p><strong>Tipografía:</strong> Bricolage Grotesque 800 (ExtraBold), licencia libre SIL OFL.</p>
-   <p style="max-width:32rem">«OG» con orejas, una entera y otra con la punta cortada, en blanco sobre negro. Es el icono de pestaña y la foto de perfil de Instagram.</p>`;
+   <p style="max-width:32rem">«OG» con orejas, una entera y otra con la punta cortada, en blanco sobre negro, con las esquinas de abajo redondas. Con letras en la foto de perfil de Instagram; sin letras en el icono de pestaña.</p>`;
 IconoDePestana.storyName = "Icono de pestaña y sello";

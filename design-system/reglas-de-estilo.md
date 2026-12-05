@@ -3,7 +3,7 @@
 Decisiones de la asociación sobre la web. Valen para el código y para Figma. Si cambia una, se actualiza aquí.
 
 ## Marca
-- El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, **en blanco y negro**, con **borde fino negro** (la versión azul se probó y se descartó; está en `marca/anterior-azul/`), sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
+- *(Ya no se usa; sustituido por el sello con orejas, más abajo.)* El logo es el yin-yang con **un solo gato, el negro** (`marca/mark.svg`): plano, **en blanco y negro**, con **borde fino negro** (la versión azul se probó y se descartó; está en `marca/anterior-azul/`), sin nariz y sin cola; la mitad blanca va limpia. Orejas **pequeñas y juntas**, saliendo de la cabeza sobre la mitad blanca; la de la derecha (según se mira) está cortada. Ojos blancos con un punto, sin anillos. Sobre fondos oscuros va dentro de un cuadrado blanco. Versiones anteriores en `marca/anterior-*/`.
 - En la cabecera va solo **«Ojos de Gato»**, pequeño y centrado, en **Bricolage Grotesque 800** (solo para ese nombre): sin «Asociación», sin el dibujo del gato, sin «Madrid» y sin línea debajo. «Asociación» se mantiene en el pie y en el título de la pestaña. El dibujo se conserva (carnet de socio, ayuda).
 - La barra de arriba **no lleva el enlace «Tienda»** en ningún tamaño: va dentro del menú de tres rayas. A la derecha, bolsa (contador en negro) y cuenta. Cabecera anterior en `marca/anterior-cabecera/`.
 - El icono del menú son tres rayas iguales de **1 px**, en posiciones enteras (0, 6 y 12 px).
@@ -25,6 +25,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
 
 - **Sello con orejas, en blanco sobre negro**, es el **icono de pestaña** (`assets/favicon-orejas-*.png`), la **foto de perfil de Instagram** (`OG/logo/perfil-instagram.png`), el del botón del chat y el sello de los carteles (en negro). La firma de correo sigue con el «OG» cuadrado (`assets/firma-og.png`). El antiguo del gato en círculo no se usa.
+- En el sello con orejas, las letras «OG» van **pequeñas** dentro de la cabeza (al 70 %, centradas: parecen más ojos), decidido el 2026-12-05. La silueta tiene **las dos esquinas de abajo redondas** (decidido el 2026-12-05; la de esquinas rectas está en `OG/logo/anterior-sello-esquinas-rectas/`). En el **icono de pestaña** (el tamaño más pequeño) va **sin letras**, solo la silueta con orejas; el icono de 180 px para la pantalla del móvil las conserva. La versión de letras grandes está en `OG/logo/anterior-sello-letras-grandes/`.
 
 ## Imágenes
 - Fotos reales. Sin maquetas dibujadas ni carteles ilustrados.

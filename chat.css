@@ -7,7 +7,7 @@
   height: 54px;
   padding: 0;
   border: 0;
-  background: url("assets/chat-sello.svg?v=2") center / contain no-repeat;
+  background: url("assets/chat-sello.svg?v=3") center / contain no-repeat;
   cursor: pointer;
   filter: drop-shadow(0 4px 8px rgb(0 0 0 / 0.2));
   transition: transform 0.15s;
