@@ -45,7 +45,7 @@ export const Marca = () =>
   `<img src="assets/sello-og.svg" width="128" height="128" alt="Sello OG"><p style="font-family:'Bricolage Grotesque';font-weight:800;font-size:2rem;margin:16px 0 0">Ojos de Gato</p>`;
 
 export const IconoDePestana = () =>
-  `<img src="assets/favicon-og-180.png" width="128" height="128" alt="Icono OG">
+  `<img src="assets/favicon-orejas-180.png" width="128" height="128" alt="Icono OG con orejas">
    <p><strong>Tipografía:</strong> Bricolage Grotesque 800 (ExtraBold), licencia libre SIL OFL.</p>
-   <p style="max-width:32rem">«OG» son las iniciales de Ojos de Gato, en la misma letra que el nombre de la cabecera. Blanco sobre cuadrado negro para que se lea a 16 píxeles; un dibujo de línea fina desaparece a ese tamaño.</p>`;
+   <p style="max-width:32rem">«OG» con orejas, una entera y otra con la punta cortada, en blanco sobre negro. Es el icono de pestaña y la foto de perfil de Instagram.</p>`;
 IconoDePestana.storyName = "Icono de pestaña y sello";

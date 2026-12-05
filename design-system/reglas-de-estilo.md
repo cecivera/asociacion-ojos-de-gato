@@ -24,7 +24,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - «Para empresas» lleva un edificio (`icons/building.svg`), no una casa, con el rótulo en azul de acento y **el icono en negro**. Igual «Colonias» y, en «En tratamiento», el estetoscopio con «Veterinario». «En adopción» lleva el corazón con «Adopta». «Colonias» usa nuestra casita (`icons/casita.svg`: una línea inclinada de tejado, puerta redonda y una sola línea de base, sin asa), no una chincheta.
 - Iconos: trazo de **1,5 px**. Hay juegos de 1 y 2 px guardados, en Figma y en `design-system/icons/`.
 
-- **«OG»** (iniciales en Bricolage Grotesque 800, blanco sobre cuadrado negro, esquinas rectas) es el **icono de pestaña** y el **sello de la asociación**. En vector en `marca/sello-og.svg`; en el pie **ya no va** (se quitó); la cabecera del chat **no lleva logo**; es el logo de la firma de correo (`assets/firma-og.png`). El antiguo del gato en círculo no se usa.
+- **Sello con orejas, en blanco sobre negro**, es el **icono de pestaña** (`assets/favicon-orejas-*.png`), la **foto de perfil de Instagram** (`OG/logo/perfil-instagram.png`), el del botón del chat y el sello de los carteles (en negro). La firma de correo sigue con el «OG» cuadrado (`assets/firma-og.png`). El antiguo del gato en círculo no se usa.
 
 ## Imágenes
 - Fotos reales. Sin maquetas dibujadas ni carteles ilustrados.
@@ -85,4 +85,4 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - **Carteles y fichas:** el rosa `#FD7CD2` o el azul `#2E6AF6` van en el fondo del texto. Las **fotos de nuestros gatos se ponen como vienen**, retocando solo luz y color: no se recortan. Recortados solo los dos gatos de estudio de la portada.
 - **Instagram** va en el pie, junto a Teaming, con su icono en negro (`assets/icons/instagram.svg`). Cuenta: `asociacionojosdegato`.
 - El **yin-yang ya no se usa** (ni carnet de socio, ni Storybook): la marca es «OG» y «Ojos de Gato». Los archivos antiguos se conservan.
-- **Sello con orejas** (`marca/sello-og-orejas.svg`): **solo en el botón del chat**, en blanco sobre el globo negro. Ni en el pie ni en la cabecera del chat («es demasiado»).
+- En la web, el sello con orejas **no va** en el pie ni en la cabecera del chat («es demasiado»); en el botón del chat, pequeño y centrado.
