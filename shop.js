@@ -55,7 +55,7 @@
       name: "Cura veterinaria",
       price: 55,
       image: "assets/vet-cura.jpg?v=vet-foto-650",
-      funds: "Una consulta, vacuna o cura para un gato de las cinco colonias. Los 33 € al mes por gato también cubren esto.",
+      funds: "Una consulta, vacuna o cura para un gato de las cinco colonias. Los 30 € al mes por gato también cubren esto.",
       cta: "Comprar cura veterinaria"
     },
     {
