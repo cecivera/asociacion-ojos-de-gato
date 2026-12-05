@@ -46,7 +46,7 @@ export const Marca = () =>
 
 export const IconoDePestana = () =>
   `<img src="assets/favicon-orejas-180.png" width="128" height="128" alt="Icono OG con orejas">
-   <img src="assets/favicon-orejas-64.png" width="64" height="64" alt="Icono de pestaña, sin letras" style="margin-left:16px">
+   <img src="assets/favicon-orejas-64.png" width="64" height="64" alt="Icono de pestaña" style="margin-left:16px">
    <p><strong>Tipografía:</strong> Bricolage Grotesque 800 (ExtraBold), licencia libre SIL OFL.</p>
-   <p style="max-width:32rem">«OG» con orejas, una entera y otra con la punta cortada, con las esquinas de abajo redondas. Con letras en la foto de perfil de Instagram; sin letras y sin recuadro de fondo en el icono de pestaña.</p>`;
+   <p style="max-width:32rem">«OG» con orejas, una entera y otra con la punta cortada, con las esquinas de abajo redondas. Con letras en la foto de perfil de Instagram; sin recuadro de fondo en el icono de pestaña.</p>`;
 IconoDePestana.storyName = "Icono de pestaña y sello";
