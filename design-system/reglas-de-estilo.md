@@ -45,7 +45,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 ## Ropa
 - Camisetas y sudadera llevan el **sello con orejas** en negro con «OG» blanco (2026-12-13, por ahora). La camiseta Oreja cortada lo repite como estampado.
 - Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.
-- Calcetines: gatitos ilustrados con la oreja izquierda cortada y etiqueta sin la cabeza de arriba.
+- Calcetines: el sello con orejas repetido; etiqueta con «Ojos de Gato» y el sello (2026-12-13).
 
 ## Texto
 - Pocas palabras y hechos concretos. Sin lemas ni citas.
