@@ -43,6 +43,7 @@ Decisiones de la asociación sobre la web. Valen para el código y para Figma. S
 - La ficha de apadrinar lleva «Ver más»: la historia se despliega hacia abajo.
 
 ## Ropa
+- Camisetas y sudadera llevan el **sello con orejas** en negro con «OG» blanco (2026-12-13, por ahora). La camiseta Oreja cortada lo repite como estampado.
 - Solo el gato (logo o icono). Sin frases impresas ni citas en las fichas.
 - Calcetines: gatitos ilustrados con la oreja izquierda cortada y etiqueta sin la cabeza de arriba.
 
